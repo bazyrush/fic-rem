@@ -63,11 +63,11 @@ export const Dashboard: React.FC<DashboardProps> = ({
 
   const [quipOffset, setQuipOffset] = useState(0);
   useEffect(() => {
-    const id = window.setInterval(() => {
+    const id = window.setTimeout(() => {
       setQuipOffset((prev) => prev + 1);
-    }, 14000);
-    return () => window.clearInterval(id);
-  }, []);
+    }, 60000);
+    return () => window.clearTimeout(id);
+  }, [quipOffset]);
 
   const remiQuip =
     REMI_DASHBOARD_QUIPS[(state.questionAttempts.length + quipOffset) % REMI_DASHBOARD_QUIPS.length];

@@ -69,14 +69,18 @@ export const ByronAvatar: React.FC<ByronProps> = ({
 export const REMI_DASHBOARD_QUIPS = [
   "Remi's Titration: steady micro-boluses of revision, zero bolus guilt.",
   'It is cold and damp outside, so Remi refuses to move from her blankies — prime sofa-revision weather!',
+  "Remi's TCI Mode: target-controlled revision — smooth effect-site concentration, no heroic cramming spikes.",
   'Remi did 30 seconds of high-speed lounge zoomies and is now snoozling by the fireplace. You got this, Grace.',
+  "Remi's Context-Sensitive Half-Time: rapid onset, zero guilt hangover — 5 SBAs and straight back to sofa cuddles.",
   'Channel your inner Remi: keep an eagle eye out for squirrels… and sneaky SBA distractors.',
+  "Remi's Esterase Clearance: organ-independent progress — even post-nights, one Case Pearl clears cleanly.",
   'Remi says 5 SBAs earns one imaginary chicken nugget (or an actual kitchen worktop raid).',
+  "Remi's Syringe Driver: continuous low-dose FICM pearls beat frantic last-minute boluses every time.",
   'Rain forecast? Princess Remi votes strictly for indoor blankets, cuddles, and 10 minutes of Case Pearls.',
+  "Remi's Infusion Protocol: keep the background rate gentle, titrate to energy, and protect your blankie breaks.",
   'Remi checked the worktop: no unattended human food, so we might as well smash a 5-Q micro-sprint.',
   'Remi loves Byron, comfy beds, and watching you tick off FICM-unique topics without touching a puddle.',
   'Cuddled up warm with extra blankies? Remi approves of this exact ICU revision posture.',
-  'Remi reminds you: steady continuous infusion beats heroic last-minute boluses every time.',
 ];
 
 export const BYRON_DASHBOARD_QUIPS = [
