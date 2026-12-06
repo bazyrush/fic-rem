@@ -1,0 +1,3153 @@
+[
+  {
+    "id": "cotm-1",
+    "caseNumber": "1",
+    "sortOrder": 1.0,
+    "title": "Major Trauma & Rib Fractures",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-1-trauma",
+    "keywords": [],
+    "sectionHeadings": [
+      "Case of the Month #1 - Trauma",
+      "Overview",
+      "What is the most likely diagnosis?",
+      "References"
+    ],
+    "clinicalSummary": "A 25 year old male is admitted to critical care following a motorcycle accident. He hit a car travelling at 60mph, was thrown over the roof and skidded 20m down the road. His injuries include a fractured pelvis, unilateral rib fractures from 6-10 on the left, and a fractured lateral malleolus also on the left. He underwent surgical fixation of his fractures within 24 hours and is now in critical care.",
+    "keyTakeHomes": [
+      "This is likely to be Fat Embolism Syndrome (FAS). It comprises of a triad of respiratory changes, neurological features and the development of a petechial rash. The signs and symptoms are thought to occur as a result…",
+      "It is most commonly seen after major trauma, particularly with closed fractures of the long bones and pelvis, and typically presents between 24 and 72 hours after the initial injury. It can also occur due to trauma…",
+      "The diagnosis is made using major and minor diagnostic criteria as described by Gurd (figure 1). At least one major and 4 minor criterion must be present to make the diagnosis.",
+      "Additional criteria have been developed including Lindeque’s and Schonfeld’s criteria to improve reliability.",
+      "Investigation findings that may aid diagnosis further include unexplained anaemia and thrombocytopenia, raised serum lipase and the presence of fat globules in cytological examination of the urine, blood and sputum.…"
+    ],
+    "primaryTopicIds": [
+      "1.5",
+      "6.5"
+    ],
+    "secondaryTopicIds": [
+      "5.1",
+      "7.2"
+    ],
+    "frcaOverlap": "partial"
+  },
+  {
+    "id": "cotm-2",
+    "caseNumber": "2",
+    "sortOrder": 2.0,
+    "title": "Ethylene Glycol Ingestion",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-2-ethylene-glycol-ingestion",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #2 - ethylene glycol ingestion",
+      "Overview",
+      "How does ethylene glycol ingestion present?",
+      "What is osmolal gap and what causes increased osmolal gap?",
+      "What is the management of ethylene glycol ingestion?",
+      "Key Take Home Messages",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "A 40 year old male was found unresponsive in the garden. Initial GCS was 9 (E3V2M4) which deteriorated to 7 (E2V2M3) on arrival to the emergency department. ECG and CT brain were both normal. An ABG demonstrated a high anion gap metabolic acidosis (pH 7.0) with an increased osmolal gap (>10mOsm/kg).",
+    "keyTakeHomes": [
+      "Ethylene glycol ingestion can present with (and lead to) multi-organ dysfunction",
+      "The anion gap and osmolal gap should both be assessed because they change over time; checking one in isolation may provide false clinical reassurance",
+      "Fomepizole is the preferred antidote to minimise metabolism (and therefore toxicity) and haemodialysis may be required to facilitate clearance (of ethylene glycol and its metabolites) from the body",
+      "Residual renal failure secondary to nephropathy (oxalate crystals) is common"
+    ],
+    "primaryTopicIds": [
+      "3.10",
+      "2.5"
+    ],
+    "secondaryTopicIds": [
+      "4.7",
+      "4.8"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-3",
+    "caseNumber": "3",
+    "sortOrder": 3.0,
+    "title": "Subarachnoid Haemorrhage (Post-Coiling Deterioration)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-3-haemorrhage",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #3 - haemorrhage",
+      "Overview",
+      "What are the potential causes of her reduced level of consciousness?",
+      "1. Residual sedation",
+      "2. Hydrocephalus",
+      "3. Delayed cerebral ischaemia",
+      "4. Non convulsive status epilepticus",
+      "5. Fever",
+      "Key Take Home Messages",
+      "Further Reading",
+      "Case Of The Month Archive"
+    ],
+    "clinicalSummary": "A 54 year old woman with a history of hypertension presented to the emergency department with a sudden onset severe headache. Her GCS was E3 V3 M6 on arrival, but deteriorated over the next 2 hours to E3 V2 M5. A CT brain demonstrated an intracerebral haemorrhage and a CT angiogram confirmed a ruptured middle cerebral artery aneurysm.",
+    "keyTakeHomes": [
+      "In poorer grade SAH patients, reduced level of consciousness may have several causes..",
+      "Causes of reduced LoC should be systemically considered.",
+      "Regular sedation holds in intubated and ventilated patients allow early detection of changes in neurological state."
+    ],
+    "primaryTopicIds": [
+      "3.6",
+      "2.6"
+    ],
+    "secondaryTopicIds": [
+      "6.3",
+      "10.1"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-4",
+    "caseNumber": "4",
+    "sortOrder": 4.0,
+    "title": "Legionnaires' Disease",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-4-legionnaires’-disease",
+    "keywords": [],
+    "sectionHeadings": [
+      "Case of the Month #4 - Legionnaires’ disease",
+      "Overview",
+      "Background:",
+      "Diagnosis:",
+      "Treatment:",
+      "Further Reading"
+    ],
+    "clinicalSummary": "A 67 year old man has been admitted overnight to the intensive care unit. He presented with flu-like symptoms and a non-productive cough. His wife reported that he had been ‘seeing things’. Investigations revealed hypoxaemia, lobar consolidation, neutrophilia and a raised lactate dehydrogenase. You suspect the patient may have Legionnaires’ disease.",
+    "keyTakeHomes": [
+      "Although often described in ‘classical terms’, a diagnosis of Legionnaires disease cannot be made on clinical features alone. The features that may promote a diagnosis however include:",
+      "Influenza like symptoms",
+      "Confusion/delirium/headache/Other neurological features (approx. 50%)",
+      "Unproductive cough (50%)",
+      "Pleural effusion at presentation"
+    ],
+    "primaryTopicIds": [
+      "3.1-resp",
+      "4.2"
+    ],
+    "secondaryTopicIds": [
+      "2.4",
+      "4.8"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-5",
+    "caseNumber": "5",
+    "sortOrder": 5.0,
+    "title": "Pneumococcal Meningitis",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-5-pneumococcal-meningitis",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #5 - Pneumococcal Meningitis",
+      "Overview",
+      "Pneumococcal Meningitis",
+      "General Management",
+      "Investigations",
+      "Treatment",
+      "Public Health Considerations:",
+      "Key Take Home Messages",
+      "Further Reading",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "A previously well 76-year-old male presents to ED having been found on the floor at home by a relative. Collateral history reveals ‘flu-like’ symptoms and headache within the last week. On arrival he is soiled, agitated and combative with a GCS of 9/15 (E2 V2 M5). There are no obvious localising neurological signs. Pupils are equal and reactive. Temperature is 39.0.",
+    "keyTakeHomes": [
+      "Consider CNS infection in cases of collapse, especially if imaging normal",
+      "Perform a lumbar puncture early if CNS infection is suspected",
+      "Steroids have a role in meningo-encephalitis",
+      "Monitor for the complications of meningo-encephalitis",
+      "Consider PPE if intubating and bacterial meningitis is considered"
+    ],
+    "primaryTopicIds": [
+      "3.6",
+      "4.2"
+    ],
+    "secondaryTopicIds": [
+      "2.4",
+      "5.15"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-6",
+    "caseNumber": "6",
+    "sortOrder": 6.0,
+    "title": "Lithium-Induced Nephrogenic Diabetes Insipidus",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-6-diabetes-insipidus-di",
+    "keywords": [],
+    "sectionHeadings": [
+      "Case of the Month #6 - Diabetes Insipidus (DI)",
+      "Overview",
+      "What is the most likely cause of the polyuria and hypernatraemia?",
+      "What is Diabetes Insipidus (DI)?",
+      "What are the common signs and symptoms of DI?",
+      "Which investigations would be useful to help diagnose DI?",
+      "How can the administration of desmopressin (synthetic ADH) help in the classification of DI?",
+      "How would you treat lithium induced nephrogenic DI?",
+      "Further Reading"
+    ],
+    "clinicalSummary": "An unresponsive 76-year-old male is admitted to the intensive care unit. He has a past medical history of bipolar affective disorder (treated with lithium and valproate), self-harm and previous suicide attempts. His bloods show an acute on chronic kidney injury with polyuria (100-330ml/hr) and an eGFR of 15. Serum sodium is 165mmol/L. Plasma and urine osmolalities were measured:",
+    "keyTakeHomes": [
+      "An unresponsive 76-year-old male is admitted to the intensive care unit. He has a past medical history of bipolar affective disorder (treated with lithium and valproate), self-harm and previous suicide attempts.",
+      "His bloods show an acute on chronic kidney injury with polyuria (100-330ml/hr) and an eGFR of 15. Serum sodium is 165mmol/L. Plasma and urine osmolalities were measured:",
+      "Plasma osmolality – 356 mOsmol/kg",
+      "Urine osmolality – 231 mOsmol/kg"
+    ],
+    "primaryTopicIds": [
+      "3.1-endo",
+      "4.8"
+    ],
+    "secondaryTopicIds": [
+      "3.4",
+      "3.10"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-7",
+    "caseNumber": "7",
+    "sortOrder": 7.0,
+    "title": "Massive Pulmonary Embolism",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-7-pulmonary-embolism",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #7 - pulmonary embolism",
+      "Overview",
+      "How can acute pulmonary embolism be classified?",
+      "What is the pathophysiology of acute massive PE?",
+      "What investigations may help prognosticate mortality in pulmonary embolism?",
+      "What are findings suggestive of RV dysfunction on TTE?",
+      "What are specific treatment options for massive PE?",
+      "What is the risk of major haemorrhage following systemic thrombolysis?",
+      "Key Take Home Messages",
+      "Further Reading",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "74 year old female with a background of hypertension presented to the emergency department with gradually increasing breathlessness and pleuritic chest pain following a recent long haul flight. She had a CTPA which confirmed a large pulmonary embolus in the pulmonary trunk.",
+    "keyTakeHomes": [
+      "Cardiac biomarkers and echocardiography can be useful in prognosticating risk for mortality in patients with acute PE.",
+      "Acute massive PE can lead to RV pressure and volume overload, RV dysfunction, and cardiogenic shock.",
+      "Acute RV failure is the leading cause of death in patients with massive PE.",
+      "Systemic thrombolysis is currently indicated for massive PE, but is not without significant risk of major haemorrhage."
+    ],
+    "primaryTopicIds": [
+      "3.1-resp",
+      "3.3"
+    ],
+    "secondaryTopicIds": [
+      "2.6",
+      "4.4"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-8",
+    "caseNumber": "8",
+    "sortOrder": 8.0,
+    "title": "New-Onset Atrial Fibrillation in Critical Illness",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-8-atrial-fibrillation",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #8 - atrial fibrillation",
+      "Overview",
+      "What are the physiological triggers for AF during critical illness?",
+      "How would you manage AF occurring during critical illness?",
+      "What would be your approach to long term management?",
+      "Key Take Home Messages",
+      "Further Reading",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "A 63 year old man with a history of hypertension and ischaemic heart disease has been admitted to the intensive care unit with refractory hypotension due to severe sepsis. Inflammatory markers are raised and CXR has revealed a right lower and middle lobe pneumonia. He has been intubated and ventilated and initiated on empirical antibiotics. Blood pressure has remained stable on a small dose of noradrenaline.",
+    "keyTakeHomes": [
+      "New onset AF in the critically ill patient is common",
+      "Critical illness can accelerate atrial remodelling and trigger onset via autonomic and electrolyte imbalances",
+      "Haemodynamic compromise can result from reduced ventricular filling. Unstable patients should be treated in accordance with ALS guidelines",
+      "Management should focus on causative factors: correct electrolyte imbalances, treat illness, avoid volume overload, consider chronotropic effects of vasopressors",
+      "While most cases of new AF will resolve prior to discharge, following sepsis there is a significant risk of recurrence"
+    ],
+    "primaryTopicIds": [
+      "3.1-card",
+      "2.3"
+    ],
+    "secondaryTopicIds": [
+      "4.8",
+      "BS-PHARM-SYST"
+    ],
+    "frcaOverlap": "partial"
+  },
+  {
+    "id": "cotm-9",
+    "caseNumber": "9",
+    "sortOrder": 9.0,
+    "title": "Severe Pre-Eclampsia",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-9-preeclampsia",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #9 - pre-eclampsia",
+      "Overview",
+      "What is your differential diagnosis?",
+      "What is your immediate management?",
+      "How do physiological and anatomical changes in pregnancy impact resuscitation?",
+      "What are the pathophysiological effects of pre-eclampsia?",
+      "What is the management of severe pre-eclampsia/eclampsia?",
+      "Key Take Home Messages",
+      "Further Reading",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "You are called urgently to A&E to assist with a patient who is 36 weeks pregnant with a low GCS. She collapsed in front of her husband after complaining of severe abdominal pain. He reports she had been complaining of a headache and some epigastric pain for the preceding 24 hours. She is P3+1, 41 years old, obese, a smoker and has been treated for high blood pressure during her pregnancy.",
+    "keyTakeHomes": [
+      "Remember the key differences in resuscitation of pregnant women: physiological changes, left lateral tilt, potential benefit of early delivery.",
+      "Your primary concern is sustaining the life of the mother.",
+      "Get multidisciplinary team involvement early.",
+      "Pre-eclampsia can develop and progress even after delivery of the fetus. Magnesium for treatment of seizures"
+    ],
+    "primaryTopicIds": [
+      "3.11",
+      "1.1"
+    ],
+    "secondaryTopicIds": [
+      "4.1",
+      "BS-PHYS-ENDO"
+    ],
+    "frcaOverlap": "partial"
+  },
+  {
+    "id": "cotm-10",
+    "caseNumber": "10",
+    "sortOrder": 10.0,
+    "title": "Wound Botulism",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-10-botulism",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #10 - botulism",
+      "Overview",
+      "Why was botulism suspected?",
+      "What are the causes of botulism?",
+      "What is the treatment of botulism?",
+      "What is the prognosis?",
+      "Key Take Home Messages",
+      "Further Reading",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "You are asked to review a 25-year-old female office worker who has presented to ENT with a sore throat and a progressive dysphagia. She is apyrexial, haemodynamically stable and fully concious. A full examination reveals extensive wounds across her thighs due to subcutaneous heroin injection.",
+    "keyTakeHomes": [
+      "Acute onset neurological conditions require a full and proper clinical examination and a full social history.",
+      "Patients who are apyrexial with the 5D of botulism ( D iplopia, D ysarthria, D ysphagia, D yspnoea, D escending paralysis) should be treated as having botulism until proven otherwise.",
+      "Early recognition and initiation of mechanical ventilation is key to survival."
+    ],
+    "primaryTopicIds": [
+      "3.6",
+      "4.6"
+    ],
+    "secondaryTopicIds": [
+      "3.10",
+      "4.2"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-11",
+    "caseNumber": "11",
+    "sortOrder": 11.0,
+    "title": "VV-ECMO for Severe Respiratory Failure",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-11-vv-ecmo",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #11 - VV ECMO",
+      "Overview",
+      "What are the indications for VV ECMO?",
+      "Principles of VV ECMO",
+      "Components",
+      "Control of oxygenation",
+      "Control of decarboxylation",
+      "How do you troubleshoot hypoxaemia?",
+      "Key Take Home Messages",
+      "Further Reading",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "A 40 year old male was admitted to intensive care unit requiring intubation and ventilation for community acquired pneumonia. He developed acute respiratory distress syndrome (ARDS) and on day 2 commenced an atracurium infusion for worsening hypoxaemia. Despite two sessions of prone ventilation he failed to improve and required high ventilatory pressures.",
+    "keyTakeHomes": [
+      "Discuss potential patients for ECMO early with a severe respiratory failure centre",
+      "Venovenous extracorporeal membrane oxygenation provides oxygenation and decarboxylation facilitating lung rest.",
+      "A systematic approach is required in troubleshooting both the circuit and patient to identify the cause of hypoxaemia in VV ECMO.",
+      "Get help early especially if cannula manipulation required or circuit dysfunction."
+    ],
+    "primaryTopicIds": [
+      "3.8",
+      "4.5"
+    ],
+    "secondaryTopicIds": [
+      "4.6",
+      "10.1"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-12",
+    "caseNumber": "12",
+    "sortOrder": 12.0,
+    "title": "Post-Cardiac Arrest Care",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-12-cardiac-arrest",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #12 - cardiac arrest",
+      "Overview",
+      "After arriving at the hospital, what are the next steps in managing this patient?",
+      "Diagnosis",
+      "Optimising recovery/ critical care management",
+      "What does the post cardiac arrest syndrome comprise of?",
+      "Key Take Home Messages",
+      "Further Reading",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "A 65 year old woman has a cardiac arrest at home. She is in VF and receives 2 DC shocks by the paramedics before return of spontaneous circulation (ROSC) is established. She is intubated at the scene and is taken to her local hospital. She lives with her partner, but at this time no further information about her past medical history is known.",
+    "keyTakeHomes": [
+      "Unless there is a clear alternative explanation for the arrest, all OHCA survivors to hospital admission should be considered for early coronary angiography +/- PCI",
+      "TTM is neuroprotective but there is no evidence its use decreases mortality",
+      "The post cardiac arrest syndrome is complex and reflects the pathophysiological processes from ischaemia and subsequent reperfusion response during CPR and successful resuscitation"
+    ],
+    "primaryTopicIds": [
+      "1.3",
+      "1.2"
+    ],
+    "secondaryTopicIds": [
+      "3.6",
+      "8.4"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-13",
+    "caseNumber": "13",
+    "sortOrder": 13.0,
+    "title": "Severe Acute Pancreatitis",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-13-pancreatitis",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #13 - pancreatitis",
+      "Overview",
+      "Observations",
+      "What are the causes of Pancreatitis?",
+      "How is the diagnosis made?",
+      "How do we classify severity of pancreatitis?",
+      "Investigation of Acute Pancreatitis",
+      "Management of Acute Pancreatitis",
+      "Specific Considerations",
+      "Complications",
+      "Key Take Home Messages",
+      "Further Reading",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "A previously well 48 year old male, presents to ED with a 48 hour history of severe epigastric pain radiating to his back. On surgical examination he is extremely tender with guarding.",
+    "keyTakeHomes": [
+      "Pancreatitis is a multi-system pro-inflammatory disease associated with many complications",
+      "The majority of presentations with pancreatitis are self-limiting",
+      "Severe Acute Pancreatitis mortality is approximately 40%",
+      "Early enteral feeding is preferred",
+      "Routine antibiotics are not required unless there is evidence of an infective complication"
+    ],
+    "primaryTopicIds": [
+      "3.7",
+      "4.9"
+    ],
+    "secondaryTopicIds": [
+      "3.9",
+      "4.4"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-14",
+    "caseNumber": "14",
+    "sortOrder": 14.0,
+    "title": "Miller Fisher Syndrome",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-14-miller-fisher-syndrome",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #14 - Miller Fisher syndrome",
+      "Overview",
+      "What is the likely diagnosis?",
+      "What investigations might be helpful?",
+      "What management would be appropriate?",
+      "When would you consider intubation?",
+      "Key Take Home Messages",
+      "Further Reading",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "A 34 year old woman presented to the Emergency Department with a two day history of progressively worsening double vision, followed by ataxia and slurred speech. She reports a diarrhoeal illness eight days ago, though this has now resolved. She is normally fit and well and takes no regular medication. Today she has noticed difficulty swallowing and feels breathless.",
+    "keyTakeHomes": [
+      "Guillain-Barré is largely a clinical diagnosis and obtaining a clear history from the patient is vital.",
+      "Forced vital capacity is useful in monitoring respiratory function, and alongside overall clinical assessment, can help assess need for intubation.",
+      "Autonomic dysfunction can be particularly pronounced in the peri-intubation period.",
+      "Critical care length of stay may be prolonged and patients may need extensive supportive care from a multidisciplinary team."
+    ],
+    "primaryTopicIds": [
+      "3.6",
+      "5.15"
+    ],
+    "secondaryTopicIds": [
+      "4.6",
+      "7.1"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-15",
+    "caseNumber": "15",
+    "sortOrder": 15.0,
+    "title": "Tumour Lysis Syndrome & Rasburicase-Induced Methaemoglobinaemia",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-15-rasburicase",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #15 - rasburicase",
+      "Overview",
+      "What diagnosis should be considered?",
+      "What biochemical abnormalities would you expect to see in Tumour Lysis Syndrome?",
+      "What is the cause of these biochemical abnormalities?",
+      "What initial management would be appropriate?",
+      "What is rasburicase?",
+      "What neurological complication of Tumour Lysis Syndrome is this patient at risk of and why?",
+      "What side effect of this drug class would you wish to investigate for?",
+      "Key Take Home Messages",
+      "Further Reading",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "A 48 year old woman recently commenced chemotherapy for a new diagnosis of acute myeloid leukaemia. She attends the Day Bed Unit to have routine bloods checked prior to her next dose of chemotherapy. Since her last assessment, she sprained her ankle and is taking regular ibuprofen. She also reports recent symptoms of muscle aches and cramps, diarrhoea, tingling in her fingers, and has been feeling extremely tired.",
+    "keyTakeHomes": [
+      "TLS is an emergency and most common in haematological malignancies.",
+      "TLS can develop even with preventative measures in place.",
+      "All patients with TLS should be on allopurinol or rasburicase for the remainder of chemotherapy duration."
+    ],
+    "primaryTopicIds": [
+      "3.1-haem",
+      "4.1"
+    ],
+    "secondaryTopicIds": [
+      "3.4",
+      "2.5"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-16",
+    "caseNumber": "16",
+    "sortOrder": 16.0,
+    "title": "Cerebral Oedema (DKA / Osmotic Demylination)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-16-cerebral-oedema",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #16 - cerebral oedema",
+      "Overview",
+      "What is your differential diagnosis?",
+      "What is your initial management?",
+      "What initial investigations would you perform?",
+      "How should this patient be managed?",
+      "What are the risk factors for cerebral oedema and raised ICP in fulminant liver failure?",
+      "How should this patient be managed?",
+      "How should this patient be managed to reduce the risk from cerebral oedema and intracranial hypertension?",
+      "Take home messages",
+      "Further Reading & References",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "A 22 year old woman presents to hospital with a 3 day history of abdominal pain and vomiting. Examination reveals that the patient is jaundiced and acutely confused (GCS 14/15). Blood results demonstrate pH 7.25, lactate 6.7, glucose 2 mmol/L, Na 135 mmol/L, K 3.2 mmol/L, urea 2 mmol/L, creatinine 69 μmol/L, ALT 7050 U/L, ALP 132 U/L, Bilirubin 82 μmol/L, INR 7.",
+    "keyTakeHomes": [
+      "Do not correct coagulopathy in patients with fulminant liver failure unless overt bleeding",
+      "Patients assessed for transplantation using Kings College Criteria",
+      "Transfer patients to Regional Liver Units early in a safe way with experienced anaesthetic /intensive care presence",
+      "Consider intubation prior to transfer, these patients deteriorate very quickly",
+      "Maintain therapeutic hypernatraemia and avoid hypotonic dextrose infusions"
+    ],
+    "primaryTopicIds": [
+      "3.6",
+      "4.8"
+    ],
+    "secondaryTopicIds": [
+      "3.1-endo",
+      "9.1"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-17",
+    "caseNumber": "17",
+    "sortOrder": 17.0,
+    "title": "Haemophagocytic Lymphohistiocytosis (HLH)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-17-haemophagocytic-lymphohistiocytosis-hlh",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #17 - Haemophagocytic Lymphohistiocytosis (HLH)",
+      "Overview",
+      "What is the differential diagnosis?",
+      "What is Haemophagocytic Lymphohistiocytosis (HLH)?",
+      "Triggers",
+      "What are the clinical features?",
+      "How is the diagnosis made?",
+      "What is the treatment?",
+      "Prognosis",
+      "Key Take Home Messages",
+      "References",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "A 74 year old gentleman is admitted to the critical care unit following a 3 week admission on the medical wards with pyrexia, malaise, lymphadenopathy and thrombocytopenia. A diagnosis of sepsis of unknown origin has been made and he has been treated with multiple courses of antibiotics. No clear focus of infection has been ascertained.",
+    "keyTakeHomes": [
+      "HLH should be suspected, and actively investigated, in any unwell patient with unexplained fever, cytopenias, progressive organ dysfunction and a failure to respond to intensive infection management. 3"
+    ],
+    "primaryTopicIds": [
+      "3.1-haem",
+      "2.8"
+    ],
+    "secondaryTopicIds": [
+      "3.9",
+      "4.2"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-18",
+    "caseNumber": "18",
+    "sortOrder": 18.0,
+    "title": "Myasthenic Crisis",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-18-myasthenic-crisis",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #18 - myasthenic crisis",
+      "Overview",
+      "How does Myasthenia gravis generally present?",
+      "What investigations should she have performed initially?",
+      "What are the red flags for an impending myasthenic crisis?",
+      "She requires transfer to ITU intubation and ventilation. What further investigations can be done to confirm a diagnosis of myasthenia gravis?",
+      "What about the Tensilon test?",
+      "What is the treatment of a myasthenic crisis?",
+      "What is the likely cause of her myasthenic crisis?",
+      "What’s her prognosis?",
+      "Key Take Home Messages",
+      "References",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "A 35 year old woman presents to the Emergency Department with 1 day history of fever, urinary frequency and left loin pain. She has a urine dip positive for leucocytes, nitrites, protein and blood and raised inflammatory markers. She is diagnosed with pyelonephritis and started on IV amoxicillin and gentamicin. 24 hours later she reports diplopia, dysphagia and breathlessness.",
+    "keyTakeHomes": [
+      "Myasthenia gravis is characterized by fatigable muscle weakness.",
+      "Patients with bulbar symptoms need close monitoring with regular vital capacity measurements.",
+      "Do not undertake a tensilon test lightly, this is generally reserved for neurologists with a special interest in myasthenia when there is diagnostic uncertainty. It can cause life-threatening complications.",
+      "Myasthenic crisis requires urgent recognition and management with high-dose steroids and intravenous immunoglobulin or plasma exchange."
+    ],
+    "primaryTopicIds": [
+      "3.6",
+      "4.6"
+    ],
+    "secondaryTopicIds": [
+      "4.1",
+      "7.3"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-19",
+    "caseNumber": "19",
+    "sortOrder": 19.0,
+    "title": "Thrombotic Thrombocytopenic Purpura (TTP)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-19-ttp",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #19 - TTP",
+      "Overview",
+      "Blood test results were:",
+      "Based on the information provided what is your likely differential diagnosis?",
+      "What other investigations may be helpful in making the diagnosis?",
+      "How do you distinguish between Disseminated Intravascular Coagulation, HUS, and TTP?",
+      "What is TTP?",
+      "What is the pathogenesis of TTP?",
+      "How is TTP managed/treated?",
+      "Key Take Home Messages",
+      "References",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "A 60 year old woman was admitted to hospital with a one week history of increasing confusion and malaise. She was discharged from hospital 2 weeks previously after receiving treatment for a non-ST-elevation myocardial infarction (with aspirin and ticlopidine). Abnormal findings on clinical examination are a low-grade temperature (37.4°C), GCS 12 (E3V4M5), jaundice, and petechiae over her arms and legs.",
+    "keyTakeHomes": [
+      "Causes for thrombocytopaenia can be multifactorial (related to consumption, destruction, decreased production, and sequestration)",
+      "Significantly low ADAMTS13 activity helps distinguishes TTP from other causes of thrombocytopaenia",
+      "Plasma exchange can be a lifesaving treatment in TTP"
+    ],
+    "primaryTopicIds": [
+      "3.1-haem",
+      "2.8"
+    ],
+    "secondaryTopicIds": [
+      "3.4",
+      "4.3"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-20",
+    "caseNumber": "20",
+    "sortOrder": 20.0,
+    "title": "Hypertensive Emergency",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-20-hypertension",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #20 - hypertension",
+      "Overview",
+      "What is the definition of hypertension?",
+      "How is hypertension classified?",
+      "How is malignant or accelerated hypertension defined?",
+      "What end-organ damage is commonly seen in malignant hypertension?",
+      "What are the common causes of secondary hypertension?",
+      "What is the likely diagnosis in this case, why has there been an acute decompensation?",
+      "What investigations would be useful to order in this case?",
+      "Given a suspected diagnosis of phaeochromocytoma, what is the appropriate immediate management in this case?",
+      "What is the appropriate ongoing management?",
+      "Key Take Home Messages",
+      "References",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "A 40 year old female presents to the Emergency Department with acute onset breathlessness, palpitations and haemoptysis. She is in acute respiratory distress and an ICU review is requested as she remains hypoxaemic on high-flow oxygen.",
+    "keyTakeHomes": [
+      "Malignant hypertension should be considered when measured blood pressure is >180/110mmHg with evidence of hypertension mediated end organ damage.",
+      "Initial investigations should focus on identifying a possible secondary cause of hypertension that may be amenable to specific treatment.",
+      "The choice of antihypertensive agent used should be tailored to the likely underlying cause."
+    ],
+    "primaryTopicIds": [
+      "1.1",
+      "3.1-card"
+    ],
+    "secondaryTopicIds": [
+      "3.6",
+      "4.1"
+    ],
+    "frcaOverlap": "partial"
+  },
+  {
+    "id": "cotm-21",
+    "caseNumber": "21",
+    "sortOrder": 21.0,
+    "title": "Diffuse Alveolar / Pulmonary Haemorrhage",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-21-pulmonary-haemorrhage",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #21 - pulmonary haemorrhage",
+      "Overview",
+      "What differential diagnosis are important to consider?",
+      "What are the causes of pulmonary haemorrhage?",
+      "What rate of blood loss constitutes life threatening pulmonary heamorrhage?",
+      "What is the initial management of suspected pulmonary haemorrhage?",
+      "What is the initial diagnostic investigation for pulmonary haemorrhage?",
+      "The case continued…",
+      "What additional investigations may be helpful?",
+      "What management should be initiated in ICU?",
+      "The case continued…",
+      "Key Take Home Messages",
+      "References",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "55 year old man presented to hospital with acute onset shortness of breath, cough and a multiple episodes of small volume haemoptysis. The patient reported several months of rhinitis, sinusitis, arthralgia, myalgia, fever and weight loss. Past medical history includes hypertension for which ramipril is taken.",
+    "keyTakeHomes": [
+      "Pulmonary haemorrhage can be life threatening and can be associated with high mortality",
+      "Clinical presentation may mimic multiple pathologies.",
+      "Initial aetiology may not be clear and treatment for potential underlying causes with resuscitation should be initiated early",
+      "CT thorax angiogram is the initial investigation of choice and can guide diagnosis, differentiate between diffuse alevolar and focal haemorrhage and also guide embolisation if appropriate.",
+      "Suspect pulmonary haemorrhage as a differential diagnosis in a patient with new anaemia, haemoptysis and hypoxic respiratory failure"
+    ],
+    "primaryTopicIds": [
+      "3.1-resp",
+      "3.1-rheum"
+    ],
+    "secondaryTopicIds": [
+      "5.5",
+      "4.6"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-22",
+    "caseNumber": "22",
+    "sortOrder": 22.0,
+    "title": "Intra-Abdominal Hypertension & Abdominal Compartment Syndrome",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-22-intraabdominal-hypertension",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #22 - intra-abdominal hypertension",
+      "Overview",
+      "What condition is important to consider?",
+      "How is intra-abdominal hypertension classified?",
+      "What are the causes of IAH?",
+      "Why is IAH clinically important?",
+      "How is IAH managed?",
+      "Key Take Home Messages",
+      "References",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "A 60 year old man is admitted to the intensive care unit with spontaneous bacterial peritonitis on a background of alcoholic liver disease. He is treated with appropriate antibiotics. However, following admission to the unit he continues to deteriorate and requires intubation. He becomes hypotensive requiring fluid resuscitation and vasopressor support, oliguric and requires high ventilatory pressures.",
+    "keyTakeHomes": [
+      "It is important to be vigilant and consider IAH as it can present insidiously in critically ill patients – consider when a distended abdomen is present and organ dysfunction worsens.",
+      "Do not rely on the IAP as a sole indicator of whether IAH is present.",
+      "Treatment is multi-factorial with no one strategy correct for all causes.",
+      "Decompressive laparotomy is an aggressive treatment with significant morbidity attached."
+    ],
+    "primaryTopicIds": [
+      "3.7",
+      "3.4"
+    ],
+    "secondaryTopicIds": [
+      "6.1",
+      "2.7"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-23",
+    "caseNumber": "23",
+    "sortOrder": 23.0,
+    "title": "Obstetric Critical Care & Severe SARS-CoV-2",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-23-obstetrics-sarscov2",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #23 - obstetrics & SARS-CoV-2",
+      "Overview",
+      "What is the risk profile of a pregnant woman with SARS-CoV-2?",
+      "Epidemiology",
+      "What are the common clinical findings in pregnant women with SARS-CoV-2?",
+      "How can we optimise oxygenation in this population?",
+      "What is the profile of pregnant women who have died in the UK from SARS-CoV-2?",
+      "What drugs are approved for management of pregnant women?",
+      "What about thromboprophylaxis?",
+      "Can pregnant and breastfeeding women get vaccinated?",
+      "What other major resources are there to provide up-to-date guidance on this topic?",
+      "Key Take Home Messages",
+      "References",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "A 34 year old primigravida of Asian ethnicity at a gestation of 36+4 and BMI 24 has presented to obstetric triage. She describes a persistent cough for the last 4 days which is getting worse and has been advised by her GP to attend for further investigation. She is otherwise fit and well, and has had a low-risk pregnancy with no concerning features.",
+    "keyTakeHomes": [
+      "Pregnant and postpartum women with COVID-19 in hospital are less likely to show signs and symptoms of infection compared to non-pregnant women",
+      "This patient population are at an increased risk of admission to ICU",
+      "Increasing maternal age, high BMI, and pre-existing comorbidities are risk factors for severe disease",
+      "The majority of women that died with SARS-CoV-2 in the initial MBRRACE Report were of black, Asian and minority ethnic groups",
+      "Pregnant women were not included in the original studies relating to proning for ARDS management. There are currently some case reports showing its safety in both awake and intubated pregnant women"
+    ],
+    "primaryTopicIds": [
+      "3.11",
+      "3.8"
+    ],
+    "secondaryTopicIds": [
+      "4.6",
+      "BS-PHYS-ENDO"
+    ],
+    "frcaOverlap": "partial"
+  },
+  {
+    "id": "cotm-24",
+    "caseNumber": "24",
+    "sortOrder": 24.0,
+    "title": "Acute Respiratory Failure in Haematology (PJP / Opportunistic)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-24-respiratory-failure",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #24 - respiratory failure",
+      "Overview",
+      "How is remission measured?",
+      "What are the types of Haematolopoietic Stem Cell Transplant (HSCT)/Bone Marrow Transplants (BMT), and what are the implications relating to each of those types of bone marrow transplants?",
+      "What are the complications after Bone Marrow Transplant?",
+      "What factors should be considered when deciding on the next stages of treatment?",
+      "Key take home messages",
+      "References",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "A 53 year old male currently on the Haematology ward is referred because of type 1 respiratory failure. He was diagnosed with acute myeloid leukaemia (AML) 3 months ago following a brief, non-specific illness where a spurious blood test demonstrated pancytopenia. He has no other health problems and his performance status is 1. He was admitted to hospital 2 months ago for intensive AML treatment.",
+    "keyTakeHomes": [
+      "The most common reason for ICU referral in a patient with Haematology malignancy is severe sepsis and respiratory failure",
+      "Disease specific prognosis is not a good indicator of ICU mortality",
+      "Historically, haematological malignancy patients had high mortality on ICU; however there has been a marked improvement in mortality in the past 10 years leading to recommendations for an ICU trial of up to 5 day"
+    ],
+    "primaryTopicIds": [
+      "3.1-resp",
+      "3.1-haem"
+    ],
+    "secondaryTopicIds": [
+      "4.2",
+      "5.5"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-25",
+    "caseNumber": "25",
+    "sortOrder": 25.0,
+    "title": "ANCA-Associated Vasculitis",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-25-anca-vasculitis",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #25 - ANCA vasculitis",
+      "Overview",
+      "What is your next step in her management?",
+      "What investigations does she need?",
+      "Typical features and complications of ANCA Vasculitis",
+      "What is the management of ANCA vasculitis?",
+      "What is the prognosis of ANCA vasculitis?",
+      "Key take home messages",
+      "References",
+      "Further Reading",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "A 61 year old lady presents to hospital with lethargy, generalised aches and pains, cough and 2 episodes of loose stool. She has a past medical history of type 2 diabetes, hypertension and obesity. Drug history is as follows: Metformin 1g BD, Empaglaflozin 10mg OD, Ramipril 5mg OD, Simvastatin 40mg OD, Furosemide 20mg OD, Paracetamol 1g PRN.",
+    "keyTakeHomes": [
+      "Around 10% of AKI are intrinsic in nature and easily misdiagnosed.",
+      "Blood on urine dipstick in AKI in the absence of trauma (catheterisation or UTI) should raise the suspicion of glomerulonephritis and the following screening tests sent",
+      "Serum Electrophoresis",
+      "Urine should also be sent for spot urine protein-creatinine ratio",
+      "Involve the renal team early in any suspected glomerulonephritis or renal vasculitis as treatment is specialised and early treatment corresponds with less over all morbidity."
+    ],
+    "primaryTopicIds": [
+      "3.1-rheum",
+      "3.4"
+    ],
+    "secondaryTopicIds": [
+      "2.8",
+      "3.1-resp"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-26",
+    "caseNumber": "26",
+    "sortOrder": 26.0,
+    "title": "Paracetamol Overdose & Acute Liver Failure",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-26-liver-failure",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #26 - liver failure",
+      "Overview",
+      "What are the symptoms and signs of paracetamol toxicity?",
+      "What are the clinical features of fulminant liver failure?",
+      "What investigations are important to consider in paracetamol overdose?",
+      "What is the management of a patient following paracetamol overdose?",
+      "What is the management of a patient with acute liver failure due to paracetamol overdose?",
+      "What are the King’s College Criteria for prediction of the need for liver transplantation?",
+      "Key Take Home Messages",
+      "Further Reading",
+      "Case Of The Month Archive"
+    ],
+    "clinicalSummary": "A 40 year old lady presented to hospital with decreasing conscious level. She was found by her partner with empty paracetamol packaging on the floor. In the Emergency Department, her conscious level continued to deteriorate to GCS 6 (E1V1M4) and she was intubated and ventilated. Initial investigations showed paracetamol induced hepatotoxicity, but no disturbance in liver synthetic function.",
+    "keyTakeHomes": [
+      "Paracetamol toxicity is a common cause of hepatic necrosis and failure, blood level > 250mg/kg can cause hepatic necrosis.",
+      "Patients with paracetamol induced hepatotoxicity should be discussed early with the regional liver centre.",
+      "Patients with severe liver failure are likely to need prompt resuscitation.",
+      "Avoid correction of coagulopathy unless the patient is actively bleeding.",
+      "There are criteria for determining if a patient should be considered for a liver transplant (for example the King’s College Criteria)."
+    ],
+    "primaryTopicIds": [
+      "3.5",
+      "3.10"
+    ],
+    "secondaryTopicIds": [
+      "4.1",
+      "BS-PHYS-GI"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-27",
+    "caseNumber": "27",
+    "sortOrder": 27.0,
+    "title": "Severe Rhabdomyolysis",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-27-rhabdomyolysis",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #27 - rhabdomyolysis",
+      "Overview",
+      "Investigations",
+      "What are the presenting issues for this patient?",
+      "What is rhabdomyolysis and what are the causes?",
+      "How does rhabdomyolysis cause renal failure?",
+      "What investigations are important in suspected rhabdomyloysis?",
+      "Tenets of Treatment",
+      "Controversies with fluid management",
+      "Key Take Home Messages",
+      "References",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "A 75 year old man presented to the Emergency Department with a 1 week history of progressive proximal leg weakness, a subsequent fall and resultant long lie on his living room floor. On arrival he was noted to be short of breath and had SpO2. He was previously fit and well other than hypercholesterolaemia treated with simvastatin. Social history included alcohol intake of 30 units per week.",
+    "keyTakeHomes": [
+      "Rhabdomyolysis is multi-factorial in aetiology",
+      "Renal failure is a significant concern, is present in up to 65% of cases 2 and can occur with relatively modest CK levels",
+      "Urine dip stick is falsely positive for blood in the presence of myoglobin.",
+      "Evidence supports early and aggressive fluid resuscitation with the maintenance of high urine output to attempt to avoid renal failure."
+    ],
+    "primaryTopicIds": [
+      "3.1-rheum",
+      "3.4"
+    ],
+    "secondaryTopicIds": [
+      "4.8",
+      "4.7"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-28",
+    "caseNumber": "28",
+    "sortOrder": 28.0,
+    "title": "Cardiac Tamponade",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-28-cardiac-tamponade",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #28 Cardiac Tamponade",
+      "Overview",
+      "Investigations",
+      "What is the most likely diagnosis?",
+      "What clinical signs may be present?",
+      "What is Cardiac Tamponade?",
+      "What other differentials may be considered?",
+      "What is the first investigation that should be performed?",
+      "What is the definitive emergency management?",
+      "Key Take Home Messages",
+      "References",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "You are called to see a 52-year-old gentleman on the coronary care unit who was admitted with a myocardial infection 3 days ago. He is complaining of chest pain and shortness of breath.",
+    "keyTakeHomes": [
+      "Cardiac tamponade is medical emergency",
+      "Early diagnosis is crucial with hypotension and pulsus paradoxus >10mmHg being key signs of instability",
+      "Emergency management is with pericardiocentesis"
+    ],
+    "primaryTopicIds": [
+      "3.1-card",
+      "5.13"
+    ],
+    "secondaryTopicIds": [
+      "3.3",
+      "2.6"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-29",
+    "caseNumber": "29",
+    "sortOrder": 29.0,
+    "title": "Paediatric Bronchiolitis",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-29-bronchiolitis",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #29 Bronchiolitis",
+      "Overview",
+      "Investigations",
+      "What differentials do you have in mind?",
+      "What investigations would you order?",
+      "What is Bronchiolitis?",
+      "What are the features of severe bronchiolitis?",
+      "How would you manage Jacob?",
+      "What clinical syndrome is Jacob experiencing?",
+      "Key Take Home Messages",
+      "References",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "It’s February and a concerned mother brings in her 4-month-old boy, Jacob, to the paediatric emergency department. After two days of fever and runny nose, his mother, Janice, takes him to the General Practitioner. Today, Janice is concerned by his chesty cough and audible wheeze. Her pregnancy, labour and delivery were uncomplicated. She smoked throughout the pregnancy and continues to do so.",
+    "keyTakeHomes": [
+      "Features of severe bronchiolitis include severe hypoxaemia, increased work of breathing, worsening episodes of apnoea, and inability to feed by mouth because of respiratory distress",
+      "Management is mostly supportive (oxygen and nutrition), although some children will require non-invasive or invasive ventilation",
+      "Bronchiolitis can occur throughout the year"
+    ],
+    "primaryTopicIds": [
+      "9.1",
+      "5.1"
+    ],
+    "secondaryTopicIds": [
+      "4.6",
+      "BS-ANAT-RESP"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-30",
+    "caseNumber": "30",
+    "sortOrder": 30.0,
+    "title": "Acute Aortic Dissection",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-30-aortic-dissection",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #30 Aortic Dissection",
+      "Overview",
+      "What are the differential diagnoses and how would investigate them?",
+      "The CTA for this gentleman has revealed a Stanford type B aortic dissection. How does the anatomy effect the pathophysiology and classification?",
+      "What are the goals of initial management for this gentleman?",
+      "How does classification influence further management?",
+      "What are the potential complications following open repair of the dissection?",
+      "What ongoing follow up will he need?",
+      "Key Take Home Messages",
+      "References",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "The emergency department refers a 72-year-old gentleman who woke up this morning with excruciating pain in his chest and between his scapulae, which he describes as ‘tearing’. He is known to have hypertension and has a 50 pack-year history of smoking. On examination he has a heart rate of 103 beats-per-minute (BPM) and a blood pressure (BP) of 190/101mmHg in the right arm and 171/97mmHg in the left.",
+    "keyTakeHomes": [
+      "Aortic dissection presents most commonly with chest and back pain",
+      "Dissection is diagnosed with CTA and classified by anatomical location",
+      "General management includes resuscitation, analgesia, and BP control",
+      "Type A dissections are usually managed surgically, and type B are managed either medically or endovascularly"
+    ],
+    "primaryTopicIds": [
+      "3.1-card",
+      "2.6"
+    ],
+    "secondaryTopicIds": [
+      "1.1",
+      "6.2"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-31",
+    "caseNumber": "31",
+    "sortOrder": 31.0,
+    "title": "Mitral Stenosis & Right Ventricular Failure",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-31-mitral-stenosis-and-rv-failure",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #31 Mitral stenosis and RV failure",
+      "Overview",
+      "What is the differential diagnosis for her presentation?",
+      "How do you classify Mitral Stenosis (MS) and when is it usually symptomatic?",
+      "What are the clinical features of Mitral Stenosis?",
+      "What are the causes of Mitral Stenosis?",
+      "What are the pathophysiologic features of Mitral Stenosis?",
+      "What is the pathophysiology of Right Ventricular failure?",
+      "What are the clinical features of Right Ventricular failure?",
+      "What haemodynamic goals need to be achieved to further optimise her treatment and improve outcome?",
+      "Take Home Messages",
+      "Further reading",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "A 42 year old female, presents to the Emergency Department with worsening shortness of breath. She has been unwell for a few days with increasing breathlessness and cough, which isn’t relieved with inhalers. She also reports increasing swelling of her feet and legs over the past 2 weeks.",
+    "keyTakeHomes": [
+      "Mitral stenosis, especially of Rheumatic origin usually has a slow progression and presents when there is an acute decompensation (for example the development of new atrial fibrillation).",
+      "Acute RV failure is seen with increasing frequency in ICU’s and is especially hard to treat when a patient with pre-existing pulmonary hypertension develops ARDS. Initial management should focus on determining the…"
+    ],
+    "primaryTopicIds": [
+      "3.1-card",
+      "3.3"
+    ],
+    "secondaryTopicIds": [
+      "4.4",
+      "BS-PHYS-CV"
+    ],
+    "frcaOverlap": "partial"
+  },
+  {
+    "id": "cotm-32",
+    "caseNumber": "32",
+    "sortOrder": 32.0,
+    "title": "Diagnosis of Death Using Neurological Criteria (Brainstem Death)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-32-brain-stem-death-0",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #32 Brain Stem Death",
+      "Overview",
+      "How does the “M” score of the GCS assessment correlate with neurological function?",
+      "What is the physiological response to tonsillar herniation?",
+      "Why does Diabetes Insipidus occur in patients with raised ICP?",
+      "What is Brain-stem Death?",
+      "What are the preconditions for Brain-stem Death testing?",
+      "What are the reflex arcs involved in each brain-stem test?",
+      "What are the “red flags” patient groups?",
+      "Take Home Messages",
+      "References"
+    ],
+    "clinicalSummary": "A 61 year old gentleman was admitted to the Emergency Department following a witnessed sudden collapse. On initial assessment in the Resuscitation Room, he was noted to be tachycardic (120 bpm) and hypertensive (186/94 mmHg). His GCS was 9 (E2V3M4). There were no external signs of trauma or any other injury. Shortly after admission his GCS deteriorated to 5 (E1V2M2) necessitating intubation and ventilation.",
+    "keyTakeHomes": [
+      "The motor score of the GCS correlates more closely to brain function compared to the Eyes or Voice components.",
+      "Recognition of the pathophysiological response to increasing ICP and subsequent tonsillar herniation is vital to ensure prompt medical and/or surgical treatment can be instigated therefore minimising secondary…",
+      "The definition and criteria for diagnosing brainstem death are clearly outlined within the “Diagnosis of Death using Neurological Criteria” form which is available on the FICM website.",
+      "These criteria are designed to test the function of as many or the Cranial Nerves as possible. Knowledge of the anatomy of the reflex arcs involved will aid understanding of this testing process."
+    ],
+    "primaryTopicIds": [
+      "8.4",
+      "8.5"
+    ],
+    "secondaryTopicIds": [
+      "8.2",
+      "12.12"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-33",
+    "caseNumber": "33",
+    "sortOrder": 33.0,
+    "title": "Toxic Shock Syndrome",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-33-toxic-shock-syndrome-0",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What are the differential diagnoses?",
+      "What causes Toxic Shock Syndrome (TSS)?",
+      "What is the epidemiology of Toxic Shock Syndrome (TSS)?",
+      "How is TSS diagnosed?",
+      "Case Definition for the Streptococcal Toxic Shock Syndrome",
+      "What is the management?",
+      "What are the possible complications?",
+      "Take Home Messages",
+      "References",
+      "Case of the Month Document Archive"
+    ],
+    "clinicalSummary": "A 22-year-old woman presents to the Emergency Department with fever, chills, headache, muscle aches, and a diffuse erythematous rash resembling sunburn over her body. Her symptoms have developed over the past 48 hours. Of note, she had an insect bite on her left calf 5 days ago that caused some local cellulitis. She has no significant past medical history or recent travel history.",
+    "keyTakeHomes": [
+      "TSS is a rare but life-threatening syndrome that affects previously healthy patients",
+      "Multisystem involvement including skin rash/desquamation",
+      "Early antibiotics and source control together with supportive intensive care measures are the mainstay of treatment"
+    ],
+    "primaryTopicIds": [
+      "3.1-rheum",
+      "3.9"
+    ],
+    "secondaryTopicIds": [
+      "4.2",
+      "3.3"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-34",
+    "caseNumber": "34",
+    "sortOrder": 34.0,
+    "title": "Carbon Monoxide Poisoning",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-34-carbon-monoxide-poisoning-1",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #34 Carbon Monoxide Poisoning",
+      "Overview",
+      "What are the possible differential diagnoses of reduced GCS in this patient?",
+      "What are the clinical features of Carbon Monoxide poisoning?",
+      "What are the causes of CO poisoning?",
+      "What is the pathophysiology of CO poisoning?",
+      "What changes in brain imaging can be seen in CO poisoning?",
+      "What is the initial management of CO poisoning?",
+      "What is the long-term prognosis?",
+      "Take Home Messages",
+      "Further reading & materials referenced from"
+    ],
+    "clinicalSummary": "A 46 year old male was brought in by ambulance to the Emergency Department after being found by friends in an unresponsive state. On arrival, a nasopharyngeal airway was in situ, SpO2 were 98% on 15L/min oxygen via a non-rebreathe mask, heart rate was 92 beats per minute and blood pressure was 140/95. GCS was 7 (E2V2M3).",
+    "keyTakeHomes": [
+      "CO poisoning should be diagnosed in the presence of the triad of:",
+      "Symptoms of CO poisoning",
+      "History/evidence of CO/smoke exposure",
+      "Elevated COHb levels",
+      "However, it is important to remember that in the clinical environment the presentation can be ambiguous and CO poisoning should remain on the differential list of diagnoses for patients admitted with reduced GCS. If…"
+    ],
+    "primaryTopicIds": [
+      "3.10",
+      "2.5"
+    ],
+    "secondaryTopicIds": [
+      "5.1",
+      "BS-PHYS-RESP"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-35",
+    "caseNumber": "35",
+    "sortOrder": 35.0,
+    "title": "Calcium Channel Blocker Overdose",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-35-calcium-channel-blocker-overdose",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What are the signs and symptoms of calcium channel blocker toxicity?",
+      "What is the mechanism of toxicity?",
+      "What Investigations would you perform?",
+      "What is the management of calcium channel blocker overdose?",
+      "Hyperinsulinaemic euglycaemia (HIE)",
+      "Key Take Home Messages",
+      "References"
+    ],
+    "clinicalSummary": "A 27 year old lady presents to the Emergency Department having taken an unknown quantity of her father’s diltiazem following a family argument. On arrival she is drowsy, pale and cold peripherally. Her BP is 64/40 mmHg, HR 60 bpm and a venous blood gas shows a metabolic acidosis with lactate of 4 mmol/L.",
+    "keyTakeHomes": [
+      "Calcium channel toxicity can cause severe cardiac and metabolic derangement",
+      "Consider Hyperinsulinaemic euglycaemia treatment"
+    ],
+    "primaryTopicIds": [
+      "3.10",
+      "3.3"
+    ],
+    "secondaryTopicIds": [
+      "4.4",
+      "4.5"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-36",
+    "caseNumber": "36",
+    "sortOrder": 36.0,
+    "title": "The Collapsed Neonate",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-36-collapsed-neonate",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What’s the most likely cause?",
+      "How do you initiate management?",
+      "Where is the best place to obtain a blood gas?",
+      "What should you do next?",
+      "You suspect a congenital cardiac cause presenting due to duct closure. What are the three main duct dependent conditions that lead to neonatal collapse?",
+      "What medication needs to be started and at what dose?",
+      "But most texts suggest commencing at lower doses?",
+      "What are the benefits of anaesthetising and ventilating other than treating and preventing apnoeas secondary to prostaglandin infusion?",
+      "How much oxygen should I ventilate my patient in?",
+      "Are any other drugs necessary at this stage?",
+      "What other procedures may be performed? What preliminary investigations need to be sent?",
+      "What other diagnoses can result in neonatal collapse?",
+      "Key Take Home Messages",
+      "References/further reading"
+    ],
+    "clinicalSummary": "A male infant presents to the emergency department at one week of age. He is pale and floppy. He was born by SVD at term weighing 3.5kg and discharged without complication. There were no risk factors for neonatal sepsis. The baby’s mother describes poor feeding. He has a respiratory rate of 70 with mild intercostal recession and pulse oximetry saturations of 65%.",
+    "keyTakeHomes": [
+      "Initial resuscitation follows general principles. Hypoxaemia kills so don’t be afraid to use oxygen in the initial resuscitation.",
+      "Aim for a mean arterial pressure of 40 in the term neonate. If no response or patient worsening with fluid resuscitation, start peripheral inotropes.",
+      "Duct dependent congenital cardiac disease usually presents in the first two weeks of life when the duct closes but it is worth starting a prostaglandin infusion up until 1 month of age.",
+      "Start with a high dose prostaglandin infusion to open the duct (50-100ng/kg/min).",
+      "Always give antibiotics and acyclovir and check an ammonia."
+    ],
+    "primaryTopicIds": [
+      "9.1",
+      "3.3"
+    ],
+    "secondaryTopicIds": [
+      "1.1",
+      "BS-ANAT-CV"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-37",
+    "caseNumber": "37",
+    "sortOrder": 37.0,
+    "title": "Diabetic Ketoacidosis (DKA)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-37-diabetic-ketoacidosis",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What is the most likely diagnosis?",
+      "What is Diabetic Ketoacidosis?",
+      "What is the diagnostic triad of Diabetic Ketoacidosis?",
+      "What is the pathophysiology of Diabetic Ketoacidosis?",
+      "What are the precipitants of Diabetic Ketoacidosis?",
+      "What are the clinical features of Diabetic Ketoacidosis?",
+      "What investigations would you consider in this patient?",
+      "How would you manage this patient with Diabetic Ketoacidosis ?",
+      "What are the treatment goals in Diabetic Ketoacidosis?",
+      "What markers of severity may lead to admission to Critical Care?",
+      "When would you consider stopping the Intravenous insulin infusion and restart subcutaneous insulin regime?",
+      "What are the complications of Diabetic ketoacidosis?",
+      "Take Home Messages:",
+      "Further Reading"
+    ],
+    "clinicalSummary": "A 27 year old man presents to the Emergency Department with decreased conscious level. He has a past medical history of type 1 diabetes mellitus. On examination, his airway is patent, respiratory rate is 24 breaths per minute, SpO2 94% on room air, breath sounds are vesicular with no added sounds, he has cool peripheries and GCS of 11 (E2V4M5). A venous blood gas is taken; this reveals pH 7.27, PCO2 3.",
+    "keyTakeHomes": [
+      "DKA is a complex metabolic state presenting with a triad of hyperglycaemia, acidosis and ketonemia",
+      "Fixed-rate intravenous insulin infusion (FRIII) is recommended in Diabetic Ketoacidosis (0.1 units/kg/hour)",
+      "If the blood glucose is <14 mmol/L, then 10% glucose should be given alongside normal saline; insulin infusion should be continued to switch of the ketogenesis",
+      "If the patient takes long-acting insulin, this should be continued at the usual dose and time",
+      "Potassium imbalance is more common during the treatment of DKA, so it should be closely monitored and replaced as required"
+    ],
+    "primaryTopicIds": [
+      "3.1-endo",
+      "4.8"
+    ],
+    "secondaryTopicIds": [
+      "2.5",
+      "4.4"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-38",
+    "caseNumber": "38",
+    "sortOrder": 38.0,
+    "title": "Acute Spinal Cord Injury",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-38-spinal-cord-injury",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What are the key priorities in this situation?",
+      "What are your ongoing concerns with this patient?",
+      "What is the difference between neurogenic and spinal shock?",
+      "Why might patients with a high C-spine injury following trauma develop respiratory compromise?",
+      "Is there evidence for pharmacological prevention of secondary spinal cord injury?",
+      "Take Home Messages",
+      "References"
+    ],
+    "clinicalSummary": "A pre-alert has been received for a 25-year-old man who has fallen from a high wall while intoxicated. He is being transferred to your hospital with full spinal immobilisation in place. On arrival in the Emergency Department, he is on a spinal board, has a cervical spine collar in situ with three-point immobilisation of the head, and is conversant but agitated.",
+    "keyTakeHomes": [
+      "Early assessment and scrupulous management of traumatic spinal cord injury is key to preventing secondary injury.",
+      "High spinal injuries, above T6, carry a significant risk of haemodynamic instability through either neurogenic or spinal shock.",
+      "Injuries above C5 may compromise diaphragmatic function and necessitate ventilatory support."
+    ],
+    "primaryTopicIds": [
+      "3.6",
+      "6.5"
+    ],
+    "secondaryTopicIds": [
+      "1.5",
+      "BS-PHYS-NEURO"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-39",
+    "caseNumber": "39",
+    "sortOrder": 39.0,
+    "title": "Traumatic Brain Injury",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-39-traumatic-brain-injury",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What investigations would you prioritise?",
+      "Would you consider intubation?",
+      "CT results",
+      "The evolution of traumatic brain injury",
+      "Treating raised intracranial pressure (ICP)",
+      "Take Home Messages",
+      "References"
+    ],
+    "clinicalSummary": "A 23-year-old man presents to A&E having sustained a blunt force trauma to his head outside a nightclub. On arrival, he has just vomited for the second time and is confused. He is aggressive and claims not to remember the events. He shouts at you that he has no other medical problems, and no collateral history is available. There is an obvious red swelling above his right brow ridge.",
+    "keyTakeHomes": [
+      "The presence of a severe brain injury may not be immediately obvious at presentation, so a heightened clinical suspicion and early CT imaging is critical",
+      "Lesions can equally evolve rapidly and insidiously; an early discussion with specialist centres should take place",
+      "ICP should be treated in a stepwise manner in close collaboration with neurosurgical colleagues",
+      "Treatment escalation can occur in a matter of hours, such that some elements may be skipped for pragmatism",
+      "A sustained rise in ICP can both lead to a catastrophic decrease in cerebral blood flow and herniation of brain structures, resulting in brain death"
+    ],
+    "primaryTopicIds": [
+      "3.6",
+      "1.5"
+    ],
+    "secondaryTopicIds": [
+      "6.3",
+      "BS-PHYS-NEURO"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-40",
+    "caseNumber": "40",
+    "sortOrder": 40.0,
+    "title": "Acute Respiratory Distress Syndrome (ARDS)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-40-ards-acute-respiratory-distress-syndrome",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What is the likely reason for his chest x-ray appearances?",
+      "What is the definition of ARDS?",
+      "What are the common precipitants of ARDS?",
+      "How would you investigate a patient with ARDS?",
+      "What are the ARDSnet recommendations for ventilation in this patient group?",
+      "What are potential physiological benefits of proning?",
+      "What is the evidence for prone ventilation?",
+      "Is there a role for steroids in patients with ARDS?",
+      "What is ECMO? What are the respiratory indications and contraindications?",
+      "What is the evidence base for ECMO in ARDS?",
+      "What is the morbidity and mortality in patients receiving ECMO therapy?",
+      "Take home messages",
+      "References"
+    ],
+    "clinicalSummary": "A 40-year-old gentleman with no past medical history of note presents to the Emergency Department with increasing shortness of breath, productive cough, fever and pleuritic right sided chest pain for 7 days. On assessment he is noted to be tachycardic (heart rate 110 bpm), tachypnoeic (respiratory rate 30 breaths/minutes), febrile (temperature 38.",
+    "keyTakeHomes": [
+      "Detailed history, examination and laboratory analysis along with low suspicion index are crucial for early identification of ARDS",
+      "Applying lung protective ventilation along with cautious fluid therapy can help reduce the mortality and long-term morbidity associated with ARDS",
+      "For rapidly failing with severe hypoxaemia cases, early consideration of prone positioning as well as referral for ECMO therapy should be considered"
+    ],
+    "primaryTopicIds": [
+      "3.8",
+      "4.6"
+    ],
+    "secondaryTopicIds": [
+      "4.5",
+      "BS-PHYS-RESP"
+    ],
+    "frcaOverlap": "partial"
+  },
+  {
+    "id": "cotm-41",
+    "caseNumber": "41",
+    "sortOrder": 41.0,
+    "title": "Posterior Reversible Encephalopathy Syndrome (PRES)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-41-posterior-reversible-encephalopathy-syndrome-pres",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #41 Posterior Reversible Encephalopathy Syndrome (PRES)",
+      "Overview",
+      "What are the next investigations should you consider?",
+      "At this point, what diagnoses are you considering?",
+      "What is Posterior Reversible Encephalopathy Syndrome (PRES)?",
+      "What is the aetiology of PRES?",
+      "What are the associated features of PRES? [1]",
+      "What differential diagnoses should you consider?",
+      "How can a diagnosis of PRES be confirmed?",
+      "How would you manage a patient with PRES?",
+      "What is the Prognosis?",
+      "Take Home Messages",
+      "References"
+    ],
+    "clinicalSummary": "A 51 year old woman is referred from the medical team. She had been admitted with new onset confusion, blurred vision and headache. She has had two tonic-clonic seizures in hospital and the medical registrar is concerned that she is in status epilepticus. She had a background of SLE. You admit her to the intensive care unit for seizure management. She requires intubation and ventilation to achieve this.",
+    "keyTakeHomes": [
+      "There is a broad spectrum of presenting features in PRES. The most common are hypertension, encephalopathy, seizures, headache and visual disturbance",
+      "Suspect the diagnosis in patients with risk factors including any cause of hypertension, or endothelial dysfunction, or associated drugs",
+      "There is not one diagnostic test, however the most strongly predictive test is by demonstrating vasogenic oedema on MRI",
+      "Actively assess the differential and exclude alternative pathologies",
+      "Treatment is supportive and includes blood pressure management, therapies to reduce cerebral oedema, and treating any precipitant"
+    ],
+    "primaryTopicIds": [
+      "3.6",
+      "3.11"
+    ],
+    "secondaryTopicIds": [
+      "1.1",
+      "2.6"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-42",
+    "caseNumber": "42",
+    "sortOrder": 42.0,
+    "title": "Maternal Collapse & Peripartum Cardiac Arrest",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-42-maternal-collapse",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #42 Maternal Collapse",
+      "Overview",
+      "What are the differentials?",
+      "During the resuscitation you notice bleeding from the cannula sites - what is the most likely diagnosis now?",
+      "What are the risk factors for AFE?",
+      "What is the pathophysiology?",
+      "What are the diagnostic criteria for AFE?",
+      "What are the priorities of management?",
+      "Take Home Messages",
+      "References"
+    ],
+    "clinicalSummary": "Case of the Month #42 Maternal Collapse",
+    "keyTakeHomes": [
+      "Maternal collapse has a wide differential diagnosis",
+      "AFE is rare but rapidly progressive condition with a high morbidity and mortality",
+      "Early recognition and prompt resuscitation is the mainstay of treatment"
+    ],
+    "primaryTopicIds": [
+      "3.11",
+      "1.2"
+    ],
+    "secondaryTopicIds": [
+      "1.1",
+      "BS-PHYS-ENDO"
+    ],
+    "frcaOverlap": "partial"
+  },
+  {
+    "id": "cotm-43",
+    "caseNumber": "43",
+    "sortOrder": 43.0,
+    "title": "Refeeding Syndrome",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-43-refeeding-syndrome",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What parameters and investigations would you consider as part of nutritional assessment?",
+      "What is Refeeding syndrome?",
+      "What is the pathogenesis of hypophosphatemia?",
+      "What are the features of established Refeeding syndrome?",
+      "Which patients are at high risk of developing Refeeding syndrome?",
+      "How would you initiate feeding in a severely malnourished patient?",
+      "What organ dysfunction can result from Refeeding syndrome?",
+      "Take Home Messages",
+      "References"
+    ],
+    "clinicalSummary": "Key words: Refeeding syndrome, Anorexia nervosa, Hypophosphatemia, Eating disorders. A 22 year old female was admitted to the Acute Assessment Unit with shortness of breath. She has a past history of anxiety and depression. The history revealed that she was refusing to eat anything for over a week and was losing weight over the last few months. Her BMI was 13.",
+    "keyTakeHomes": [
+      "Refeeding syndrome can be fatal",
+      "An average incidence of hypophosphatemia is 14%",
+      "Patients who weigh <70% of their ideal body weight are at the highest risk of developing Refeeding syndrome",
+      "Consider multi-specialty involvement (Medical, Intensive Care, Dietician, Psychiatry and Psychology) at an early stage",
+      "Routine electrolyte monitoring"
+    ],
+    "primaryTopicIds": [
+      "4.9",
+      "4.8"
+    ],
+    "secondaryTopicIds": [
+      "BS-PHYS-GI",
+      "3.2"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-44",
+    "caseNumber": "44",
+    "sortOrder": 44.0,
+    "title": "High Anion Gap Metabolic Acidosis (5-Oxoproline / Pyroglutamic Acid)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-44-high-anion-gap-metabolic-acidosis",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What are the possible causes for hypotension in this patient?",
+      "Additional clinical information",
+      "Why are some values incalculable on the blood gas?",
+      "How is the anion gap calculated?",
+      "What is the albumin correction for the anion gap?",
+      "The case continued….",
+      "Calculate the corrected anion gap.",
+      "What are the causes of a high anion gap metabolic acidosis (HAGMA)?",
+      "What are the most likely causes of a HAGMA in this case?",
+      "What is euglycaemic DKA?",
+      "How should this case be managed?",
+      "Take home messages:",
+      "Further reading"
+    ],
+    "clinicalSummary": "A 66-year-old male is brought into the Emergency Department by ambulance with reduced consciousness and severe agitation. The patient had complained of chest, abdominal and back pain at home. He has a past medical history of type 2 diabetes mellitus, hypertension, ischaemic heart disease (with coronary stents) and an implantable cardiac electronic device (CRT-D).",
+    "keyTakeHomes": [
+      "A broad differential exists when a patient presents with undifferentiated shock.",
+      "The clinical history and medical/drug history provide vital information.",
+      "There are numerous causes of a high anion gap metabolic acidosis (HAGMA). More than one cause may be present.",
+      "‘GOLDMARK’ and ‘MUDPILES’ are useful mnemonics to remember causes of HAGMA.",
+      "Derangements of albumin should be corrected for, otherwise calculation of the anion gap may be erroneous."
+    ],
+    "primaryTopicIds": [
+      "4.8",
+      "2.5"
+    ],
+    "secondaryTopicIds": [
+      "4.1",
+      "3.10"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-45-1",
+    "caseNumber": "45 (Part 1)",
+    "sortOrder": 45.1,
+    "title": "Major Obstetric Haemorrhage — Part 1 (Initial Resuscitation)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-45-major-obstetric-haemorrhage-part-1",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What is Major Obstetric Haemorrhage (MOH)?",
+      "Epidemiology of MOH",
+      "What are the Causes of MOH?",
+      "What are the key pathophysiological principles of MOH?",
+      "What are the methods for quantitative blood loss measurement?",
+      "What is your immediate and ongoing clinical management?",
+      "Important points",
+      "What physiological parameters must be optimised?",
+      "Take Home Messages",
+      "References"
+    ],
+    "clinicalSummary": "A 39-year-old grand multipara (Gravida 7 Para 5) presented to the Labour Ward actively labouring at term. Apart from a long history of smoking, she was otherwise fit and well with a BMI of 28. Her obstetric history included one forceps assisted delivery, followed by a miscarriage and then four vaginal deliveries. She laboured quickly and delivered a healthy baby girl within an hour and a half of arrival.",
+    "keyTakeHomes": [
+      "Major Obstetric Haemorrhage (MOH) is a leading cause of maternal morbidity and mortality worldwide.",
+      "Postpartum Haemorrhage (PPH) is the leading cause of MOH in the UK.",
+      "A coordinated, multidisciplinary team approach to the management of MOH is essential.",
+      "Quantitative blood loss measurement should be employed during all births, but especially when blood loss is ongoing.",
+      "The OBSCymru 4 stage protocol allows early staging of bleeding and appropriate treatment."
+    ],
+    "primaryTopicIds": [
+      "3.11",
+      "4.3"
+    ],
+    "secondaryTopicIds": [
+      "3.3",
+      "4.4"
+    ],
+    "frcaOverlap": "partial"
+  },
+  {
+    "id": "cotm-45-2",
+    "caseNumber": "45 (Part 2)",
+    "sortOrder": 45.2,
+    "title": "Major Obstetric Haemorrhage — Part 2 (Coagulopathy & Ongoing Care)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-45-major-obstetric-haemorrhage-part-2",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What about point of care coagulation testing (ROTEMÒ/ TEGÒ)?",
+      "What are the principles of ROTEM and TEG?",
+      "How do POC coagulation results translate to clinical practice?",
+      "What are specific measures for controlling MOH?",
+      "What is the care following MOH?",
+      "Take Home Messages",
+      "References"
+    ],
+    "clinicalSummary": "Assessment and Management of Coagulopathy and Specifics of Management of Ongoing MOH. In part 1, you were presented with a 39-year-old multipara who suffered a postpartum haemorrhage (PPH) following a normal vaginal delivery which progressed to Major Obstetric Haemorrhage. Despite timely and appropriate initial management, the patient continued with slow but significant ongoing bleeding.",
+    "keyTakeHomes": [
+      "Transfusion of red cells and coagulation products should be guided by point of care haemostatic tests (venous Hb/ ROTEM/ TEG) followed by lab tests.",
+      "POC coagulation testing (TEG/ ROTEM) allow rapid, real time, quantitative and qualitative data (available often < 30 minutes) which can be used by clinicians to guide coagulation product transfusion.",
+      "Fibrinogen concentrate use/replacement of fibrinogen should be considered early in obstetric bleeding (especially in specific circumstances such as placental abruption/ amniotic fluid embolus).",
+      "Specific measures for MOH include pharmacological, mechanical, surgical and radiological.",
+      "Post event debriefing is essential for both the patient/ birth partner and staff involved."
+    ],
+    "primaryTopicIds": [
+      "3.11",
+      "4.3"
+    ],
+    "secondaryTopicIds": [
+      "2.8",
+      "1.1"
+    ],
+    "frcaOverlap": "partial"
+  },
+  {
+    "id": "cotm-46",
+    "caseNumber": "46",
+    "sortOrder": 46.0,
+    "title": "Major Burn Injury: Taming the Flames",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-46-a-major-burn-injury-taming-the-flames",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What are the potential indications for intubation, what signs & symptoms are of relevance to airway management in burns, and what special considerations may you need to make in airway management?",
+      "Your team set up for intubation. You continue with your assessment. What considerations for breathing are immediately relevant?",
+      "You move on to assess circulation. What points are specific to burns?",
+      "What are the specific considerations in Disability and Exposure for burns?",
+      "You admit the patient to the intensive care unit following their escharotomies. What considerations will you need to have for their ongoing care?",
+      "How might you assess and manage pain in burns?",
+      "What are some of the potential psychological sequelae of a burn injury?",
+      "Take home messages"
+    ],
+    "clinicalSummary": "You are the ICU registrar on-call overnight. You are called to ED following a pre-alert for a patient with major burns being brought in by an ambulance crew. The handover is of a 55-year-old man who awoke in flames in the early hours of this morning. He had spent the previous evening in the pub, and appears to have fallen asleep with a lit cigarette in his hand after getting home. You begin a primary survey.",
+    "keyTakeHomes": [
+      "Major burns are a complex multisystem illness, which require comprehensive care and good multidisciplinary working to manage",
+      "Anticipate difficult airway management when intubating, and leave ET tubes uncut",
+      "Use the Parkland formula to guide initial fluid resuscitation, and then adjust based on clinical & biochemical endpoints",
+      "Escharotomies (if required), early debridement and skin grafting are the major surgical interventions required",
+      "Patients with burn injuries are at high risk of infections, which are difficult to diagnose, and extra vigilance is required"
+    ],
+    "primaryTopicIds": [
+      "1.6",
+      "5.2"
+    ],
+    "secondaryTopicIds": [
+      "4.4",
+      "6.5"
+    ],
+    "frcaOverlap": "partial"
+  },
+  {
+    "id": "cotm-47",
+    "caseNumber": "47",
+    "sortOrder": 47.0,
+    "title": "Hyperosmolar Hyperglycaemic State (HHS)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-47-a-sugar-high",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What is the likely cause of this presentation?",
+      "What is the definition of HHS?",
+      "What is the pathophysiology of HHS?",
+      "What are the risk factors for HHS?",
+      "How would you initially investigate a patient with HHS?",
+      "Which findings suggest a severe presentation?",
+      "How is HHS Managed?",
+      "Specifics of Management – Fluids",
+      "Specifics of Management - Insulin",
+      "National Guidance",
+      "What are the potential complications of HHS?",
+      "Other considerations",
+      "Take home messages",
+      "References"
+    ],
+    "clinicalSummary": "A 61-year-old gentleman presents to the Emergency Department with increased urinary frequency, thirst, nausea and is drowsy. The patient has recently been discharged from the hospital following an admission for a bilateral pneumonia. He has a past medical history of type 2 diabetes, COPD and hypertension. On assessment his observations are as follows HR 120 BP 100/65mmHg GCS 13/15 (E3 V4 M6)",
+    "keyTakeHomes": [
+      "Quick fluid resus, followed by sugar management",
+      "Careful monitoring of electrolytes to allow for correction",
+      "For those rapidly deteriorating or who present severely unwell (meeting criteria) early ICU admission"
+    ],
+    "primaryTopicIds": [
+      "3.1-endo",
+      "4.8"
+    ],
+    "secondaryTopicIds": [
+      "3.4",
+      "4.4"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-48",
+    "caseNumber": "48",
+    "sortOrder": 48.0,
+    "title": "Nephrogenic Diabetes Insipidus",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-48-nephrogenic-di",
+    "keywords": [],
+    "sectionHeadings": [
+      "Overview",
+      "What are the causes of Polyuria in Intensive Care?",
+      "What are the types, mechanisms and causes of Diabetes Insipidus (DI)?",
+      "How to differentiate between Nephrogenic DI, Cranial DI and Primary Polydipsia?",
+      "What are the limitations of measuring ADH level?",
+      "How can you calculate Serum Osmolality and Free Water Deficit? And how to correct the Free Water Deficit?",
+      "Why should the correction of serum sodium be limited to 0.5 mmol/L/hour?",
+      "What is the approach to managing Cranial Diabetes Insipidus (CDI)?",
+      "What is the strategy and drugs used in managing Nephrogenic Diabetes Insipidus (NDI)?",
+      "The Case Continued...",
+      "What do you know about the prognosis of Diabetes Insipidus?",
+      "References"
+    ],
+    "clinicalSummary": "A 52 year old Gentleman was admitted to ITU following an in-hospital PEA cardiac arrest. He is known case of multiple myeloma; post autologous stem cell transplant with subsequent neutropenic sepsis. He has a background of Hypertension and Bipolar Depression on Lithium. The patient was found to be Polyuric and has poor GCS on sedation hold.",
+    "keyTakeHomes": [
+      "The most commonly used formula of calculating serum osmolality is:",
+      "Na + Glucose + BUN (All in mmols)",
+      "To calculate the water deficit, we must calculate the current Total Body Water using the following equation:",
+      "Current (TBW × Na) = Normal (TBW x Na)",
+      "TBW is usually 60% of lean Body Weight in Men and 50% in Women."
+    ],
+    "primaryTopicIds": [
+      "3.1-endo",
+      "4.8"
+    ],
+    "secondaryTopicIds": [
+      "3.4",
+      "4.1"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-49",
+    "caseNumber": "49",
+    "sortOrder": 49.0,
+    "title": "Hyperinflammatory State in ICU (HLH / Cytokine Storm)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-49-hyperinflammatory-state-in-the-intensive-care-unit",
+    "keywords": [],
+    "sectionHeadings": [
+      "Case of the Month #49 Hyperinflammatory State in the Intensive Care Unit",
+      "Overview",
+      "What are the significant findings shown in the CXR?",
+      "Are there any other diagnoses to consider?",
+      "What is haemophagocytic lymphohistiocytosis (HLH)?",
+      "How is HLH classified and what are the causes? Primary or secondary",
+      "Secondary",
+      "How is HLH diagnosed?",
+      "What other clinical tests are required from this patient to aid the diagnosis of HLH?",
+      "What are the treatment options for HLH?",
+      "Take home messages",
+      "References"
+    ],
+    "clinicalSummary": "Case of the Month #49 Hyperinflammatory State in the Intensive Care Unit",
+    "keyTakeHomes": [
+      "HLH can occur in children and adults, it is a rare and and has potentially fatal outcomes for patients in critical care",
+      "Suppressive bone marrow pictures are not always due to sepsis alone",
+      "HLH is diagnosed using either the HLH-2004 score or the HLH score",
+      "Treatment of HLH is directed towards the underlying cause"
+    ],
+    "primaryTopicIds": [
+      "3.1-haem",
+      "3.9"
+    ],
+    "secondaryTopicIds": [
+      "2.8",
+      "4.1"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-50",
+    "caseNumber": "50",
+    "sortOrder": 50.0,
+    "title": "Exertional & Classical Heatstroke",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-50-heatstroke",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What is hyperthermia?",
+      "What is the pathophysiology of hyperthermia?",
+      "What is the broad differential diagnosis of a high temperature?",
+      "What are the possible causes in this patient’s case?",
+      "What is heatstroke?",
+      "How does classical heatstroke present?",
+      "What methods are available for cooling hyperthermic patients?",
+      "Management in this vignette",
+      "Take home messages",
+      "References"
+    ],
+    "clinicalSummary": "An 82-year-old man is admitted to hospital on a hot summer evening following concern from his carers. He was found in an armchair confused, drowsy and unable to stand unaided. He was last seen in the morning. On initial assessment he was tachypnoeic, tachycardic with hypotension. There was an absence of skin wettedness. His GCS was 10 and rectal temperature was found to be 39.",
+    "keyTakeHomes": [
+      "Hyperthermia is an elevated core body temperature not related to hypothalamic activity.",
+      "Many causes exist, with a common pathway of end-organ damage due to the heat-related effects of cytotoxicity and inflammation.",
+      "Heatstroke, like other conditions associated with hyperthermia requires rapid cooling to reduce the core body temperature of the patient.",
+      "Most management strategies are supportive, but hyperthermia leading to severe disease often requires admission to critical care for organ support."
+    ],
+    "primaryTopicIds": [
+      "1.1",
+      "3.1-rheum"
+    ],
+    "secondaryTopicIds": [
+      "3.5",
+      "3.6"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-51",
+    "caseNumber": "51",
+    "sortOrder": 51.0,
+    "title": "Pulmonary Hypertension & RV Failure",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-51-pulmonary-hypertension",
+    "keywords": [],
+    "sectionHeadings": [
+      "Overview",
+      "How is PH defined and how is the diagnosis confirmed?",
+      "What is the clinical classification of PH? What are the different groups?",
+      "What treatment options are available in the management of PH?",
+      "What is the pathophysiology of decompensated PH?",
+      "What are the most common reasons for ICU admission in PH?",
+      "What are the principles of critical care management in PH patients?",
+      "What next steps may need to be considered?",
+      "What is the prognosis?",
+      "References"
+    ],
+    "clinicalSummary": "The following is a fictional case, and any resemblance to actual persons living or dead is entirely coincidental. A 30-year-old female presents to the Emergency Department after a collapse at work. She had been feeling unwell for a few days, with a low-grade fever and increasing shortness of breath.",
+    "keyTakeHomes": [
+      "Categorisation is based on similar pathological mechanisms, clinical presentation, haemodynamic characteristics and therapeutic management.",
+      "There are many causes, but examples include:",
+      "Idiopathic, heritable, connective tissue disease, drug and toxin-induced, portal hypertension, HIV",
+      "Left ventricular systolic or diastolic impairment, valvular heart disease",
+      "Obstructive, restrictive, hypoxia without lung disease"
+    ],
+    "primaryTopicIds": [
+      "3.1-resp",
+      "3.3"
+    ],
+    "secondaryTopicIds": [
+      "4.4",
+      "BS-PHYS-CV"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-52",
+    "caseNumber": "52",
+    "sortOrder": 52.0,
+    "title": "The Shocked Patient (Multimodal Shock & Lactate)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-52-the-shocked-patient",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What initial investigations would you consider?",
+      "At this stage, what diagnosis are you considering? What additional tests would you send for?",
+      "What are the different categories of adrenal insufficiency and their pathophysiology?",
+      "What are the signs and symptoms of Primary Adrenal Insufficiency?",
+      "What makes you suspicious this is Primary > Secondary Adrenal Insufficiency?",
+      "What are the causes of Primary Adrenal Insufficiency?",
+      "How would you diagnose Primary Adrenal Insufficiency in this patient?",
+      "What treatment would you start acutely?",
+      "Take Home Messages",
+      "References"
+    ],
+    "clinicalSummary": "Key words: Adrenal insufficiency, Addison’s disease, shock, steroid replacement A 32-year-old female presents to the emergency department with reduced conscious level and a 1-day history of vomiting, diarrhoea and abdominal pain. Her observations are as follows: HR 118 BP 62/28 T 38.1",
+    "keyTakeHomes": [
+      "Consider acute adrenal insufficiency in patients with shock unresponsive to fluid resuscitation and vasopressors.",
+      "If untreated, primary adrenal insufficiency is always fatal.",
+      "The history is important and often includes non-specific symptoms such as unexplained weight loss, dizziness and fatigue.",
+      "Blood tests classically display hyponatraemia, hyperkalaemia and dehydration.",
+      "Diagnosis is with a random cortisol or short synacthen test"
+    ],
+    "primaryTopicIds": [
+      "3.3",
+      "4.4"
+    ],
+    "secondaryTopicIds": [
+      "2.7",
+      "5.14"
+    ],
+    "frcaOverlap": "partial"
+  },
+  {
+    "id": "cotm-53",
+    "caseNumber": "53",
+    "sortOrder": 53.0,
+    "title": "Acute Fatty Liver of Pregnancy (AFLP)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-53-aflp",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Case of the Month #53 AFLP",
+      "Overview",
+      "What is your initial approach to this patient?",
+      "What are the differential diagnoses of this condition?",
+      "Other Non-Obstetric Causes of Liver Failure",
+      "How will you diagnose AFLP?",
+      "Epidemiology and major risk factors for AFLP",
+      "What is your immediate and ongoing clinical management?",
+      "The key treatment modalities and options for managing AFLP in the ICU setting",
+      "Prognosis and Outcomes in cases of AFLP",
+      "Take-Home Messages",
+      "References and Further readings"
+    ],
+    "clinicalSummary": "A 23-year-old primi-gravida Vietnamese woman was admitted to the Maternity unit with per vaginal (PV) bleeding, nausea, vomiting and malaise at 35+5 weeks of pregnancy. She had a largely uneventful pregnancy until this point, with mild COVID-19 symptoms that had resolved. She delivered a healthy baby via normal vaginal delivery with an estimated blood loss of 400ml.",
+    "keyTakeHomes": [
+      "Key take-home messages include:",
+      "Maintain a high index of suspicion for AFLP in pregnant or postpartum patients with liver dysfunction and multi-organ involvement",
+      "Early recognition and prompt delivery (if antenatal) are crucial for improving outcomes",
+      "Management is primarily supportive, focusing on organ support and treating complications",
+      "A multidisciplinary approach involving critical care, obstetrics, hepatology, and other specialties is essential"
+    ],
+    "primaryTopicIds": [
+      "3.11",
+      "3.5"
+    ],
+    "secondaryTopicIds": [
+      "2.8",
+      "4.3"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-54",
+    "caseNumber": "54",
+    "sortOrder": 54.0,
+    "title": "Inpatient Overdose & Cardiac Arrest (TCA / Beta-Blocker / Cardiotoxins)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-54-a-case-of-inpatient-overdose-and-cardiac-arrest",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What are the indications for Propranolol?",
+      "What are the signs and symptoms of a Beta Blocker overdose? And what makes propranolol different?",
+      "What is the mechanism of toxicity?",
+      "What are the pharmacokinetics of beta blockers?",
+      "How would you manage this?",
+      "What investigations would you perform ?",
+      "Take-home messages",
+      "References"
+    ],
+    "clinicalSummary": "30 year old with a background of Emotionally Unstable Personality Disorder day 2 post Critical Care admission for Mixed Overdose. Patient had been extubated the evening after admission and was awaiting Mental Health team input. At morning handover patient began behaving in an “unusual” manner and told staff she took an overdose.",
+    "keyTakeHomes": [
+      "It is largely the sodium channel blocking properties of propranolol that leads to the life threatening effects in overdose",
+      "Seizures were the presenting sign in this patient, rapidly followed by cardiogenic shock, this can be the case after large propranolol overdose",
+      "ToxBase clearly sets out the management of propranolol overdose including during cardiac arrest"
+    ],
+    "primaryTopicIds": [
+      "3.10",
+      "1.2"
+    ],
+    "secondaryTopicIds": [
+      "2.3",
+      "4.4"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-55",
+    "caseNumber": "55",
+    "sortOrder": 55.0,
+    "title": "Sudden-Onset Weakness & NSAID-Induced Type 1 Renal Tubular Acidosis",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-55-sudden-onset-generalised-weakness",
+    "keywords": [
+      "Muscle Weakness",
+      "Hypokalaemia",
+      "Renal Tubular Acidosis",
+      "NSAIDs"
+    ],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What initial investigations would you consider?",
+      "What are your differentials?",
+      "What are the causes of hypokalaemia?",
+      "What additional aspects of the history might you pursue?",
+      "What are the different types of renal tubular acidosis and their pathophysiology?",
+      "Do any of these apply to this case?",
+      "What treatment would you start acutely?",
+      "How would you differentiate Type 1 & Type 2 RTA?",
+      "What is the underlying pathology of their Type 1 RTA?",
+      "Take-home messages",
+      "References"
+    ],
+    "clinicalSummary": "A 38-year female presented with difficulty walking due bilateral leg pain and weakness over the preceding 24 hours. This was associated with shortness of breath and generalised lethargy. A Provoked Pulmonary Embolus one month previously, for which she was still taking Apixaban.",
+    "keyTakeHomes": [
+      "A clear and thorough history for unusual presentations is fundamental",
+      "Over the counter medications and herbal supplements can often have significant side-effects that may be missed",
+      "Remember to check all electrolytes and correct accordingly in the context of a single severe abnormality"
+    ],
+    "primaryTopicIds": [
+      "4.8",
+      "3.4"
+    ],
+    "secondaryTopicIds": [
+      "3.6",
+      "4.1"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-56",
+    "caseNumber": "56",
+    "sortOrder": 56.0,
+    "title": "Progressive Multi-Organ Dysfunction & Paraproteinaemia / Amyloid",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-56-the-protein-puzzle-a-case-of-progressive-multiorgan-dysfunction",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "Why was amyloidosis suspected in this patient?",
+      "What are the differential diagnoses to consider in this patient?",
+      "What is amyloidosis and how is it classified?",
+      "What are the challenges in diagnosing amyloidosis?",
+      "Common misdiagnoses include:",
+      "How is the diagnosis of amyloidosis confirmed?",
+      "What are the common clinical manifestations of amyloidosis?",
+      "What is the pathophysiology of cardiac dysfunction in amyloidosis?",
+      "What are the principles of ICU management in cardiac amyloidosis?",
+      "What disease-modifying therapies are available for amyloidosis?",
+      "How do patients with amyloidosis typically present to ICU?",
+      "What factors affect prognosis in patients with amyloidosis requiring ICU admission?",
+      "Key take home messages",
+      "References"
+    ],
+    "clinicalSummary": "Amyloidosis in Critical Care: Case of the Month Key words: Cardiac amyloidosis, Cardiogenic shock, Restrictive cardiomyopathy, Macroglossia, Multi-organ failure, Periorbital purpura, Light chain disease, Coagulopathy, Arrhythmia, Protein misfolding A 62-year-old male presented to the Emergency Department with progressive dyspnea, bilateral lower limb oedema, and a 20kg unintentional weight loss over six months.",
+    "keyTakeHomes": [
+      "The constellation of heart failure with preserved ejection fraction, low-voltage ECG despite ventricular hypertrophy, nephrotic syndrome, macroglossia, periorbital purpura, and neuropathy should raise suspicion for…",
+      "Patients with cardiac amyloidosis are exquisitely sensitive to alterations in preload, contractility, and heart rate. Standard heart failure protocols may be detrimental.",
+      "Multi-organ dysfunction is common due to the infiltrative nature of amyloidosis affecting multiple organ systems simultaneously.",
+      "Factor X deficiency and vascular fragility from amyloid deposits significantly increase bleeding risk, particularly during invasive procedures.",
+      "Advanced cardiac involvement (Stage III/IV) carries a poor prognosis with median survival less than 6 months despite treatment."
+    ],
+    "primaryTopicIds": [
+      "3.1-haem",
+      "2.8"
+    ],
+    "secondaryTopicIds": [
+      "3.4",
+      "3.3"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-57",
+    "caseNumber": "57",
+    "sortOrder": 57.0,
+    "title": "Haematology Patient with Shock (Neutropenic Sepsis / TLS)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-57-a-haematology-patient-with-shock",
+    "keywords": [],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What is CAR-T therapy?",
+      "What are the differential diagnoses to consider in this patient?",
+      "What is the pathophysiology of cytokine release syndrome (CRS)?",
+      "What are the clinical manifestations of CRS?",
+      "How is CRS managed?",
+      "What is ICANS, and how does it present?",
+      "What is the utility of imaging in ICANS?",
+      "What are the principles of ICANS management?",
+      "Key take home messages",
+      "References"
+    ],
+    "clinicalSummary": "A 44-year-old man with relapsed diffuse large B-cell lymphoma is referred to critical care for assessment on day five following CAR-T cell therapy. He had initially remained well post-infusion, but over the past 48 hours has developed persistent pyrexia, increasing oxygen requirements, and new confusion. On examination, he is febrile at 39.",
+    "keyTakeHomes": [
+      "Patients with haematological malignancies now have access to CAR-T therapy which has dramatically improved outcomes",
+      "CAR-T therapy is associated with significant toxicities, but with supportive management mortality is low",
+      "Initial presentation of cytokine release syndrome and immune effector cell-associated neurotoxicity syndrome can be non-specific, and a broad differential must be managed in the first instance",
+      "Low grade CRS and ICANS may be managed with supportive measures alone",
+      "High grade CRS can be treated with an IL-6 receptor antagonist, tocilizumab"
+    ],
+    "primaryTopicIds": [
+      "3.1-haem",
+      "3.9"
+    ],
+    "secondaryTopicIds": [
+      "4.2",
+      "4.4"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-58",
+    "caseNumber": "58",
+    "sortOrder": 58.0,
+    "title": "Severe Leptospirosis (Weil's Disease)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-58-from-river-to-resus-a-severe-case-of-leptospirosis",
+    "keywords": [
+      "Leptospirosis",
+      "Weil’s disease",
+      "jaundice",
+      "AKI",
+      "pulmonary haemorrhage",
+      "sepsis",
+      "fever."
+    ],
+    "sectionHeadings": [
+      "Overview",
+      "Which investigations would you perform in this patient?",
+      "What Causes Leptospirosis?",
+      "What are the typical features and diagnostic tools used in leptospirosis?",
+      "How would you treat leptospirosis?",
+      "What are the complications of leptospirosis that may require ICU admission?",
+      "Key Learning Points",
+      "References"
+    ],
+    "clinicalSummary": "A 48-year-old previously well woman presented to the Emergency Department with a 7-day history of fever, myalgia, and nausea, progressing over the past 24 hours to increasing fatigue, jaundice, and oliguria. - No regular or over-the-counter medications - Active lifestyle, enjoys wild swimming in a local river. - Temperature: 39.4°C - Oxygen saturations: 86% on 2L O₂ via nasal cannula",
+    "keyTakeHomes": [
+      "Classic features in severe disease (sometimes known as Weil’s disease) include:",
+      "Conjunctival suffusion",
+      "Presentation can be highly variable; some but not all may present with a biphasic illness with an early febrile phase followed by an immune inflammatory phase.",
+      "Other findings may include:",
+      "Pulmonary involvement (e.g. haemorrhage, ARDS)"
+    ],
+    "primaryTopicIds": [
+      "3.9",
+      "3.5"
+    ],
+    "secondaryTopicIds": [
+      "3.4",
+      "3.1-resp"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-59",
+    "caseNumber": "59",
+    "sortOrder": 59.0,
+    "title": "Unexplained Postoperative Unresponsiveness (Cerebral Air/Gas Embolism)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-59-a-case-of-unexplained-postoperative-unresponsiveness",
+    "keywords": [
+      "Gas embolism",
+      "Cerebral gas embolism",
+      "Air embolism",
+      "Neuro Intensive care",
+      "Hyperbaric oxygen therapy."
+    ],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What is your differential diagnosis of delayed wake up post neurosurgery?",
+      "What initial investigations would you consider?",
+      "What further investigations would you consider?",
+      "What are the next steps and immediate management goals in CGE?",
+      "What Is Gas embolism?",
+      "What other investigations can be used in diagnosing gas embolism?",
+      "What is the pathogenesis of Gas embolism?",
+      "What is the etiology of Gas embolism?",
+      "What interventions are at high risk of causing Gas embolism?",
+      "What are the signs and symptoms of Gas embolism?",
+      "What is the role of Hyperbaric oxygen therapy (HBOT) in Gas embolism management?",
+      "What is the mechanism by which HBOT works?",
+      "Take home message:",
+      "References"
+    ],
+    "clinicalSummary": "A 48-year-old male with no significant past medical history was listed for a posterior fossa glioma excision at a neurosurgical centre. Preoperative cardiovascular workup including echocardiography was unremarkable. Tumour resection proceeded without significant blood loss or significant intraoperative complications.",
+    "keyTakeHomes": [
+      "Vascular gas embolism is the entrainment of air (or exogenously delivered gas) from the environment into the venous or arterial vasculature, producing systemic effects.",
+      "A periprocedural stroke or neurological event should always be regarded as gas embolism with cerebral involvement until proven otherwise",
+      "Gas embolism is a medical emergency and should be managed accordingly",
+      "Consider early discussion with the local/nearest Hyperbaric Unit. Ideally treatment to be started within 6-7 hours but delayed hyperbaric therapy can still be lifesaving and should be considered if logistics and…",
+      "The diagnosis is often difficult, when a small amount of gas is involved; or if the patient is anaesthetised or sedated. Constant vigilance plus awareness of the condition and risk factors is the most important…"
+    ],
+    "primaryTopicIds": [
+      "3.6",
+      "6.3"
+    ],
+    "secondaryTopicIds": [
+      "5.10",
+      "10.1"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-60",
+    "caseNumber": "60",
+    "sortOrder": 60.0,
+    "title": "Acidotic Coma & Unexplained Rigidity (GLP-1/GIP Ketoacidosis & Serotonin/NMS)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-60-the-acidotic-coma-a-case-of-unexplained-rigidity",
+    "keywords": [
+      "Ketoacidosis",
+      "Tirzepatide",
+      "Renal failure",
+      "Diabetes",
+      "Weight loss"
+    ],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "How would you begin your diagnostic workup?",
+      "What is your differential diagnosis?",
+      "What additional investigations would you consider?",
+      "What further collateral history would you consider taking?",
+      "What are the criteria for diagnosing Euglycaemic Ketoacidosis and what are some precipitating factors?",
+      "What is the pathophysiology of Starvation Ketoacidosis in the context of Tirzepatide use?",
+      "What treatment would you start acutely?",
+      "Take home message",
+      "References"
+    ],
+    "clinicalSummary": "A 45-year-old female was brought into the Emergency Department by ambulance after being found unconscious at home by family. Upon obtaining collateral history from the family, it was evident that the patient had a recent episode of diarrhea and vomiting 10 days ago. Additionally, there were concerns of significant weight loss over the last 12 months.",
+    "keyTakeHomes": [
+      "Collateral history should always be taken in patients presenting with a reduced level of consciousness. Relying solely on investigations can lead to misdiagnosis.",
+      "Tirzepatide could precipitate Euglycaemic ketoacidosis and result in profound transient neurological symptoms and severe renal failure requiring RRT.",
+      "Severe Euglycaemic Ketoacidosis can be treated with the use of IV Insulin and IV Dextrose."
+    ],
+    "primaryTopicIds": [
+      "3.1-endo",
+      "3.10"
+    ],
+    "secondaryTopicIds": [
+      "4.8",
+      "3.6"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-61",
+    "caseNumber": "61",
+    "sortOrder": 61.0,
+    "title": "Resuscitation at an Extreme (Severe Accidental Hypothermia)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-61-resuscitation-at-an-extreme",
+    "keywords": [
+      "Hypothermia",
+      "ALS",
+      "adrenaline",
+      "CPR",
+      "re-warming"
+    ],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What initial investigations should you order?",
+      "What are the classes of hypothermia?",
+      "How do patients with profound accidental hypothermia (<24℃) typically present?",
+      "What are the key Clinical Considerations in Profound Hypothermia?",
+      "Initial Management: What are the priorities in managing profound hypothermia?",
+      "Active re-warming: What else can we consider?",
+      "The Hypothermic Cardiac Arrest: A special circumstance?",
+      "What do current ALS guidelines recommend?",
+      "Why is the guidance different in hypothermia?",
+      "How protective is Hypothermia in cardiac arrest?",
+      "Post-ROSC Course: What challenges can we expect following ROSC?",
+      "How was adrenaline used in this case?",
+      "What was the neurological outcome?",
+      "Take home message",
+      "References"
+    ],
+    "clinicalSummary": "An 85-year-old woman was brought to the emergency department after being found face down on the floor at home following an unwitnessed fall in December. It was estimated she may have been down for up to 24 hours. Laboured breathing pattern, poor peripheral saturations, pCO2 7, pO2 38 on 15L O2.",
+    "keyTakeHomes": [
+      "Profound accidental hypothermia can mimic death but may be compatible with meaningful neurological recovery.",
+      "Prolonged resuscitation is justified in severe hypothermia.",
+      "Rewarming is the primary therapeutic intervention.",
+      "Adrenaline during hypothermic cardiac arrest should generally be withheld below 30 °C.",
+      "Post-ROSC vasopressor support may require individualised decision-making in the context of persistent circulatory failure."
+    ],
+    "primaryTopicIds": [
+      "1.2",
+      "1.1"
+    ],
+    "secondaryTopicIds": [
+      "4.5",
+      "BS-PHYS-GI"
+    ],
+    "frcaOverlap": "partial"
+  },
+  {
+    "id": "cotm-62",
+    "caseNumber": "62",
+    "sortOrder": 62.0,
+    "title": "Silent Kidneys, Hidden Clots (AF & Bilateral Renal Artery Thrombosis)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-62-silent-kidneys-hidden-clots",
+    "keywords": [
+      "Atrial fibrillation",
+      "renal infarction",
+      "bilateral renal artery thrombosis",
+      "AKI",
+      "anuria",
+      "thromboembolism",
+      "anticoagulation",
+      "CHA2DS2- VASc",
+      "DOAC",
+      "critical care",
+      "Virchow's triad",
+      "vasculitis screen"
+    ],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "How would you approach this anuric patient?",
+      "The CT KUB is negative -- what next?",
+      "What is the diagnosis and pathophysiology?",
+      "How would you approach the management decision?",
+      "How do you manage the underlying atrial fibrillation?",
+      "Take home message",
+      "References"
+    ],
+    "clinicalSummary": "An elderly woman in her eighties, living independently, presented to the Emergency Department in the evening with a one-day history of anuria, nausea, mild diarrhoea, and vague left flank pain. She had significantly reduced oral intake prior to admission.",
+    "keyTakeHomes": [
+      "AF + Anuria + No Obstruction on CT = Think Renal Infarction -- do not anchor on sepsis or pyelonephritis",
+      "Non-contrast CT KUB CANNOT exclude vascular catastrophes -- it rules out obstruction only",
+      "CHA2DS2-VASc ≥2 = Anticoagulation mandatory -- missing this can be catastrophic",
+      "\"Time is Kidney\" -- treat as a vascular emergency, analogous to STEMI for the kidney",
+      "Do not withhold contrast CT if it will fundamentally change management -- even in severe AKI"
+    ],
+    "primaryTopicIds": [
+      "3.4",
+      "3.1-card"
+    ],
+    "secondaryTopicIds": [
+      "2.3",
+      "4.1"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-63",
+    "caseNumber": "63",
+    "sortOrder": 63.0,
+    "title": "Hyperactive/Hypoactive Delirium & Confusion in Sepsis",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-63-a-case-of-confusion",
+    "keywords": [],
+    "sectionHeadings": [
+      "Overview",
+      "How would you further assess this patient?",
+      "What are the possible causes of drowsiness in this patient?",
+      "What investigations would you like to order?",
+      "What is the most likely diagnosis?",
+      "What is the significance of delirium?",
+      "How would you test for delirium in this patient?",
+      "What are the predisposing and precipitating factors?",
+      "What are the management strategies in delirium?",
+      "Further reading"
+    ],
+    "clinicalSummary": "76 year old Female presents with urinary sepsis and has been admitted overnight to the ICU for vasopressors due to persistent hypotension. You are asked to review the patient as the nursing staff are worried as the patient appears ‘sleepy’. Past medical history includes mild cognitive impairment, hypertension and type 2 diabetes. BP 98/54 HR 100 Temperature 37.8",
+    "keyTakeHomes": [
+      "Delirium is a clinical syndrome of acute encephalopathy of multifactorial aetiology and is characterised by acute onset disturbances in cognition, awareness and inattention that cannot be explained by another medical…",
+      "Delirium is common in critically ill patients, with a prevalence reported as high as 74%. Not only is delirium challenging to manage on the ICU, but it is also associated with significant morbidity and mortality…",
+      "It remains a challenge to treat with management focusing on prevention and early recognition.",
+      "There are three subtypes",
+      "Hyperactive – this is the ‘classical’ delirious patient presenting as heightened arousal with restlessness"
+    ],
+    "primaryTopicIds": [
+      "7.2",
+      "3.6"
+    ],
+    "secondaryTopicIds": [
+      "3.9",
+      "7.3"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-64",
+    "caseNumber": "64",
+    "sortOrder": 64.0,
+    "title": "Flexible Bronchoscopy in ICU (PJP Diagnosis)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-64-bronchoscopy-in-icu",
+    "keywords": [
+      "Flexible bronchoscopy",
+      "BAL",
+      "Bronchoalveolar lavage",
+      "Invasive procedures",
+      "Hypoxia",
+      "Pneumocystis jirovecii pneumonia",
+      "PJP",
+      "PCP",
+      "Pneumocystis carinii"
+    ],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What is the differential diagnosis in this case?",
+      "What are the indications for a flexible bronchoscopy in ICU?",
+      "How might a bronchoscopy add value in this case?",
+      "How do you prepare a patient for a bronchoscopy?",
+      "What equipment do you need?",
+      "What are the physiological consequences of a bronchoscopy in ICU?",
+      "What are the complications of an ICU bronchoscopy?",
+      "What should you do?",
+      "Case Conclusion",
+      "Key take home messages",
+      "References"
+    ],
+    "clinicalSummary": "A 55-year-old female presents to the Emergency Department with a 7-day history of worsening shortness of breath, dry cough and fever. She is visibly tachypnoeic with increased work of breathing. Her oxygen saturations are 88% despite 15L via a non-rebreather mask.",
+    "keyTakeHomes": [
+      "Bronchoscopy in ICU has both diagnostic and therapeutic indications",
+      "It is generally a safe procedure but intensivists should be aware of the potential complications",
+      "In immunocompromised patients, it plays a key role in attaining BAL samples to identify opportunistic infections",
+      "Safe practice requires planning, patient optimisation and use of a checklist"
+    ],
+    "primaryTopicIds": [
+      "5.5",
+      "3.1-resp"
+    ],
+    "secondaryTopicIds": [
+      "2.4",
+      "4.2"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-65",
+    "caseNumber": "65",
+    "sortOrder": 65.0,
+    "title": "Post-MI Cardiogenic Shock & Ventricular Septal Defect (PAC Monitoring)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-65-whats-going-on-with-the-cardiac-output",
+    "keywords": [
+      "Ventricular septal defect",
+      "cardiogenic shock",
+      "pulmonary artery catheter",
+      "cardiac output monitoring."
+    ],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What are the differentials?",
+      "What is a pulmonary artery catheter?",
+      "How does a PAC measure cardiac output (CO)?",
+      "What does the PAC show?",
+      "Why don’t the two cardiac output readings agree?",
+      "What's the mechanism of a post-MI VSD?",
+      "How is it diagnosed and managed?",
+      "Key take home messages",
+      "References"
+    ],
+    "clinicalSummary": "An elderly adult presents with an anterior ST-elevation MI and undergoes successful primary PCI to the LAD. Shortly afterwards, they develop persistent hypotension, oliguria, and a rising lactate, despite fluid resuscitation. An initial transthoracic echo shows moderately impaired left ventricular function with apical akinesis. No mechanical complication is seen.",
+    "keyTakeHomes": [
+      "Post-MI VSD is a rare but life-threatening mechanical complication that should be suspected in patients with persistent haemodynamic instability following acute myocardial infarction.",
+      "Pulmonary artery catheterisation can provide important diagnostic information in complex shock states, particularly when minimally invasive monitoring produces unexpected or incongruent results.",
+      "Early echocardiography is essential to confirm the diagnosis of mechanical complications and guide management decisions.",
+      "The management of post-MI VSD patients is complex and requires an MDT approach."
+    ],
+    "primaryTopicIds": [
+      "3.1-card",
+      "5.14"
+    ],
+    "secondaryTopicIds": [
+      "3.3",
+      "6.2"
+    ],
+    "frcaOverlap": "partial"
+  },
+  {
+    "id": "cotm-66",
+    "caseNumber": "66",
+    "sortOrder": 66.0,
+    "title": "Progressive Neuromuscular Decline (Necrotising Myopathy / Sjögren's)",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-66-the-slowly-fading-strength-what-is-driving-this-progressive",
+    "keywords": [
+      "Necrotising myopathy",
+      "myositis",
+      "ganglionopathy",
+      "Sjögren’s",
+      "paraneoplastic",
+      "ICU",
+      "CK",
+      "weakness"
+    ],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "Initial Presentation – What is causing this weakness?",
+      "What is the differential diagnosis of subacute proximal weakness with elevated CK in a previously well individual?",
+      "Disease Progression – why is there ongoing deterioration?",
+      "Escalating Complexity – is there a paraneoplastic or multisystem process?",
+      "Diagnostic Breakthrough – what unifies the presentation?",
+      "Management in ICU – why is the patient deteriorating despite treatment?",
+      "Final Diagnosis – what ties the picture together?",
+      "Key take home messages",
+      "References"
+    ],
+    "clinicalSummary": "A previously fit and well 53-year-old female, fully independent at baseline, presented with a several-month history of progressive myalgia, fatigue, and proximal muscle weakness. These symptoms evolved from myalgia to significant functional impairment, including difficulty with overhead activities and progressive dysphagia.",
+    "keyTakeHomes": [
+      "Subacute proximal weakness with elevated CK requires early consideration of inflammatory myopathy.",
+      "Multisystem involvement should prompt evaluation for overlap or paraneoplastic disease.",
+      "Normal autoimmune serology does not exclude severe immune-mediated myopathy.",
+      "Neurophysiology and muscle biopsy are essential in diagnostic uncertainty.",
+      "Early multidisciplinary involvement (neurology, rheumatology, ICU) is critical in progressive neuromuscular disease."
+    ],
+    "primaryTopicIds": [
+      "3.6",
+      "3.1-rheum"
+    ],
+    "secondaryTopicIds": [
+      "4.6",
+      "2.8"
+    ],
+    "frcaOverlap": "ficm-unique"
+  },
+  {
+    "id": "cotm-67",
+    "caseNumber": "67",
+    "sortOrder": 67.0,
+    "title": "Pharmacokinetics in Critical Illness & Antibiotic Dosing",
+    "publishDate": "",
+    "authors": "",
+    "url": "https://www.ficm.ac.uk/documents/case-of-the-month-67-pharmacokinetics-in-illness-and-antibiotic-dosing",
+    "keywords": [
+      "Septic shock",
+      "Sepsis",
+      "Antibiotics/Antimicrobials",
+      "Pharmacology",
+      "Pharmacokinetics"
+    ],
+    "sectionHeadings": [
+      "FCICM Examination Regulations",
+      "User Guide",
+      "Guidance for Training Units",
+      "Rotational Training Guidance",
+      "Training Capacity Assessment Guidance",
+      "Discover ICM: Find your future career",
+      "Sustainable Careers for ACCPs",
+      "Overview",
+      "What would be appropriate empirical antibiotic choices for HAP for this patient?",
+      "What signs of sepsis does the patient have?",
+      "Does the patient have septic shock?",
+      "What is an appropriate dose of piperacillin/tazobactam for this patient?",
+      "Mode of action of piperacillin/tazobactam and how to ensure good levels",
+      "Key take home messages",
+      "References"
+    ],
+    "clinicalSummary": "A 55-year-old male is admitted to ITU following respiratory failure secondary to hospital acquired pneumonia. He was admitted to the trauma ward 7 days ago following an RTC, during which he obtained rib fractures and R shoulder injury. In the last 48 hours he has had an increasing oxygen demand and persistent hypotension, requiring multiple fluid boluses. He was started on co-amoxiclav.",
+    "keyTakeHomes": [
+      "The body undergoes significant pharmacokinetic changes in sepsis.",
+      "It is important to avoid underdosing of antibiotics.",
+      "Take into account the patient’s weight, fluid status and shock state when deciding on antibiotic dosing.",
+      "Avoid reducing the dose of antibiotics in the first 24-48 hours of an AKI.",
+      "Use specialist drug information resources that take into account critical illness pharmacokinetic changes."
+    ],
+    "primaryTopicIds": [
+      "4.2",
+      "BS-PHARM-PK"
+    ],
+    "secondaryTopicIds": [
+      "3.9",
+      "4.1"
+    ],
+    "frcaOverlap": "ficm-unique"
+  }
+]

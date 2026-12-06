@@ -1,0 +1,84 @@
+import { describe, expect, it } from 'vitest';
+import { createInitialProgressState, mergeProgressStates } from '../syncMerge';
+
+describe('mergeProgressStates', () => {
+  it('merges topicProgress using newest updatedAt timestamp per topic', () => {
+    const local = createInitialProgressState();
+    local.topicProgress['3.1-haem'] = {
+      status: 'in_progress',
+      confidence: 'low',
+      notes: 'old local note',
+      updatedAt: '2026-12-06T09:00:00.000Z',
+    };
+    local.topicProgress['4.7'] = {
+      status: 'done',
+      confidence: 'high',
+      notes: 'newer local note',
+      updatedAt: '2026-12-06T12:00:00.000Z',
+    };
+
+    const remote = createInitialProgressState();
+    remote.topicProgress['3.1-haem'] = {
+      status: 'done',
+      confidence: 'high',
+      notes: 'newer remote note',
+      updatedAt: '2026-12-06T11:00:00.000Z',
+    };
+    remote.topicProgress['4.7'] = {
+      status: 'not_started',
+      confidence: null,
+      notes: 'stale remote note',
+      updatedAt: '2026-12-06T08:00:00.000Z',
+    };
+
+    const merged = mergeProgressStates(local, remote);
+    expect(merged.topicProgress['3.1-haem'].notes).toBe('newer remote note');
+    expect(merged.topicProgress['3.1-haem'].status).toBe('done');
+    expect(merged.topicProgress['4.7'].notes).toBe('newer local note');
+    expect(merged.topicProgress['4.7'].status).toBe('done');
+  });
+
+  it('deduplicates questionAttempts by id across devices', () => {
+    const local = createInitialProgressState();
+    local.questionAttempts = [
+      {
+        id: 'att-1',
+        questionId: 'q1',
+        selectedOption: 'A',
+        isCorrect: true,
+        marksEarned: 1,
+        marksPossible: 1,
+        mode: 'sprint',
+        answeredAt: '2026-12-06T10:00:00Z',
+      },
+    ];
+
+    const remote = createInitialProgressState();
+    remote.questionAttempts = [
+      {
+        id: 'att-1',
+        questionId: 'q1',
+        selectedOption: 'A',
+        isCorrect: true,
+        marksEarned: 1,
+        marksPossible: 1,
+        mode: 'sprint',
+        answeredAt: '2026-12-06T10:00:00Z',
+      },
+      {
+        id: 'att-2',
+        questionId: 'q2',
+        selectedOption: 'C',
+        isCorrect: false,
+        marksEarned: 0,
+        marksPossible: 2,
+        mode: 'study',
+        answeredAt: '2026-12-06T10:05:00Z',
+      },
+    ];
+
+    const merged = mergeProgressStates(local, remote);
+    expect(merged.questionAttempts).toHaveLength(2);
+    expect(merged.questionAttempts.map((a) => a.id)).toEqual(['att-1', 'att-2']);
+  });
+});

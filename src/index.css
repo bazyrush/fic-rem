@@ -1,0 +1,238 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root {
+  color-scheme: light dark;
+
+  --bg-canvas: #faf9f6;
+  --bg-card: #ffffff;
+  --bg-subtle: #f3f1ec;
+  --text-main: #1c1917;
+  --text-muted: #57534e;
+  --border-subtle: #e7e2d8;
+
+  --brand-accent-light: #0f766e;
+  --brand-accent-dark: #2dd4bf;
+  --brand-accent: var(--brand-accent-light);
+  --remi-amber: #c2783b;
+
+  --scrollbar-track: #efeae0;
+  --scrollbar-thumb: #b4aba0;
+
+  accent-color: var(--brand-accent);
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-canvas: #0f172a;
+  --bg-card: #1e293b;
+  --bg-subtle: #283548;
+  --text-main: #f1f5f9;
+  --text-muted: #94a3b8;
+  --border-subtle: #334155;
+  --brand-accent: var(--brand-accent-dark);
+  --remi-amber: #e0914f;
+  --scrollbar-track: #1e293b;
+  --scrollbar-thumb: #64748b;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --brand-accent: var(--brand-accent-dark);
+  }
+}
+
+@supports (color: light-dark(white, black)) {
+  :root {
+    --brand-accent: light-dark(var(--brand-accent-light), var(--brand-accent-dark));
+  }
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-main);
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* ADHD Reading Comfort Mode */
+:root[data-reading-comfort="true"] body {
+  font-size: 17px;
+  line-height: 1.72;
+  letter-spacing: 0.01em;
+}
+
+/* Accessible Focus Indicators (modern-web-guidance: accessibility) */
+:where(a:any-link, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid var(--brand-accent);
+  outline-offset: 2px;
+}
+
+/* Touch targets on mobile / Android (modern-web-guidance: accessibility) */
+@media (pointer: coarse) {
+  .touch-target {
+    min-block-size: 44px;
+    min-inline-size: 44px;
+  }
+}
+
+/* Visually hidden skip link & helper */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Native <dialog> backdrop & styling (modern-web-guidance: light-dismiss-a-dialog) */
+dialog.app-dialog {
+  margin: auto;
+  max-width: min(680px, calc(100vw - 1.5rem));
+  max-height: calc(100dvh - 2rem);
+  border-radius: 1rem;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  padding: 0;
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.3);
+}
+
+dialog.app-dialog::backdrop {
+  background-color: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(3px);
+}
+
+/* Responsive Clinical Data Table (modern-web-guidance: responsive-table) */
+.clinical-table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+  border-radius: 0.75rem;
+  border: 1px solid var(--border-subtle);
+}
+
+.clinical-table-wrapper table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.875rem;
+}
+
+.clinical-table-wrapper thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+}
+
+@container (width < 460px) {
+  .clinical-table-wrapper table,
+  .clinical-table-wrapper thead,
+  .clinical-table-wrapper tbody,
+  .clinical-table-wrapper tr,
+  .clinical-table-wrapper th,
+  .clinical-table-wrapper td {
+    display: block;
+  }
+
+  .clinical-table-wrapper thead {
+    display: none;
+  }
+
+  .clinical-table-wrapper tr {
+    padding: 0.5rem 0.75rem;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .clinical-table-wrapper tbody th {
+    font-weight: 600;
+    padding: 0.125rem 0;
+  }
+
+  .clinical-table-wrapper td {
+    padding: 0.125rem 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Accessible Hover Tooltips & Toggletips (modern-web-guidance: interest-triggered-tooltips) */
+[interestfor] {
+  --interest-delay-start: 0.16s;
+  interest-delay-start: var(--interest-delay-start);
+  --interest-delay-end: 0.12s;
+  interest-delay-end: var(--interest-delay-end);
+}
+
+.tooltip-group:has([interestfor]:is(:interest-source, .interest-source)) [interestfor] {
+  --interest-delay-start: 0s;
+}
+
+@supports not selector(:popover-open) {
+  [popover]:not(.\:popover-open) {
+    display: none;
+  }
+}
+
+.app-tooltip {
+  max-width: min(310px, calc(100vw - 2rem));
+  border-radius: 0.75rem;
+  border: 1px solid #cbd5e1;
+  background-color: #1e293b;
+  color: #f8fafc;
+  padding: 0.55rem 0.75rem;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  font-weight: 500;
+  text-align: left;
+  box-shadow: 0 12px 28px -6px rgb(15 23 42 / 0.35);
+}
+
+:root[data-theme="dark"] .app-tooltip {
+  border-color: #475569;
+  background-color: #0f172a;
+  color: #f1f5f9;
+}
+
+.app-tooltip-rich {
+  max-width: min(340px, calc(100vw - 2rem));
+}
+
+.app-tooltip:is(:popover-open, .\:popover-open) {
+  display: block;
+}
+
+@supports (position-area: block-start) {
+  .app-tooltip[popover] {
+    inset: auto;
+    margin: 0.35rem 0;
+    position-area: block-start;
+    position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline;
+  }
+}
+
+@supports not (position-area: block-start) {
+  .app-tooltip[popover] {
+    position: fixed;
+    inset: auto 1rem 4.75rem 1rem;
+    margin: 0 auto;
+    z-index: 60;
+  }
+}

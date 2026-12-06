@@ -1,0 +1,3174 @@
+{
+  "version": "FFICM Syllabus v1.0 (March 2022) + 2021 ICM Curriculum (14 HiLLOs)",
+  "sourceUrl": "https://www.ficm.ac.uk/sites/ficm/files/documents/2022-03/FFICM%20Exam%20Syllabus%20v1.0%20March%202022.pdf",
+  "domains": [
+    {
+      "id": "D1",
+      "number": 1,
+      "title": "Domain 1: Resuscitation and initial management of the acutely ill patient",
+      "shortTitle": "Resuscitation & Initial Mgmt",
+      "description": "Structured ABCDE stabilisation, ALS, post-resuscitation care, triage/ICU admission, trauma, burns, and mass casualties."
+    },
+    {
+      "id": "D2",
+      "number": 2,
+      "title": "Domain 2: Diagnosis, Assessment, Investigation, Monitoring and Data Interpretation",
+      "shortTitle": "Diagnosis, Monitoring & Data",
+      "description": "History/exam, ECGs, microbiology interpretation, blood gases, imaging (CXR/CT/echo), physiological trends, and lab integration."
+    },
+    {
+      "id": "D3",
+      "number": 3,
+      "title": "Domain 3: Disease Management",
+      "shortTitle": "Disease Management",
+      "description": "Acute medical conditions, comorbidities, circulatory/renal/liver/neurological/GI failure, ARDS, sepsis, toxicology, and maternal critical care."
+    },
+    {
+      "id": "D4",
+      "number": 4,
+      "title": "Domain 4: Therapeutic interventions / Organ support in single or multiple organ failure",
+      "shortTitle": "Organ Support & Therapeutics",
+      "description": "Safe prescribing, antimicrobials, blood products, vasoactive drugs, mechanical circulatory support, ventilation/weaning, RRT, electrolytes/acid-base, nutrition."
+    },
+    {
+      "id": "D5",
+      "number": 5,
+      "title": "Domain 5: Practical procedures",
+      "shortTitle": "Practical Procedures",
+      "description": "O2 devices, emergency/difficult airway, bronchoscopy/BAL, tracheostomy, chest drain, vascular access, pacing, pericardiocentesis, cardiac output, LP, paracentesis, Sengstaken, NGT."
+    },
+    {
+      "id": "D6",
+      "number": 6,
+      "title": "Domain 6: Perioperative Care",
+      "shortTitle": "Perioperative Care",
+      "description": "High-risk surgical patient, cardiac surgery, craniotomy, solid organ transplantation, and trauma perioperative ICU care."
+    },
+    {
+      "id": "D7",
+      "number": 7,
+      "title": "Domain 7: Comfort and recovery",
+      "shortTitle": "Comfort, Rehab & Recovery",
+      "description": "Psychosocial/physical consequences (PICS), pain & delirium, sedation & NMB, ICU discharge, ward follow-up, and post-ICU rehabilitation."
+    },
+    {
+      "id": "D8",
+      "number": 8,
+      "title": "Domain 8: End of life care",
+      "shortTitle": "End of Life & Organ Donation",
+      "description": "Withholding/withdrawing treatment, family discussions, palliative care, brainstem death testing (DNC), DBD physiological support, and DCD donation."
+    },
+    {
+      "id": "D9",
+      "number": 9,
+      "title": "Domain 9: Paediatric care",
+      "shortTitle": "Paediatric Care",
+      "description": "Recognition and initial management of paediatric emergencies (including weight estimation, sepsis, croup/bronchiolitis/DKA) and child protection."
+    },
+    {
+      "id": "D10",
+      "number": 10,
+      "title": "Domain 10: Transport",
+      "shortTitle": "Critical Care Transport",
+      "description": "Intra-hospital and inter-hospital transfer of the mechanically ventilated critically ill patient."
+    },
+    {
+      "id": "D11",
+      "number": 11,
+      "title": "Domain 11: Patient safety and health systems management",
+      "shortTitle": "Safety, Scoring & Management",
+      "description": "MDT ward rounds, infection control, environmental safety, critical incidents, case conferences, guidelines/bundles, severity scoring (APACHE/SOFA/ICNARC), GPICS."
+    },
+    {
+      "id": "D12",
+      "number": 12,
+      "title": "Domain 12: Professionalism",
+      "shortTitle": "Professionalism, Law & Ethics",
+      "description": "Communication, documentation, capacity/consent/MCA/DoLS, cultural/religious considerations (e.g., blood refusal), confidentiality, handover, ethics, teaching, QI & appraisal."
+    },
+    {
+      "id": "BS",
+      "number": 13,
+      "title": "Basic sciences",
+      "shortTitle": "Basic Sciences & Stats",
+      "description": "Applied anatomy, physiology & biochemistry, ICU pharmacology/PK-PD, physics & clinical measurement, and research/statistics."
+    }
+  ],
+  "hillos": [
+    {
+      "id": 1,
+      "number": 1,
+      "category": "generic",
+      "title": "Function within NHS organisational and management systems whilst adhering to legal and ethical frameworks"
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "category": "generic",
+      "title": "Focus on patient safety and deliver quality improvement within legal and ethical frameworks"
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "category": "generic",
+      "title": "Undertake medical research, ethics, methodology, and appropriate data management/interpretation"
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "category": "generic",
+      "title": "Act as an effective clinical teacher and provide educational and clinical supervision"
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "category": "clinical",
+      "title": "Identify, resuscitate and stabilise a critically ill patient and undertake safe intra/inter-hospital transfer"
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "category": "clinical",
+      "title": "Initiate, request and interpret investigations and advanced monitoring; provide advanced organ support"
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "category": "clinical",
+      "title": "Provide pre-operative optimisation, post-operative critical care, organ support and pain relief"
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "category": "clinical",
+      "title": "Manage physical/psychosocial consequences of critical illness, withdrawal of LST, EOL care and organ donation"
+    },
+    {
+      "id": 9,
+      "number": 9,
+      "category": "clinical",
+      "title": "Lead and manage a critical care service and multidisciplinary team across multiple critically ill patients"
+    },
+    {
+      "id": 10,
+      "number": 10,
+      "category": "clinical",
+      "title": "Induction of anaesthesia, airway control, care of the unconscious patient and physiological impact of surgery"
+    },
+    {
+      "id": 11,
+      "number": 11,
+      "category": "clinical",
+      "title": "Diagnostic, investigational and management skills for acutely ill ward patients requiring ICU assessment"
+    },
+    {
+      "id": 12,
+      "number": 12,
+      "category": "clinical",
+      "title": "Manage medical and surgical neurological diseases, raised ICP, CNS infections and neuromuscular disorders"
+    },
+    {
+      "id": 13,
+      "number": 13,
+      "category": "clinical",
+      "title": "Recognise, stabilise and manage common paediatric emergencies and safeguarding legislation"
+    },
+    {
+      "id": 14,
+      "number": 14,
+      "category": "clinical",
+      "title": "Perioperative care of cardiothoracic surgical patients including specialised cardiovascular support"
+    }
+  ],
+  "topics": [
+    {
+      "id": "1.1",
+      "domainId": "D1",
+      "code": "1.1",
+      "title": "Adopts a structured and timely approach to the recognition, assessment and stabilisation of the acutely ill patient with disordered physiology",
+      "hilloIds": [
+        5,
+        6,
+        7,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Early warning signs of impending critical illness",
+        "Causes of cardio-respiratory arrest, identification of patients at risk and corrective treatment of reversible causes",
+        "Clinical signs associated with critical illness, their relative importance and interpretation",
+        "Clinical severity of illness and indications when organ dysfunctions or failure are an immediate threat to life",
+        "Causes, recognition and management of emergencies and other relevant conditions e.g.",
+        "Acute chest pain",
+        "Tachypnoea and dyspnoea",
+        "Upper and lower airway obstruction",
+        "Pulmonary oedema",
+        "Pneumothorax (simple and tension)",
+        "Hypoxaemia",
+        "Hypotension"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "ABCDE & physiological safety overlap with FRCA, but ICU-specific prioritisation and triage differ.",
+      "examinerFlag": false
+    },
+    {
+      "id": "1.2",
+      "domainId": "D1",
+      "code": "1.2",
+      "title": "Manages cardiopulmonary resuscitation",
+      "hilloIds": [
+        1,
+        5,
+        9,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Causes of cardio-respiratory arrest, identification of patients at risk and corrective treatment of reversible causes",
+        "Methods for securing vascular access rapidly",
+        "Causes and recognition of acute airway obstruction",
+        "Cardiopulmonary resuscitation",
+        "The modification of resuscitation techniques in the special circumstances of hypothermia, immersion and submersion, poisoning, pregnancy, electrocution, anaphylaxis, acute severe a…",
+        "Risks to the rescuer during resuscitation and methods to minimise these",
+        "Treatment (algorithm) of patients in ventricular fibrillation (VF) and pulseless ventricular tachycardia (VT)",
+        "Treatment (algorithm) of patients with non-VT/VF rhythms (asystole / PEA)",
+        "Tracheal route for drug administration: indications, contraindications, dosage",
+        "Indications, dosages and actions of drugs used in the peri-arrest period",
+        "Defibrillation: principles of monophasic and biphasic defibrillators; mechanism, indications, complications, modes and methods (manual and automated external defibrillators (AED",
+        "Indications and methods of cardiac pacing in the peri-arrest setting"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "ALS is familiar from FRCA; however peri-arrest ICU nuances and CPR in pregnancy (Examiner Flag) need targeted revision.",
+      "examinerFlag": true,
+      "examinerNote": "Oct 2024 & Mar 2025 Examiner Reports: CPR in pregnancy (perimortem caesarean/resuscitative hysterotomy & aortocaval compression) scored poorly."
+    },
+    {
+      "id": "1.3",
+      "domainId": "D1",
+      "code": "1.3",
+      "title": "Manages the patient post-resuscitation",
+      "hilloIds": [
+        1,
+        5,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Causes of cardio-respiratory arrest, identification of patients at risk and corrective treatment of reversible causes",
+        "Causes, recognition and management of:",
+        "Upper and lower airway obstruction",
+        "Tachypnoea and dyspnoea",
+        "Hypoxaemia",
+        "Pneumothorax (simple and tension)",
+        "Acute chest pain",
+        "Pulmonary oedema",
+        "Hypotension",
+        "Shock states",
+        "Anaphylactic and anaphylactoid reactions",
+        "Hypertensive emergencies"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Post-ROSC targeted temperature management, prognostication timing (72h multimodal), and ICU neuro-protection are heavily FFICM-weighted.",
+      "examinerFlag": false
+    },
+    {
+      "id": "1.4",
+      "domainId": "D1",
+      "code": "1.4",
+      "title": "Triages and prioritises patients appropriately, including timely admission to ICU",
+      "hilloIds": [
+        5,
+        7,
+        9,
+        11
+      ],
+      "subtopics": [
+        "Early warning signs of impending critical illness",
+        "Causes of cardio-respiratory arrest, identification of patients at risk and corrective treatment of reversible causes",
+        "Clinical signs associated with critical illness, their relative importance and interpretation",
+        "Clinical severity of illness and indications when organ dysfunctions or failure are an immediate threat to life",
+        "Indications for not starting resuscitation or ceasing an initiated attempt",
+        "Relevance of prior health status in determining risk of critical illness and outcomes",
+        "Triage and management of competing priorities",
+        "Criteria for admission to, and discharge from ICU - factors influencing intensity and site of care (ward, high dependency unit (HDU), intensive care unit (ICU))",
+        "Consider legal and ethical issues: patient autonomy, appropriateness of resuscitation and ICU admission.",
+        "Conduct a primary survey: obtain relevant information rapidly and accurately",
+        "Assess conscious level, status of airway and cervical spine, and conduct careful systems review",
+        "Recognise and rapidly respond to adverse trends in monitored parameters"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "ICU admission/discharge criteria, escalation decisions, and outreach triage are core ICM consultant skills not tested deeply in FRCA.",
+      "examinerFlag": false
+    },
+    {
+      "id": "1.5",
+      "domainId": "D1",
+      "code": "1.5",
+      "title": "Assesses and provides initial management of the trauma patient",
+      "hilloIds": [
+        5,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Performance and interpretation of a primary and secondary survey",
+        "Environmental hazards and injuries: e.g.",
+        "hypo- and hyperthermia",
+        "near-drowning",
+        "electrocution",
+        "radiations",
+        "chemical injuries",
+        "electrical safety/micro shock",
+        "Effects and acute complications of severe trauma on organs and organ systems including:",
+        "Respiratory – thoracic trauma; acute lung injury; tension pneumothorax",
+        "Cardiovascular – hypovolaemic shock; cardiac tamponade",
+        "Renal – acute renal failure; rhabdomyolysis"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Major trauma resuscitation overlaps with FRCA trauma; focus on damage-control ICU resuscitation and tertiary survey.",
+      "examinerFlag": false
+    },
+    {
+      "id": "1.6",
+      "domainId": "D1",
+      "code": "1.6",
+      "title": "Assesses and provides initial management of the patient with burns",
+      "hilloIds": [
+        5
+      ],
+      "subtopics": [
+        "Triage and management of competing priorities",
+        "Performance and interpretation of a primary and secondary survey",
+        "Environmental hazards and injuries: hypo- and hyperthermia, near-drowning, electrocution, radiations, chemical injuries, electrical safety/micro shock",
+        "Relevance of mechanism of injury to clinical presentation",
+        "Pathophysiology and medical/surgical management of the phases of a burn injury",
+        "Calculation of area burned",
+        "Principles of calculation of fluid losses and fluid resuscitation in the burned patient",
+        "Treatment strategies for abnormalities of fluid, electrolyte, acid-base and glucose balance",
+        "Causes, recognition and management of shock states",
+        "Methods for securing vascular access rapidly",
+        "Surface anatomy: structures in the antecubital fossa; large veins and anterior triangle of the neck; large veins of the leg and femoral triangle",
+        "Techniques for effective fluid resuscitation"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Airway burns and fluid resuscitation (Parkland) appear in FRCA; ICU inhalation injury and hypermetabolic care are FFICM depth.",
+      "examinerFlag": false
+    },
+    {
+      "id": "1.7",
+      "domainId": "D1",
+      "code": "1.7",
+      "title": "Describes the management of mass casualties",
+      "hilloIds": [
+        1,
+        9
+      ],
+      "subtopics": [
+        "Organisational principles for the coordination and management of mass casualties.",
+        "Local major incident plan - the role of the ICU in hospital/community disaster plans",
+        "Communication tasks and personal role in major incident / accident plan",
+        "Triage and management of competing priorities",
+        "Triage methods in use locally",
+        "Characteristics and clinical presentations associated with major incidents caused by natural or civilian disasters, infection, epidemics or terrorist attack",
+        "Relevance of mechanism of injury to clinical presentation",
+        "Environmental hazards and injuries: hypo- and hyperthermia, near-drowning, electrocution, radiations, chemical injuries, electrical safety/micro shock",
+        "Principles of crisis management, conflict resolution, negotiation and debriefing",
+        "Psychological support for patients and relatives",
+        "Decontamination procedures",
+        "Management of public relations and information"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "NHS major incident / mass casualty critical care surge planning (GPICS) is specific to ICM.",
+      "examinerFlag": false
+    },
+    {
+      "id": "2.1",
+      "domainId": "D2",
+      "code": "2.1",
+      "title": "Obtains a history and performs an accurate clinical examination",
+      "hilloIds": [
+        1,
+        5,
+        7,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Clinical signs associated with critical illness, their relative importance and interpretation",
+        "Importance and principles of obtaining an accurate history of the current condition, co- morbidities and previous health status using appropriate sources of information",
+        "Sources and methods of obtaining clinical information",
+        "Relevance of prior health status in determining risk of critical illness and outcomes",
+        "Significance and impact of co-morbid disease on the presentation of acute illness",
+        "Impact of drug therapy on organ-system function",
+        "Examine patients, elicit and interpret clinical signs (or relevant absence of clinical signs) in the ICU environment",
+        "Obtain relevant information from the patient, relatives and other secondary sources.",
+        "Review notes, investigations and prior events to confirm or refute working diagnosis.",
+        "Listen effectively",
+        "Recognise impending organ system dysfunction",
+        "Integrate history with clinical examination to create a diagnostic and therapeutic plan"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Core history and clinical examination are foundational across FRCA and ICM.",
+      "examinerFlag": false
+    },
+    {
+      "id": "2.2",
+      "domainId": "D2",
+      "code": "2.2",
+      "title": "Undertakes timely and appropriate investigations",
+      "hilloIds": [
+        5,
+        6,
+        7,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Indications for and the selection of suitable methods of monitoring or investigation taking into account their accuracy, convenience, reliability, safety, cost and relevance to the…",
+        "Sensitivity and specificity of the investigation as related to a specific disease",
+        "Appropriate use of laboratory tests to confirm or refute a clinical diagnosis",
+        "Indications, limitations and basic interpretation of laboratory investigations of blood and other body fluids (e.g. urine, CSF, pleural and ascitic fluids):",
+        "Haematology",
+        "Immunology",
+        "Cytology",
+        "Blood grouping and x-matching",
+        "Urea, creatinine, glucose, electrolytes and lactate",
+        "Liver function tests",
+        "Drug levels in blood or plasma",
+        "Tests of endocrine function (eg diabetes, thyroid disorders, adrenal failure)"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "General investigations overlap with FRCA; ICU-specific diagnostic workups (procalcitonin, autoimmune/vasculitis panels) need ICU framing.",
+      "examinerFlag": false
+    },
+    {
+      "id": "2.3",
+      "domainId": "D2",
+      "code": "2.3",
+      "title": "Performs electrocardiography (ECG / EKG) and interprets the results",
+      "hilloIds": [
+        5,
+        6,
+        10
+      ],
+      "subtopics": [
+        "Principles of ECG monitoring (including for example heart rate, rhythm, conduction, PR interval, ST segment change and QT interval) – indications, limitations and techniques.",
+        "Advantages and disadvantages of different lead configurations",
+        "Sensitivity and specificity of the investigation as related to a specific disease",
+        "Obtain and interpret data from ECG (3- and 12-lead)",
+        "Identify deviations from normal range and interpret these in the context of the clinical circumstances",
+        "Identify abnormalities requiring urgent intervention",
+        "Differentiate real change from artefact and respond appropriately"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "ECG interpretation is in FRCA, but FFICM repeatedly tests subtle AF, hyperkalaemia, Brugada, and ischaemia in critical care.",
+      "examinerFlag": true,
+      "examinerNote": "Mar 2024, Oct 2024 & Mar 2025 Reports: ECG interpretation, specifically failing to recognise atrial fibrillation and subtle ischaemic/electrolyte changes."
+    },
+    {
+      "id": "2.4",
+      "domainId": "D2",
+      "code": "2.4",
+      "title": "Obtains appropriate microbiological samples and interprets results",
+      "hilloIds": [
+        6,
+        7,
+        11
+      ],
+      "subtopics": [
+        "Epidemiology and prevention of infection in the ICU",
+        "Types of organisms – emergence of resistant strains, mode of transfer, opportunistic and nosocomial infections; difference between contamination, colonisation and infection",
+        "Requirements for microbiological surveillance and clinical sampling",
+        "Indications for microbiological sampling and interpretation of microbiological test results",
+        "Sensitivity and specificity of the investigation as related to a specific disease",
+        "Methods and routes of obtaining samples – associated indications and complications",
+        "Appropriate use of laboratory tests to confirm or refute a clinical diagnosis sample",
+        "Local patterns of bacterial resistance and antibiotic policy",
+        "Indications for and contraindications to lumbar puncture and CSF sampling; laboratory analysis of CSF",
+        "Obtain blood cultures using aseptic techniques",
+        "Interpret laboratory results in the context of the patient's condition",
+        "Integrate clinical findings with results of investigations"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "ICU microbiology interpretation (Gram stains, ESBL/CRE/AmpC, BAL vs endotracheal aspirate, fungal biomarkers, C. diff 2-step) is distinctly FICM.",
+      "examinerFlag": true,
+      "examinerNote": "Oct 2024 & Mar 2025 Reports: ICU microbiology sampling, organism-antibiotic matching, and C. difficile two-step diagnostics scored poorly."
+    },
+    {
+      "id": "2.5",
+      "domainId": "D2",
+      "code": "2.5",
+      "title": "Obtains and interprets the results from blood gas samples",
+      "hilloIds": [
+        5,
+        6,
+        7,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Indications for and interpretation of arterial blood gas samples",
+        "Methods and routes of obtaining samples - associated indications and complications",
+        "Pre-analytical errors of arterial blood gas sampling (choice of sample site, sampling device, heparin, mixing, storage and transport)",
+        "Clinical measurement: pH, pCO2, pO2, SaO2, FiO2 CO2 production, oxygen consumption, respiratory quotient",
+        "Sensitivity and specificity of the investigation as related to a specific disease",
+        "Obtain blood gas samples using aseptic techniques",
+        "Interpret data from an arterial blood gas sample",
+        "Interpret data from a central or mixed venous blood gas sample",
+        "Identify deviations from normal range and interpret these in the context of the clinical circumstances",
+        "Identify abnormalities requiring urgent intervention",
+        "Confirm adequate oxygenation and control of PaCO2 and pH",
+        "Undertake further consultation / investigation when indicated"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "ABG and Stewart/anion-gap acid-base interpretation overlap with FRCA; focus on complex mixed ICU acid-base disorders.",
+      "examinerFlag": false
+    },
+    {
+      "id": "2.6",
+      "domainId": "D2",
+      "code": "2.6",
+      "title": "Interprets imaging studies",
+      "hilloIds": [
+        5,
+        6,
+        7,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Principles, including indications, limitations and therapeutic modalities of: Basic radiological methods, CT scanning, ultrasound, MRI ,echo",
+        "Indications for and basic interpretation of chest radiographs: e.g. range of normal features on a chest x-ray; collapse, consolidation, infiltrates (including ALI/ARDS), pneumothor…",
+        "Risks to patient and staff of radiological procedures and precautions to minimise risk",
+        "Indications for and limitations of investigations",
+        "Sensitivity and specificity of the investigation as related to a specific disease",
+        "Effect of projection, position, penetration and other factors on the image quality",
+        "Principles, including indications, limitations and therapeutic modalities of: MRI, ultrasound, angiography and radionucleotide studies in the critically ill patient",
+        "Interpret chest x-rays in a variety of clinical contexts",
+        "Basic interpretation of radiological investigations:",
+        "neck and thoracic inlet films",
+        "x-rays of abdominal fluid levels / free air",
+        "x-rays of long bone, skull; vertebral and rib fractures"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "ICU radiology (CT head/thorax/abdo, pelvic trauma X-rays, CXR lines/effusions/ARDS, bedside FICE echo) is heavily tested in FFICM.",
+      "examinerFlag": true,
+      "examinerNote": "Mar 2024, Oct 2024 & Mar 2025 Reports: Radiology interpretation (pelvic fracture anatomy, CXR normal variants, CT brain/chest) scored poorly."
+    },
+    {
+      "id": "2.7",
+      "domainId": "D2",
+      "code": "2.7",
+      "title": "Monitors and responds to trends in physiological variables",
+      "hilloIds": [
+        1,
+        5,
+        6,
+        7,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Indications, contraindications and complications associated with monitoring and monitoring devices; advantages and disadvantages of different monitoring systems / modalities taking…",
+        "Interpretation of information from monitoring devices, and identification of common causes of error; principles of monitoring trends of change and their significance",
+        "Hazards of inappropriate monitoring including misuse of alarms; principles of disconnection monitors",
+        "Principles of invasive pressure monitoring devices: components and functions of an electromanometer system (catheter, tubing, transducer, amplifier and display unit); zero and cali…",
+        "Principles of haemodynamic monitoring - invasive and non-invasive methods, indications and limitations, physiological parameters and waveform interpretation",
+        "Invasive and non-invasive systems available for measuring cardiac output and derived haemodynamic variables, the principles involved and the type and site of placement of the monit…",
+        "Interpretation of, relationships between, sources of error and limitations of measured and derived cardiovascular variables including pressure, flow, volume and gas transport",
+        "Methods for measuring temperature",
+        "Principles, indications and limitations of pulse oximetry",
+        "Principles of ECG monitoring (heart rate, rhythm, conduction, ST segment change and QT interval) - indications, limitations and techniques. Advantages and disadvantages of differen…",
+        "Principles of monitoring ventilation: Significance of respiratory rate, tidal volume, minute volume, mean, peak, end expiratory and plateau pressure, intrinsic and extrinsic PEEP, …",
+        "Physical principles, indications and limitations of end tidal CO2 monitoring. Relationship between end tidal CO2 and arterial pCO2 in various clinical circumstances"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Invasive monitoring trends overlap with FRCA, with added ICU focus on ScvO2, lactate clearance, and ICP/CPP trends.",
+      "examinerFlag": false
+    },
+    {
+      "id": "2.8",
+      "domainId": "D2",
+      "code": "2.8",
+      "title": "Integrates clinical findings with laboratory investigations to form a differential diagnosis",
+      "hilloIds": [
+        1,
+        5,
+        6,
+        7,
+        11
+      ],
+      "subtopics": [
+        "Sensitivity and specificity of the investigation as related to a specific disease",
+        "Appropriate use of laboratory tests to confirm or refute a clinical diagnosis",
+        "Interpretation of information from monitoring devices, and identification of common causes of error; principles of monitoring trends of change and their significance",
+        "Obtain relevant information from the patient, relatives and other secondary sources",
+        "Examine patients, elicit and interpret clinical signs (or relevant absence of clinical signs) in the ICU environment Integrate clinical findings with results of investigations",
+        "Interpret laboratory results in the context of the patient's condition Identify abnormalities requiring urgent intervention",
+        "Communicate and collaborate effectively with all laboratory staff",
+        "In emergency situations, confirm or refute early diagnoses before data collection / analysis is complete – make contingency plans based on these diagnoses to combat further threats…",
+        "Assemble clinical and laboratory data, logically compare all potential solutions to the patient's problems, prioritise them and establish a clinical management plan",
+        "Impact of occupational and environmental exposures, socio-economic factors, and lifestyle factors on critical illness",
+        "Recognises the importance of timely institution of organ-system support",
+        "Recognises the differences between organ system support and specific treatment"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Integrating multisystem lab results (iron studies, haemolysis screens, autoimmune panels, CSF) is classic FFICM territory.",
+      "examinerFlag": true,
+      "examinerNote": "Oct 2024 Report: Interpretation of iron studies (ferritin, transferrin saturation, TIBC in inflammation vs iron deficiency) scored poorly."
+    },
+    {
+      "id": "3.1-resp",
+      "domainId": "D3",
+      "code": "3.1a",
+      "title": "Acute respiratory emergencies (asthma, COPD, pneumonia, haemoptysis, PE, pulmonary hypertension)",
+      "hilloIds": [
+        5,
+        6,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Severe community- and hospital-acquired pneumonia; atypical pneumonias (Legionella, PCP)",
+        "Life-threatening asthma and acute exacerbations of COPD",
+        "Massive haemoptysis, pulmonary haemorrhage, and bronchial artery embolisation",
+        "Massive and submassive pulmonary embolism; RV failure and thrombolysis criteria",
+        "Acute decompensated pulmonary hypertension and pulmonary hypertensive crisis",
+        "Pleural effusions, empyema, and pneumothorax"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Severe CAP/HAP/VAP, massive haemoptysis, life-threatening asthma/COPD, and pulmonary hypertension crisis on ICU.",
+      "examinerFlag": false
+    },
+    {
+      "id": "3.1-card",
+      "domainId": "D3",
+      "code": "3.1b",
+      "title": "Acute cardiac conditions (ACS, cardiogenic shock, myocarditis, endocarditis, aortic dissection, tamponade)",
+      "hilloIds": [
+        5,
+        6,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Acute coronary syndromes (STEMI/NSTEMI), mechanical complications (VSR, papillary muscle rupture)",
+        "Cardiogenic shock, acute decompensated heart failure, and valvular emergencies",
+        "Myocarditis, pericarditis, and cardiac tamponade",
+        "Acute aortic syndromes (Type A and Type B aortic dissection)",
+        "Infective endocarditis and tachy/bradyarrhythmias on ICU"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "ACS and arrhythmias overlap with FRCA; focus on cardiogenic shock phenotypes, myocarditis, infective endocarditis, and tamponade.",
+      "examinerFlag": false
+    },
+    {
+      "id": "3.1-endo",
+      "domainId": "D3",
+      "code": "3.1c",
+      "title": "Endocrine & metabolic emergencies (DKA, HHS, adrenal crisis, thyroid storm, myxoedema, DI/SIADH)",
+      "hilloIds": [
+        5,
+        6,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Diabetic ketoacidosis (DKA), hyperosmolar hyperglycaemic state (HHS), and euglycaemic DKA",
+        "Starvation ketosis vs alcoholic ketoacidosis vs DKA",
+        "Thyroid storm and myxoedema coma",
+        "Acute adrenal crisis and phaeochromocytoma crisis",
+        "Cranial and nephrogenic diabetes insipidus, SIADH, and cerebral salt wasting"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "DKA, HHS, starvation ketosis, diabetes insipidus, SIADH, thyroid storm, myxoedema coma, and adrenal crisis are high-yield FICM topics.",
+      "examinerFlag": true,
+      "examinerNote": "Oct 2024 & Mar 2025 Reports: Hyperglycaemia management (DKA/HHS) and recognising starvation ketosis scored poorly."
+    },
+    {
+      "id": "3.1-haem",
+      "domainId": "D3",
+      "code": "3.1d",
+      "title": "Haematological & oncological emergencies (TTP/HUS/DIC, HLH, TLS, HIT, neutropenic sepsis, iron studies)",
+      "hilloIds": [
+        5,
+        6,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Thrombotic microangiopathies: TTP (ADAMTS13), HUS, and disseminated intravascular coagulation (DIC)",
+        "Haemophagocytic lymphohistiocytosis (HLH / MAS) and hyperinflammatory states",
+        "Tumour lysis syndrome (TLS) and hyperleukocytosis; rasburicase & G6PD check",
+        "Heparin-induced thrombocytopenia (HIT 4Ts score & non-heparin anticoagulants)",
+        "Neutropenic sepsis, sickle cell acute chest syndrome, and interpretation of iron studies"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "TTP/HUS/DIC, HLH, tumour lysis syndrome, HIT, sickle cell chest crisis, neutropenic sepsis, and iron studies are distinctly FICM.",
+      "examinerFlag": true,
+      "examinerNote": "Oct 2024 Report: Iron studies interpretation and haematological critical care (TTP/HLH/TLS) remain high-yield weak areas."
+    },
+    {
+      "id": "3.1-rheum",
+      "domainId": "D3",
+      "code": "3.1e",
+      "title": "Autoimmune, vasculitic & multisystem disorders (ANCA vasculitis, anti-GBM, CAPS, rhabdomyolysis)",
+      "hilloIds": [
+        5,
+        6,
+        10,
+        11
+      ],
+      "subtopics": [
+        "ANCA-associated vasculitis (GPA/MPA/EGPA) and pulmonary-renal syndromes",
+        "Anti-GBM (Goodpasture) disease and catastrophic antiphospholipid syndrome (CAPS)",
+        "Severe rhabdomyolysis: causes, AKI prevention, and electrolyte complications",
+        "Toxic shock syndrome (staphylococcal/streptococcal) and severe skin failure (SJS/TEN)"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "ANCA-associated vasculitis, Goodpasture/anti-GBM, catastrophic APS, and lupus pneumonitis are core general-medicine ICU topics.",
+      "examinerFlag": false
+    },
+    {
+      "id": "3.2",
+      "domainId": "D3",
+      "code": "3.2",
+      "title": "Identifies the implications of chronic and co-morbid disease in the acutely ill patient",
+      "hilloIds": [
+        1,
+        5,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Pathophysiology, diagnosis and management of commonly encountered chronic medical conditions including (but not exclusively):",
+        "Respiratory disorders: Asthma; chronic obstructive airways disease; pulmonary fibrosis; pulmonary thromboembolic disease; respiratory muscle disorders",
+        "Cardiovascular disorders: Hypertension; angina; chronic heart failure (LVF / RVF); veno- occlusive disorders; cardiomyopathies; valvular heart disease and prosthetic valves; pulmon…",
+        "Neurological disorders: Cerebro-vascular accidents (CVA / stroke); epilepsy; dementia; neuropathy and myopathy",
+        "Renal disorders: chronic renal failure; renal manifestations of systemic disease including vasculitides; nephrotoxic drugs",
+        "Gastrointestinal disorders: chronic pancreatitis; chronic liver failure; cirrhosis; inflammatory bowel diseases",
+        "Haematological and oncological disorders: Coagulation disorders, haemolytic syndromes, platelet disorders; chronic anaemia, immune disorders, malignancy including complications of …",
+        "Endocrine disorders: Diabetes; thyroid, adrenal and pituitary disorders",
+        "Psychiatric disorders: depression, psychosis, personality disorder, deliberate and accidental self-harm",
+        "Previous organ transplantation",
+        "Causes and consequences of decompensation in chronic organ failure; diagnosis and management of acute-on-chronic organ failure",
+        "Effects of concomitant treatment and/or co-morbid conditions on an individual patient's response to treatment"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Frailty, cirrhosis, CKD, and immunosuppression perioperative risk overlap with FRCA; ICU ceiling-of-care impact is FFICM-specific.",
+      "examinerFlag": false
+    },
+    {
+      "id": "3.3",
+      "domainId": "D3",
+      "code": "3.3",
+      "title": "Recognises and manages the patient with circulatory failure",
+      "hilloIds": [
+        5,
+        6,
+        7,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Risk factors, recognition and assessment of circulatory failure",
+        "Cardiovascular disorders: Cardiac arrest; common arrhythmias and conduction disturbances, shock states (anaphylactic, cardiogenic, hypovolaemic, septic); crescendo or unstable angi…",
+        "Cardiopulmonary resuscitation",
+        "Effect of circulatory failure and its treatment on other organ systems",
+        "Indications and contraindications for treatment; circumstances when treatment is unnecessary or futile",
+        "Use of fluids and vasoactive / inotropic / anti-arrhythmic drugs to support the circulation (see 4.4)",
+        "Complications of specific therapies, their incidence and management Effects of concomitant treatment and/or co-morbid conditions on an individual patient's response to treatment",
+        "Principles of outcome prediction / prognostic indicators and treatment intensity scales; limitations of scoring systems in predicting individual patient outcome",
+        "Use of mechanical assist devices to support the circulation (see 4.4)",
+        "Identify patients at risk of developing circulatory failure",
+        "Assess, predict and manage circulatory shock",
+        "Establish a management plan based on clinical and laboratory information"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Shock classification overlaps with FRCA; FFICM tests refractory shock phenotypes and multimodal haemodynamic resuscitation.",
+      "examinerFlag": false
+    },
+    {
+      "id": "3.4",
+      "domainId": "D3",
+      "code": "3.4",
+      "title": "Recognises and manages the patient with, or at risk of, acute renal failure",
+      "hilloIds": [
+        5,
+        6,
+        7
+      ],
+      "subtopics": [
+        "Symptoms, signs and causes of renal failure including acute kidney injury / chronic / acute on chronic) and indications for intervention",
+        "Distinguishing features of acute versus chronic renal failure and implications for management",
+        "Causes and complications of renal failure - methods to prevent or treat these Renal and genito-urinary disorders: Oliguria and anuria; polyuria; urological sepsis; acute renal fail…",
+        "Metabolic disorders: electrolyte disorders (notably hyperkalaemia) ; acid-base disorders; fluid balance disorders Investigation of impaired renal function",
+        "Range of therapeutic interventions available to support organ function and treat the underlying causes",
+        "Nephrotoxic drugs and adjustment of drug doses in renal impairment/failure",
+        "Indications for and basic interpretation of drug concentrations in blood or plasma",
+        "Urinary catheterisation techniques: transurethral and suprapubic Indications and contraindications for treatment; circumstances when treatment is unnecessary or futile",
+        "Effects of concomitant treatment and/or co-morbid conditions on an individual patient's response to treatment",
+        "Effect of renal failure and its treatment on other organ systems",
+        "Indications, complications and selection of renal replacement therapies (continuous and intermittent)",
+        "Principles of outcome prediction / prognostic indicators and treatment intensity scales; limitations of scoring systems in predicting individual patient outcome"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "KDIGO AKI, contrast/rhabdomyolysis/hepatorenal/obstetric AKI, and intrinsic renal causes are much deeper in FFICM than FRCA.",
+      "examinerFlag": false
+    },
+    {
+      "id": "3.5",
+      "domainId": "D3",
+      "code": "3.5",
+      "title": "Recognises and manages the patient with, or at risk of, acute liver failure",
+      "hilloIds": [
+        5,
+        6
+      ],
+      "subtopics": [
+        "Functions of the liver - biosynthetic, immunologic, and detoxification",
+        "Symptoms and signs of acute liver failure and assessment of severity",
+        "Investigation of impaired hepatic function",
+        "Causes and complications of acute and acute-on-chronic liver failure, their prevention and management",
+        "Causes, recognition and management of associated disorders:",
+        "Gastrointestinal disorders: Abdominal pain and distension; peptic ulceration and upper",
+        "GI haemorrhage; diarrhoea and vomiting; pancreatitis; jaundice; acute and chronic liver failure; fulminant hepatic failure; paracetamol (acetaminophen)-induced liver injury; ruptur…",
+        "Cardiovascular disorders: Hypotension and hypertension (including hypertensive emergencies); shock (cardiogenic, hypovolaemic, septic, anaphylactic); common arrhythmias and conduct…",
+        "Metabolic disorders: Electrolyte disorders; acid-base disorders; fluid-balance disorders; thermoregulation and associated disorders",
+        "Haematological disorders: Coagulation and fibrinolytic pathways and their associated disorders; disseminated intravascular coagulation (DIC); hemolytic syndromes, acute anaemia; co…",
+        "Neurological disorders: acute confusional states and coma; post-anoxic brain damage; convulsions; encephalopathy; raised intracranial pressure",
+        "Pathogenesis of multiple organ dysfunction (MODS) and the inflammatory response in relation to organ system dysfunction"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Acute vs acute-on-chronic liver failure, paracetamol hepatotoxicity, King's College criteria, hepatic encephalopathy, and variceal bleeding.",
+      "examinerFlag": false
+    },
+    {
+      "id": "3.6",
+      "domainId": "D3",
+      "code": "3.6",
+      "title": "Recognises and manages the patient with neurological impairment",
+      "hilloIds": [
+        5,
+        6,
+        7,
+        10,
+        11,
+        12
+      ],
+      "subtopics": [
+        "Signs and symptoms of neurological impairment",
+        "The toxic, metabolic, structural, and infectious causes of altered consciousness",
+        "Investigation of impaired neurological function; methods for assessing neurological function (e.g. Glasgow Coma Scale)",
+        "Neurological disorders: acute confusional states and coma; post-anoxic brain damage; intracranial haemorrhage and infarction; sub-arachnoid haemorrhage; cerebro-vascular accidents …",
+        "Causes, recognition and management of associated disorders:",
+        "Metabolic disorders: Electrolyte disorders; acid-base disorders; fluid-balance disorders; thermoregulation and associated disorders",
+        "Signs and symptoms of acute airway insufficiency and acute respiratory failure; indications for intervention in the patient with neurological impairment",
+        "Indications, contraindications and complications of lumbar puncture (see 5.15)",
+        "Indications for urgent imaging of the brain and neurosurgical consultation",
+        "Indications and contraindications for treatment; circumstances when treatment is unnecessary or futile",
+        "Effects of concomitant treatment and/or co-morbid conditions on an individual patient's response to treatment",
+        "Principles of cerebral perfusion pressure, cerebral oxygen delivery and the methods by which they may be optimised"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Neuro-ICU: refractory status epilepticus, SAH/DCI, malignant MCA, meningitis/encephalitis, GBS, myasthenic crisis, and ICU-AW.",
+      "examinerFlag": true,
+      "examinerNote": "Mar 2025 & recent Reports: Neurocritical care syndromes (status, SAH/DCI, neuromuscular weakness) frequently discriminate borderline candidates."
+    },
+    {
+      "id": "3.7",
+      "domainId": "D3",
+      "code": "3.7",
+      "title": "Recognises and manages the patient with acute gastrointestinal failure",
+      "hilloIds": [
+        5,
+        6,
+        7
+      ],
+      "subtopics": [
+        "Signs and symptoms of gastrointestinal dysfunction (e.g. obstruction, ischemia, perforation, dysmotility, diarrhoea)",
+        "Causes and complications of gastrointestinal failure",
+        "Effects of critical illness and treatments on gastric emptying",
+        "Investigation of acute gastrointestinal dysfunction",
+        "Gastrointestinal disorders: Abdominal pain and distension; stress/peptic ulceration and upper GI haemorrhage; lower GI bleeding; diarrhoea and vomiting; Pancreatitis; jaundice; cho…",
+        "Causes, recognition and management of associated disorders: Metabolic disorders:",
+        "Electrolyte disorders; acid-base disorders; fluid-balance disorders; thermoregulation and associated disorders",
+        "Indications for urgent imaging and surgical consultation",
+        "Factors and therapies which may influence intra-abdominal pressure; aetiology and management of raised intra-abdominal pressure",
+        "Effects of impaired gastrointestinal function and its treatment on other organ systems",
+        "Principles of nutritional assessment and support (see 4.9)",
+        "Indications and contraindications for treatment; circumstances when treatment is unnecessary or futile"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Severe acute pancreatitis, mesenteric ischaemia, GI bleeding, intra-abdominal hypertension/ACS, and fulminant colitis.",
+      "examinerFlag": false
+    },
+    {
+      "id": "3.8",
+      "domainId": "D3",
+      "code": "3.8",
+      "title": "Recognises and manages the patient with acute lung injury syndromes (ALI / ARDS)",
+      "hilloIds": [
+        5,
+        6,
+        7
+      ],
+      "subtopics": [
+        "Symptoms and signs of acute airway insufficiency and acute respiratory failure, and indications for intervention",
+        "Causes of respiratory failure, their prevention and management",
+        "Respiratory disorders: e.g. Tachypnoea, dyspnoea, pneumonia, lung or lobar collapse, pulmonary oedema, pulmonary embolus, pleural effusion, pneumothorax (simple and tension), acute…",
+        "Pathogenesis of acute lung injury (ALI / ARDS)",
+        "Pathogenesis of multiple organ dysfunction (MODS) and the inflammatory response in relation to organ system dysfunction",
+        "Indications for and basic interpretation of chest radiographs: range of normal features on a chest x-ray; collapse, consolidation, infiltrates (including ALI/ARDS), pneumothorax, p…",
+        "Initial set-up and modification of ventilator settings according to the condition or response of the patient",
+        "Potential adverse effects and complications of respiratory support and methods to minimise these",
+        "Detection and management of haemo/pneumothorax (simple and tension)",
+        "Lung protective ventilation for acute lung injury (ALI)",
+        "Principles of weaning from mechanical ventilation and factors which may inhibit weaning",
+        "Modes of mechanical ventilation - indications, contraindications and expected results of each mode (CMV, IRV, PRVC, HFOV, SIMV, PS, CPAP, BiPAP, NIV)"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "ARDS Berlin criteria, lung-protective ventilation, proning, and rescue strategies (NMBA/ECMO referral) build beyond FRCA basics.",
+      "examinerFlag": false
+    },
+    {
+      "id": "3.9",
+      "domainId": "D3",
+      "code": "3.9",
+      "title": "Recognises and manages the septic patient",
+      "hilloIds": [
+        5,
+        6,
+        7,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Pathogenesis, definitions and diagnostic criteria of sepsis, severe sepsis, septic shock and systemic inflammatory response syndrome (SIRS)",
+        "Causes, recognition and management of sepsis-induced organ dysfunction; multisystem effects of sepsis and their impact on clinical management",
+        "Pathogenesis of multiple organ dysfunction (MODS) and the inflammatory response in relation to organ system dysfunction",
+        "Infection and its relation to the inflammatory response",
+        "Infections: Organisms causing specific infections: Gram positive and Gram negative bacteria, fungi, protozoa, viruses, pyrexia and hypothermia; organ-specific signs of infection in…",
+        "Techniques for effective fluid resuscitation",
+        "Use of fluids and vasoactive / inotropic / anti-arrhythmic drugs to support the circulation (see 4.4)",
+        "Indications, complications, interactions, selection, monitoring, and efficacy of common antimicrobial drugs (antibacterial, antifungal, antiviral, antiprotozoal, antihelmintics)",
+        "Principles of blood glucose control: indications, methods, monitoring of safety and efficacy",
+        "Occult indicators of sepsis",
+        "Sepsis mediators Local patterns of bacterial resistance and antibiotic policy",
+        "Evidence based guidelines: sepsis care bundles - rationale and indications; principles of early goal-directed therapy Indications and contraindications for treatment; circumstances…"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Sepsis-3 and Surviving Sepsis Campaign are known from FRCA; FFICM tests nuances (steroids, fluid balance, source control, biomarkers).",
+      "examinerFlag": false
+    },
+    {
+      "id": "3.10",
+      "domainId": "D3",
+      "code": "3.10",
+      "title": "Recognises and manages the patient following intoxication with drugs or environmental toxins",
+      "hilloIds": [
+        1,
+        5,
+        6,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Symptoms and signs of acute intoxication associated with common intoxicants",
+        "Multisystem effects of acute intoxication and implications for clinical management",
+        "General supportive therapy and specific antidotes pertinent to individual intoxicants",
+        "Specific management of poisoning with aspirin, paracetamol/acetaminophen, paraquat, carbon monoxide, alcohol, ecstasy, tricyclic and quadricyclic antidepressants",
+        "Strategies to reduce absorption and enhance elimination (haemodialysis, haemoperfusion, gastric lavage and charcoal therapy): risks and benefits",
+        "Pharmacology of common intoxicants Indications for and basic interpretation of drug concentrations in blood or plasma",
+        "Aware of and know how to contact National Poisons Information Bureau/Toxbase",
+        "Services available to patients and families to provide emotional or psychiatric support",
+        "Causes, recognition and management of associated disorders:",
+        "Cardiovascular disorders: drug induced arrhythmias and conduction disturbances",
+        "Respiratory disorders: smoke inhalation or burned airway damage; carbon monoxide poisoning",
+        "Neurological disorders: drug induced neurological impairment"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "ICU toxicology (salicylates, ethylene glycol/methanol, TCAs, CCB/beta-blocker, CO, lithium, serotonin/NMS, paracetamol, paraquat).",
+      "examinerFlag": false
+    },
+    {
+      "id": "3.11",
+      "domainId": "D3",
+      "code": "3.11",
+      "title": "Recognises life-threatening maternal peripartum complications and manages care under supervision",
+      "hilloIds": [
+        1,
+        5,
+        6,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Physiological changes associated with a normal pregnancy and delivery",
+        "Cardiopulmonary resuscitation of the pregnant patient",
+        "Pathophysiology, identification and management of peripartum complications: pre- eclampsia and eclampsia; HELLP syndrome; amniotic fluid embolism; ante-partum and post-partum haemo…",
+        "Risks and avoidance of pulmonary aspiration in pregnant patients",
+        "Risk factors, identification and management of venous thromboembolism in the pregnant patient",
+        "Methods of avoiding aorto-caval compression",
+        "Indications and contraindications for treatment; circumstances when treatment is unnecessary or futile",
+        "Causes, recognition and management of associated disorders:",
+        "Cardiovascular disorders: peripartum cardiomyopathy; pulmonary hypertension",
+        "Haematological disorders: coagulation and fibrinolytic pathways and their associated disorders; disseminated intravascular coagulation (DIC); hemolytic syndromes, acute anaemia; co…",
+        "Metabolic disorders: electrolyte disorders; acid-base disorders; fluid-balance disorders; thermoregulation and associated disorders",
+        "Effects of concomitant treatment and/or co-morbid conditions on an individual patient's response to treatment"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Obstetric emergencies (PPH, pre-eclampsia/eclampsia) overlap with FRCA; AFLP, amniotic fluid embolism, and CPR in pregnancy need ICU focus.",
+      "examinerFlag": true,
+      "examinerNote": "Oct 2024 & Mar 2025 Reports: Resuscitation of the pregnant patient & maternal collapse repeatedly flagged as poorly answered."
+    },
+    {
+      "id": "4.1",
+      "domainId": "D4",
+      "code": "4.1",
+      "title": "Prescribes drugs and therapies safely",
+      "hilloIds": [
+        1,
+        5,
+        6,
+        7,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Physiology of fluid, electrolyte, acid-base and glucose control",
+        "Types of intermolecular bonds Laws of diffusion.",
+        "Diffusion of molecules through membranes",
+        "Solubility and partition coefficients Ionization of drugs",
+        "Drug isomerism",
+        "Protein binding",
+        "Oxidation and reduction",
+        "Drug uptake from: gastrointestinal tract, lungs, nasal, transdermal, subcutaneous, IM, IV, epidural and intrathecal routes.",
+        "Bioavailability",
+        "Factors determining the distribution of drugs: perfusion, molecular size, solubility, protein binding.",
+        "The influence of drug formulation on disposition",
+        "Distribution of drugs to organs and tissues:"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "ICU-specific prescribing: dexmedetomidine, oseltamivir, renal/hepatic/CRRT dose adjustments, and drug interactions in organ failure.",
+      "examinerFlag": true,
+      "examinerNote": "Oct 2024 Report: ICU pharmacology — specifically dexmedetomidine, oseltamivir, and renal/CVVH drug dosing — scored poorly."
+    },
+    {
+      "id": "4.2",
+      "domainId": "D4",
+      "code": "4.2",
+      "title": "Manages antimicrobial drug therapy",
+      "hilloIds": [
+        1,
+        5,
+        6,
+        7,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Epidemiology and prevention of infection in the ICU",
+        "Types of organisms - emergence of resistant strains, mode of transfer, opportunistic and nosocomial infections; difference between contamination, colonisation and infection",
+        "Local patterns of bacterial resistance and antibiotic policy",
+        "Indications, complications, interactions, selection, monitoring, and efficacy of common antimicrobial drugs (antibacterial, antifungal, antiviral, antiprotozoal, antihelmintics)",
+        "Indications for and basic interpretation of drug concentrations in blood or plasma",
+        "Principles of prescribing initial empirical therapy and modification / refinement with further clinical and microbiological information",
+        "Impact of drug therapy on organ-system function",
+        "Risk factors for nosocomial infection and infection control measures to limit its occurrence",
+        "Ventilator associated pneumonia: definition, pathogenesis and prevention",
+        "Risks of inappropriate antimicrobial therapy on the patient and the environment",
+        "Requirements for microbiological surveillance and clinical sampling",
+        "Effects of concomitant treatment and/or co-morbid conditions on an individual patient's response to treatment"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Empirical & targeted ICU antimicrobials, PK/PD (time vs concentration-dependent, beta-lactam extended infusions), antifungals, and stewardship.",
+      "examinerFlag": true,
+      "examinerNote": "Oct 2024 & Mar 2025 Reports: Antimicrobial choice, PK/PD in critical illness, and clinical factors guiding escalation scored below Stage 2 expectation."
+    },
+    {
+      "id": "4.3",
+      "domainId": "D4",
+      "code": "4.3",
+      "title": "Administers blood and blood products safely",
+      "hilloIds": [
+        1,
+        5,
+        6,
+        7,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Indications for and basic interpretation of haematological tests (including coagulation and sickle tests)",
+        "Indications for and basic interpretation of blood grouping and x-matching Indications for, contraindication, risks and alternatives to blood transfusion",
+        "Local protocols which govern the ordering, storage and verification procedures, monitoring during administration of blood products and reporting of adverse incidents",
+        "Principles of blood and blood component therapy; principles of massive transfusion, including cell salvage",
+        "Infections from contaminated blood / body fluids; strategy if contaminated (e.g.",
+        "needle stick injury)",
+        "Coagulation and fibrinolytic pathways, and their associated disorders; clinical and laboratory evaluation of haemostasis",
+        "Risk of bleeding: indications, contraindications, monitoring and complications of therapeutic anticoagulants",
+        "Recognition and management of serious adverse reactions and anaphylaxis",
+        "The pathogenesis and management of anaemia, thrombocytopenia, neutropenia and pancytopaenia",
+        "Thrombolytic and anti-thrombolytic agents",
+        "Principles and practise of plasma exchange (see 3.6)"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Massive transfusion & blood products overlap with FRCA; focus on TRALI vs TACO and refusal of blood transfusion (Examiner Flag).",
+      "examinerFlag": true,
+      "examinerNote": "Mar 2025 Report: Management strategies when a patient refuses blood transfusion (Jehovah's Witness / capacity / alternatives) scored poorly."
+    },
+    {
+      "id": "4.4",
+      "domainId": "D4",
+      "code": "4.4",
+      "title": "Uses fluids and vasoactive/inotropic drugs to support the circulation",
+      "hilloIds": [
+        5,
+        6,
+        7,
+        10
+      ],
+      "subtopics": [
+        "Physiology and pathophysiology of the heart and circulation",
+        "Pathophysiological effects of altered intravascular volume",
+        "Pathophysiology and treatment of cardiac failure",
+        "Theoretical advantages and disadvantages of crystalloid and colloid solutions",
+        "Indications for, contraindication, risks and alternatives to blood transfusion",
+        "Pathophysiology, detection, and management of shock states according to aetiology and in response to physiological data",
+        "Fluid therapies: components, physical properties, distribution, and clearance of commonly used fluids; indications, contraindications and complications of their administration",
+        "Mechanisms of assessment of response to fluid Indications and contraindications, limitations and complications of inotropic / vasoactive drug therapy",
+        "Interactions between inotropic agents and concomitant therapies and/or co-morbid diseases (eg. ischaemic heart disease)",
+        "Principles of haemodynamic monitoring - invasive and non-invasive methods, indications and limitations, physiological parameters and waveform interpretation",
+        "Invasive and non-invasive systems available for measuring cardiac output and derived haemodynamic variables, the principles involved and the type and site of placement of the monit…",
+        "Indications and limitations of transthoracic / transoesophageal echocardiography in shocked patient Indications, limitations and complications of techniques of measurement of cardi…"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Fluid resuscitation and vasopressors/inotropes overlap with FRCA; focus on balanced crystalloids vs albumin and catecholamine-sparing agents.",
+      "examinerFlag": true,
+      "examinerNote": "Mar 2024 Report: Pharmacology of inotropes and vasoactive infusions flagged as difficult for candidates."
+    },
+    {
+      "id": "4.5",
+      "domainId": "D4",
+      "code": "4.5",
+      "title": "Describes the use of mechanical assist devices to support the circulation",
+      "hilloIds": [
+        1,
+        6,
+        11
+      ],
+      "subtopics": [
+        "Pathophysiology and treatment of cardiac failure",
+        "Principles and techniques of cardiac pacing",
+        "Pathophysiology, detection and management of shock states according to aetiology and in response to physiological data",
+        "Prophylactic therapies and indications for their use",
+        "Principles of haemodynamic monitoring – invasive and non invasive methods, indications and limitations, physiological parameters and waveform interpretation",
+        "Invasive and non-invasive systems available for measuring cardiac output and derived haemodynamic variables, the principles involved and the type and site of placement of the monit…",
+        "Integration of data from clinical examination and haemodynamic monitoring to characterise haemodynamic derangements",
+        "Principles of right and left ventricular assist devices",
+        "Indications, contraindications, complications and basic principles of intra-aortic counter pulsation balloon pump",
+        "Principles of extra-corporeal membrane oxygenation (ECMO), including indications and complications"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "IABP, Impella, VA-ECMO, VV-ECMO, and ventricular assist devices are core FFICM topics rarely tested at depth in FRCA.",
+      "examinerFlag": false
+    },
+    {
+      "id": "4.6",
+      "domainId": "D4",
+      "code": "4.6",
+      "title": "Initiates, manages, and weans patients from invasive and non-invasive ventilatory support",
+      "hilloIds": [
+        1,
+        5,
+        6,
+        10
+      ],
+      "subtopics": [
+        "Causes of respiratory failure, their prevention and management",
+        "Symptoms and signs of acute airway insufficiency and acute respiratory failure, and indications for intervention",
+        "Distinguishing features of acute versus chronic respiratory failure and implications for management",
+        "Principles of oxygen therapy and use of oxygen administration devices (see 5.1)",
+        "Indications for and methods of invasive and non-invasive mechanical ventilation",
+        "Principles of continuous positive airways pressure (CPAP) and positive end-expiratory pressure (PEEP) and CPAP and PEEP delivery systems",
+        "Principles of emergency airway management (see 5.3)",
+        "Modes of mechanical ventilation - indications, contraindications and expected results of each mode (CMV, IRV, PRVC, HFOV, SIMV, PS, CPAP, BiPAP, NIV)",
+        "Operation of at least one positive pressure ventilator, one non-invasive ventilator, and a constant positive airway pressure (CPAP) device",
+        "A systematic approach to checking ventilator, breathing circuit and monitoring devices",
+        "Initial set-up and modification of ventilator settings according to the condition or response of the patient",
+        "Safe prescribing of oxygen; manifestations of pulmonary oxygen toxicity"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Ventilation basics are FRCA; FFICM focuses on ventilator waveform asynchrony, APRV, NIV failure, and difficult weaning/extubation.",
+      "examinerFlag": true,
+      "examinerNote": "Oct 2024 & Mar 2025 Reports: Interpreting ventilator curves/waveforms and volume vs pressure control modes scored poorly."
+    },
+    {
+      "id": "4.7",
+      "domainId": "D4",
+      "code": "4.7",
+      "title": "Initiates, manages, and weans patients from renal replacement therapy",
+      "hilloIds": [
+        6,
+        11
+      ],
+      "subtopics": [
+        "Physiology of fluid, electrolyte, acid-base and glucose control",
+        "Symptoms, signs and causes of renal failure including acute kidney injury / chronic / acute on chronic and indications for intervention",
+        "Investigation of impaired renal function",
+        "Distinguishing features of acute versus chronic renal failure and implications for management",
+        "Principles of haemofiltration, haemodialysis, peritoneal dialysis, haemoperfusion and plasmapheresis",
+        "Indications, complications and selection of renal replacement therapies (continuous and intermittent)",
+        "Function and operation of continuous haemodiafiltration devices (key components and troubleshooting)",
+        "Placement and management of invasive devices necessary for renal replacement therapy (e.g. temporary haemodialysis catheter)",
+        "Indications for and interpretation of fluid balance charts",
+        "Effect of renal failure and its treatment on other organ systems",
+        "Nephrotoxic drugs and adjustment of drug doses in renal impairment/failure",
+        "Fluid therapies: components, physical properties, distribution and clearance of commonly used fluids; indications, contraindications and complications of their administration"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "CRRT modes (CVVH/CVVHD/CVVHDF), regional citrate anticoagulation & toxicity, filter clotting, and drug clearance on RRT.",
+      "examinerFlag": true,
+      "examinerNote": "Oct 2024 Report: CVVH practicalities (citrate/heparin anticoagulation, filter clotting, sieving, antibiotic dosing on CRRT) scored poorly."
+    },
+    {
+      "id": "4.8",
+      "domainId": "D4",
+      "code": "4.8",
+      "title": "Recognises and manages electrolyte, glucose and acid-base disturbances",
+      "hilloIds": [
+        5,
+        6,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Physiology of fluid, electrolyte, acid-base and glucose control",
+        "Pathophysiological consequences, signs and symptoms of disordered fluid, electrolyte, acid-base and glucose balance",
+        "Effect of critical illness upon homeostatic mechanisms and causes of homeostatic disturbances",
+        "Principles of blood glucose control: indications, methods, monitoring of safety and efficacy",
+        "Treatment strategies for abnormalities of fluid, electrolyte, acid-base and glucose balance",
+        "Symptoms, signs and causes of renal failure (acute / chronic / acute on chronic) and indications for intervention",
+        "Patterns of nutritional impairment; consequences of starvation and malnutrition",
+        "Fluid therapies: components, physical properties, distribution and clearance of commonly used fluids; indications, contraindications and complications of their administration",
+        "Establish a management plan based on clinical and laboratory information",
+        "Correct electrolyte disorders (e.g. hyperkalaemia, hyponatraemia)",
+        "Institute and manage a regimen to control blood glucose within safe limits",
+        "Confirm adequate oxygenation and control of PaCO2 and pH Identify and treat underlying causes for a metabolic acidosis"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Complex Na/K/Ca/Mg/PO4 disturbances, refeeding syndrome, hyperglycaemia, starvation ketosis, and Stewart/strong-ion acid-base.",
+      "examinerFlag": true,
+      "examinerNote": "Mar 2024 & Mar 2025 Reports: Starvation ketosis vs DKA/alcoholic ketoacidosis, hyperglycaemia, and phosphate physiology scored poorly."
+    },
+    {
+      "id": "4.9",
+      "domainId": "D4",
+      "code": "4.9",
+      "title": "Co-ordinates and provides nutritional assessment and support",
+      "hilloIds": [
+        1,
+        6,
+        10
+      ],
+      "subtopics": [
+        "Principles of metabolism: nutrients – carbohydrates, fats, proteins, vitamins and minerals; metabolic pathways, lactate metabolism, energy production and enzymes; metabolic rate; h…",
+        "Gastrointestinal physiology: gastric function; secretions; gut motility, sphincters and reflex control; nausea and vomiting; digestive functions",
+        "Pathophysiological consequences, signs and symptoms of disordered fluid, electrolyte, acid-base and glucose balance",
+        "Methods to assess nutritional status and basal energy expenditure",
+        "Patterns of nutritional impairment; consequences of starvation, malnutrition and refeeding",
+        "Fluid and caloric requirements in the critically ill patient including electrolytes, vitamins, trace elements and principles of immunonutrition",
+        "Nutritional formulations: indications, complications and their management Indications, limitations, methods, and complications of enteral and parenteral nutritional techniques",
+        "Principles of nasogastric cannulation in the intubated and non-intubated patient",
+        "Prevention of stress ulceration",
+        "Causes of regurgitation and vomiting; prevention and management of pulmonary aspiration",
+        "Prevention and management of constipation and diarrhoea",
+        "Principles of blood glucose control: indications, methods, monitoring of safety and efficacy"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Critical care nutrition (EN vs TPN timing, caloric/protein targets, refeeding prevention, prokinetics, trace elements).",
+      "examinerFlag": false
+    },
+    {
+      "id": "5.1",
+      "domainId": "D5",
+      "code": "5.1",
+      "title": "Administers oxygen using a variety of administration devices",
+      "hilloIds": [
+        5,
+        6,
+        7,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Symptoms, signs and causes of acute airway insufficiency and indications for intervention",
+        "Methods of maintaining a clear airway",
+        "Respiratory physiology: gaseous exchange; pulmonary ventilation: volumes, flows, dead space; mechanics of ventilation: ventilation/perfusion abnormalities; control of breathing, ac…",
+        "Indications, contraindications and complications of oxygen therapy",
+        "Environmental hazards associated with storage and use of oxygen; strategies to promote safety",
+        "Storage and use of oxygen, nitric oxide (NO), compressed air and helium, including use of gas cylinders",
+        "Use of pipeline gas and suction systems",
+        "Principles of nebulisers, pressure regulators, flowmeters, vaporizers and breathing systems",
+        "Indications for and operation of fixed and variable performance oxygen therapy equipment, humidification and nebulising devices Indications for different modes of ventilation and o…",
+        "Principles of emergency airway management (see 5.3)",
+        "Indications for and complications of hyperbaric oxygenation",
+        "Check pipelines; check and change portable cylinders"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Oxygen delivery devices, Venturi masks, and HFNO basics are heavily covered in FRCA.",
+      "examinerFlag": false
+    },
+    {
+      "id": "5.2",
+      "domainId": "D5",
+      "code": "5.2",
+      "title": "Performs emergency airway management",
+      "hilloIds": [
+        5,
+        6,
+        10
+      ],
+      "subtopics": [
+        "Symptoms, signs and causes of acute airway insufficiency and indications for intervention",
+        "Principles of emergency airway management (see 5.3)",
+        "Methods of maintaining a clear airway Indications, selection and insertion of oral (Guedel)",
+        "airways, nasopharyngeal airways and laryngeal mask airways (LMA)",
+        "Tracheal intubation: selection of tube type, diameter and length; indications and techniques; methods to confirm correct placement of a tracheal tube",
+        "Bronchoscopic appearance of the upper and lower airways",
+        "Appropriate use of drugs to facilitate airway control",
+        "Monitoring during sedation/induction of anaesthesia for endotracheal intubation",
+        "Causes of regurgitation and vomiting; prevention and management of pulmonary aspiration",
+        "Cricoid pressure: indications and safe provision",
+        "Principles of endotracheal suctioning (see 5.5)",
+        "Select appropriate tracheal tube type, size and length"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Emergency RSI and ICU airway management core skills overlap strongly with FRCA.",
+      "examinerFlag": false
+    },
+    {
+      "id": "5.3",
+      "domainId": "D5",
+      "code": "5.3",
+      "title": "Performs difficult and failed airway management according to local protocols",
+      "hilloIds": [
+        10
+      ],
+      "subtopics": [
+        "Airway management in special circumstances, (head injury, full stomach, upper airway obstruction, shock, cervical spine injury)",
+        "Bronchoscopic appearance of the upper and lower airways",
+        "Management of difficult intubation and failed intubation (local algorithm or protocol)",
+        "Indications and methods of securing an emergency surgical airway",
+        "Anatomical landmarks for cricothyrotomy/tracheostomy/mini-tracheostomy",
+        "Indications and techniques for needle and surgical cricothyroidotomy",
+        "Indications and contraindications to tracheostomy (percutaneous and surgical) and mini- tracheostomy",
+        "Accurately assess the airway for potential difficulties with airway management Optimise the patient’s position for airway management",
+        "Maintain a clear airway using oral / nasal airways",
+        "Support ventilation using bag and mask",
+        "Principles of oxygen therapy and use of oxygen administration devices (see 5.1)",
+        "Appropriate use of drugs to facilitate airway control"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "DAS difficult/failed airway algorithms and eFONA are core FRCA territory.",
+      "examinerFlag": false
+    },
+    {
+      "id": "5.4",
+      "domainId": "D5",
+      "code": "5.4",
+      "title": "Performs endotracheal suction",
+      "hilloIds": [
+        10
+      ],
+      "subtopics": [
+        "Symptoms, signs and causes of acute airway insufficiency and indications for endotracheal suction"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Endotracheal suctioning and closed-circuit principles are familiar from FRCA.",
+      "examinerFlag": false
+    },
+    {
+      "id": "5.5",
+      "domainId": "D5",
+      "code": "5.5",
+      "title": "Performs fibreoptic bronchoscopy and BAL in the intubated patient",
+      "hilloIds": [
+        5
+      ],
+      "subtopics": [
+        "Bronchoscopic appearance of the upper and lower airways",
+        "Method of bronchoscopy via an endotracheal tube",
+        "Methods of broncho-alveolar lavage (BAL) in an intubated patient",
+        "Safety and maintenance of flexible fibreoptic endoscopes",
+        "Undertake bronchoscopy to assess tube position including double lumen endotracheal tube",
+        "Undertake therapeutic bronchoscopy for sputum clearance"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "ICU fibreoptic bronchoscopy, BAL indications/technique, mucosal haemorrhage, and ventilator adjustments (Mar 2025 Examiner Flag).",
+      "examinerFlag": true,
+      "examinerNote": "Mar 2025 Report: Describing the practical aspects, indications, and complications of bronchoscopy on ICU scored poorly."
+    },
+    {
+      "id": "5.6",
+      "domainId": "D5",
+      "code": "5.6",
+      "title": "Performs percutaneous tracheostomy",
+      "hilloIds": [
+        6
+      ],
+      "subtopics": [
+        "Indications and contraindications to tracheostomy (percutaneous and surgical) and mini tracheostomy",
+        "Causes of regurgitation and vomiting; prevention and management of pulmonary aspiration",
+        "Anatomical landmarks for cricothyrotomy/tracheostomy/mini tracheostomy",
+        "Techniques for percutaneous and surgical tracheotomy",
+        "Identify patients requiring tracheostomy; discuss indications and contraindications for percutaneous tracheostomy",
+        "Manage and minimise cardiovascular and respiratory changes during and after intubation",
+        "Select appropriate tracheal tube type, size and length",
+        "Perform percutaneous tracheostomy",
+        "Manage and minimise cardiovascular and respiratory changes during and after intubation under direct supervision",
+        "Change a tracheostomy tube electively",
+        "Manage anaesthesia and control the airway during planned tracheostomy tube insertion in the intensive care unit (ICU)"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Percutaneous tracheostomy indications, timing (TracMan), complications, and NTSP emergency algorithms.",
+      "examinerFlag": false
+    },
+    {
+      "id": "5.7",
+      "domainId": "D5",
+      "code": "5.7",
+      "title": "Performs chest drain insertion",
+      "hilloIds": [
+        5,
+        6,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Detection and management of haemo/pneumothorax (simple and tension)",
+        "Anatomical landmarks for intrapleural drains",
+        "Insertion and management of chest drains and air exclusion devices",
+        "Patient groups at risk who may require chest drain placement under ultrasound or CT guidance",
+        "Consequences of the procedure during ventilation",
+        "Demonstrate emergency relief of tension pneumothorax",
+        "Demonstrate aseptic insertion of an intrapleural chest drain and connection to a one-way seal device"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Seldinger chest drain landmarks, triangle of safety, and management of air leak/haemothorax.",
+      "examinerFlag": false
+    },
+    {
+      "id": "5.8",
+      "domainId": "D5",
+      "code": "5.8",
+      "title": "Performs arterial catheterisation",
+      "hilloIds": [
+        5,
+        6,
+        10
+      ],
+      "subtopics": [
+        "Principles of arterial catheterisation",
+        "Surface anatomy: arteries of the arms and legs Allens test - application and limitations",
+        "Ultrasound techniques for vascular localisation (see 5.9)",
+        "Recognition and management of inadvertent intra-arterial injection of harmful substances",
+        "Insert arterial catheters by different routes",
+        "Minimise blood loss related to clinical investigations and procedures"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Arterial line insertion, Allen's test, and waveform damping are standard FRCA knowledge.",
+      "examinerFlag": false
+    },
+    {
+      "id": "5.9",
+      "domainId": "D5",
+      "code": "5.9",
+      "title": "Describes ultrasound techniques for vascular localisation",
+      "hilloIds": [
+        5,
+        6
+      ],
+      "subtopics": [
+        "Basic principles of ultrasound and the Doppler effect",
+        "Surface anatomy: structures in the antecubital fossa; large veins and anterior triangle of the neck; large veins of the leg and femoral triangle; arteries of the arms and legs",
+        "Methods for securing vascular access rapidly",
+        "Principles, routes and techniques of peripheral and central venous cannulation",
+        "Principles of arterial catheterisation"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Ultrasound physics and vascular localisation principles are covered in FRCA.",
+      "examinerFlag": false
+    },
+    {
+      "id": "5.10",
+      "domainId": "D5",
+      "code": "5.10",
+      "title": "Performs central venous catheterisation",
+      "hilloIds": [
+        5,
+        6,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Surface anatomy: structures in the antecubital fossa; large veins and anterior triangle of the neck; large veins of the leg and femoral triangle",
+        "Principles, routes and techniques of central venous cannulation",
+        "Chest x-ray interpretation (see 2.6)",
+        "Ultrasound techniques for vascular localisation (see 5.9)",
+        "Methods for securing vascular access rapidly",
+        "Detection and management of haemo/pneumothorax (simple and tension)",
+        "Insert central venous catheters by different routes",
+        "Minimise blood loss related to clinical investigations and procedures",
+        "Describe a method for tunnelled intravenous catheterisation (e.g. for parenteral nutrition)"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Central venous catheter insertion, complications, and tip confirmation are core FRCA.",
+      "examinerFlag": false
+    },
+    {
+      "id": "5.11",
+      "domainId": "D5",
+      "code": "5.11",
+      "title": "Performs defibrillation and cardioversion",
+      "hilloIds": [
+        5,
+        6
+      ],
+      "subtopics": [
+        "Principles of ECG monitoring (heart rate, rhythm, conduction, ST segment change and QT interval) – indications, limitations and techniques.",
+        "Advantages and disadvantages of different lead configurations",
+        "Basic and complex cardiac arrhythmias - recognition and management (pharmacological and electrical)",
+        "Treatment (algorithm) of patients in ventricular fibrillation (VF) and pulseless ventricular tachycardia (VT)",
+        "Defibrillation: principles of monophasic and biphasic defibrillators; mechanism, indications, complications, modes and methods (manual and automated external defibrillators (AED))",
+        "Electrical safety: conditions which predispose to the occurrence of macro-shock / micro- shock; physical dangers of electrical currents; relevant standards regarding safe use of el…",
+        "Principles of emergency airway management (see 5.3)",
+        "Obtain and interpret data from ECG (3- and 12-lead)",
+        "Use manual external defibrillators",
+        "Use automated external defibrillators (AED)"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Defibrillation and synchronised cardioversion energy/safety are standard FRCA/ALS.",
+      "examinerFlag": false
+    },
+    {
+      "id": "5.12",
+      "domainId": "D5",
+      "code": "5.12",
+      "title": "Performs transthoracic cardiac pacing, describes transvenous",
+      "hilloIds": [
+        5,
+        6
+      ],
+      "subtopics": [
+        "Principles and techniques of cardiac pacing",
+        "Principles of ECG monitoring (heart rate, rhythm, conduction, ST segment change and QT interval) – indications, limitations and techniques",
+        "Advantages and disadvantages of different lead configurations",
+        "Basic and complex cardiac arrhythmias - recognition and management (pharmacological and electrical)",
+        "Principles, routes and techniques of peripheral and central venous cannulation",
+        "Surface anatomy: structures in the antecubital fossa; large veins and anterior triangle of the neck; large veins of the leg and femoral triangle",
+        "Methods for securing vascular access rapidly",
+        "Detection and acute management of cardiac tamponade",
+        "Principles of emergency airway management (see 5.3)",
+        "Detection and management of haemo/pneumothorax (simple and tension)",
+        "Insertion and management of chest drains and air exclusion devices",
+        "Describe insertion of a temporary pacing wire"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Transcutaneous and transvenous temporary pacing indications, capture thresholds, and troubleshooting.",
+      "examinerFlag": false
+    },
+    {
+      "id": "5.13",
+      "domainId": "D5",
+      "code": "5.13",
+      "title": "Describes how to perform pericardiocentesis",
+      "hilloIds": [
+        5,
+        6
+      ],
+      "subtopics": [
+        "Anatomical landmarks and technique for percutaneous pericardial aspiration",
+        "Detection and acute management of cardiac tamponade",
+        "Principles of ECG monitoring (heart rate, rhythm, conduction, ST segment change and QT interval) – indications, limitations and techniques. Advantages and disadvantages of differen…",
+        "Treatment (algorithm) of patients in ventricular fibrillation (VF) and pulseless ventricular tachycardia (VT)",
+        "Principles of emergency airway management (see 5.3)",
+        "Principles of defibrillation and cardioversion (see 5.11)"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Pericardiocentesis indications, echo-guided approach, and Beck's triad / tamponade physiology.",
+      "examinerFlag": false
+    },
+    {
+      "id": "5.14",
+      "domainId": "D5",
+      "code": "5.14",
+      "title": "Demonstrates a method for measuring cardiac output & derived haemodynamic variables",
+      "hilloIds": [
+        6
+      ],
+      "subtopics": [
+        "Principles of haemodynamic monitoring - invasive and non-invasive methods, indications and limitations, physiological parameters and waveform interpretation",
+        "Zero and calibration techniques for invasive pressure monitoring",
+        "Invasive and non-invasive systems available for measuring cardiac output and derived haemodynamic variables, the principles involved and the type and site of placement of the monit…",
+        "Interpretation of, relationships between, sources of error and limitations of measured and derived cardiovascular variables including pressure, flow, volume and gas transport",
+        "Indications, limitations and complications of techniques of measurement of cardiac output (e.g. pulmonary artery catheter, oesophageal Doppler, PiCCO, LiDCO) and action to prevent …",
+        "Obtain and interpret data from central venous catheters",
+        "Prepare equipment for intravascular pressure monitoring",
+        "Obtain and interpret data from a cardiac output measurement technique",
+        "Measure and interpret haemodynamic variables (including derived variables)"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Cardiac output monitors (LiDCO/PiCCO/PAC/oesophageal Doppler/echo) overlap with FRCA; PAC waveforms & ICU limitations are FFICM.",
+      "examinerFlag": false
+    },
+    {
+      "id": "5.15",
+      "domainId": "D5",
+      "code": "5.15",
+      "title": "Performs lumbar puncture (intradural / ‘spinal’) under supervision",
+      "hilloIds": [
+        6,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Indications for and contraindications of lumbar puncture and CSF sampling; laboratory analysis of CSF samples",
+        "Performs lumbar puncture",
+        "Insert a lumbar drain for CSF drainage"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "LP contraindications (raised ICP/coagulopathy) and CSF interpretation (bacterial/viral/TB/SAH xanthochromia) on ICU.",
+      "examinerFlag": false
+    },
+    {
+      "id": "5.16",
+      "domainId": "D5",
+      "code": "5.16",
+      "title": "Manages the administration of analgesia via an epidural catheter",
+      "hilloIds": [
+        6,
+        7
+      ],
+      "subtopics": [
+        "Indications, contraindications, methods and complications of epidural catheterisation",
+        "Pharmakokinetics, pharmacodynamics, indications and complications of opiates and local anaesthetic agents",
+        "Indications, contraindications and complications of epidural infusion / injection; principles of safe epidural drug administration",
+        "Physiological effects of pain and anxiety",
+        "Recognition and methods of assessment of pain",
+        "Contraindications, methods and complications of epidural catheter removal",
+        "Select an appropriate epidural infusion regimen and titrate safely",
+        "Select and determine adequacy and route of administration of analgesia",
+        "Manage an established epidural infusion",
+        "Administer bolus analgesia via an epidural catheter",
+        "Minimise complications associated with opioid and non-opioid analgesics"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Thoracic/lumbar epidural analgesia management and local anaesthetic toxicity are core FRCA.",
+      "examinerFlag": false
+    },
+    {
+      "id": "5.17",
+      "domainId": "D5",
+      "code": "5.17",
+      "title": "Performs abdominal paracentesis",
+      "hilloIds": [
+        6
+      ],
+      "subtopics": [
+        "Anatomy of the abdominal wall; landmarks for abdominal paracentesis and abdominal drainage catheters",
+        "Indications, contraindications, complications and technique of abdominal paracentesis",
+        "Insert an abdominal drain"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Diagnostic & therapeutic paracentesis, SAAG gradient, SBP neutrophil criteria (>250/mm3), and albumin cover.",
+      "examinerFlag": false
+    },
+    {
+      "id": "5.18",
+      "domainId": "D5",
+      "code": "5.18",
+      "title": "Describes Sengstaken tube (or equivalent) placement",
+      "hilloIds": [
+        5,
+        6
+      ],
+      "subtopics": [
+        "Principles and techniques for insertion of gastro-oesophageal balloon tamponade tube (e.g. Sengstaken-Blakemore)"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Sengstaken-Blakemore / Minnesota tube insertion, balloon inflation pressures, traction, and complications.",
+      "examinerFlag": false
+    },
+    {
+      "id": "5.19",
+      "domainId": "D5",
+      "code": "5.19",
+      "title": "Performs nasogastric tube placement",
+      "hilloIds": [
+        5,
+        6
+      ],
+      "subtopics": [
+        "Principles of nasogastric cannulation in the intubated and non-intubated patient",
+        "Causes of regurgitation and vomiting; prevention and management of pulmonary aspiration",
+        "Insert a nasogastric tube in an intubated and non-intubated patient"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "NGT insertion and NPSA pH/CXR confirmation checklist (never event prevention).",
+      "examinerFlag": false
+    },
+    {
+      "id": "5.20",
+      "domainId": "D5",
+      "code": "5.20",
+      "title": "Performs urinary catheterisation",
+      "hilloIds": [
+        5,
+        6,
+        10
+      ],
+      "subtopics": [
+        "Anatomy of the genitourinary system and anatomical landmarks for suprapubic urinary catheters",
+        "Urinary catheterisation techniques: transurethral and suprapubic",
+        "Urinary catheterisation in pelvic trauma: indications, contraindications and techniques",
+        "Perform aseptic urinary catheterisation: male and female",
+        "Confirm correct placement and exclude complications",
+        "Lead, delegate and supervise others appropriately according to experience and role",
+        "Demonstrates desire to minimise patient distress",
+        "Attention to and control of pain",
+        "Consults, communicates and collaborates effectively with anaesthetist, surgeon, nursing staff, other professionals, patients and relatives where appropriate",
+        "Recognises personal limitations, seeks and accepts assistance or supervision (knows how, when and who to ask)"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Urinary catheterisation and infection prevention are routine clinical practice.",
+      "examinerFlag": false
+    },
+    {
+      "id": "6.1",
+      "domainId": "D6",
+      "code": "6.1",
+      "title": "Manages the pre and post operative care of the high-risk surgical patient",
+      "hilloIds": [
+        1,
+        5,
+        7,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Factors determining perioperative risk",
+        "Importance of preoperative health status on postoperative outcomes including cardiopulmonary exercise testing",
+        "Indications for, and interpretation of pre-operative investigations",
+        "Dangers of emergency anaesthesia and surgery",
+        "Effect of gastric contents and volume depletion on perioperative risk",
+        "Anaesthetic risk factors complicating recovery: suxamethonium apnoea, anaphylaxis, malignant hyperpyrexia, difficult airway",
+        "Criteria for admission to, and discharge from ICU - factors influencing intensity and site of care (ward, high dependency unit (HDU), intensive care unit (ICU))",
+        "Perioperative implications of current drug therapy",
+        "Consent and assent in the competent and non-competent patient",
+        "Implications for postoperative care of common acute and chronic medical conditions (see 3.1 and 3.2)",
+        "Implications of type of anaesthesia (general/regional/local) for perioperative care",
+        "Implications of type / site of surgery for postoperative management and potential complications within the first 24 hours of surgery"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Pre-op risk stratification (CPET, POSSUM, Duke) and perioperative care are core Final FRCA.",
+      "examinerFlag": false
+    },
+    {
+      "id": "6.2",
+      "domainId": "D6",
+      "code": "6.2",
+      "title": "Manages the care of the patient following cardiac surgery under supervision",
+      "hilloIds": [
+        5,
+        7,
+        10,
+        14
+      ],
+      "subtopics": [
+        "Factors determining perioperative risk:",
+        "Importance of preoperative health status on postoperative outcomes",
+        "Indications for, and interpretation of pre-operative investigations",
+        "Dangers of emergency anaesthesia and surgery",
+        "Perioperative implications of current drug therapy",
+        "Implications for postoperative care of common acute and chronic medical conditions (see 3.1 and 3.2)",
+        "Implications of type of anaesthesia (general/regional/local) for perioperative care",
+        "Implications of type / site of surgery for postoperative management and potential complications within the first 24 hours of surgery",
+        "Recognition, assessment and management of acute pain",
+        "Indications for and methods of perioperative anti-thrombotic treatment",
+        "Criteria for admission to, and discharge from ICU - factors influencing intensity and site of care (ward, high dependency unit (HDU), intensive care unit (ICU))",
+        "Assessment and management of commonly encountered perioperative conditions and complications including:"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Post-cardiac surgery tamponade, bleeding resternotomy (CALS protocol), low cardiac output, and pacing.",
+      "examinerFlag": false
+    },
+    {
+      "id": "6.3",
+      "domainId": "D6",
+      "code": "6.3",
+      "title": "Manages the care of the patient following craniotomy under supervision",
+      "hilloIds": [
+        5,
+        7,
+        10
+      ],
+      "subtopics": [
+        "Factors determining perioperative risk",
+        "Importance of preoperative health status on postoperative outcomes",
+        "Indications for, and interpretation of pre-operative investigations",
+        "Perioperative implications of current drug therapy",
+        "Implications for postoperative care of common acute and chronic medical conditions (see 3.1 and 3.2)",
+        "Implications of type of anaesthesia (general/regional/local) for perioperative care",
+        "Recognition, assessment and management of acute pain",
+        "Indications for and methods of perioperative anti-thrombotic treatment",
+        "Criteria for admission to, and discharge from ICU – factors influencing intensity and site of care (ward, high dependency unit (HDU), intensive care unit (ICU))",
+        "Major neurosurgical procedures, peri-operative management of the patient undergoing major neurosurgery, and potential complications occurring within 24 hours of surgery",
+        "Assessment and management of commonly encountered perioperative conditions and complications including:",
+        "Respiratory: Interpretation of symptoms and signs of respiratory insufficiency in the surgical patient"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Post-craniotomy care overlaps with FRCA neuroanaesthesia; focus on sodium disorders (SIADH/CSW/DI) and vasospasm.",
+      "examinerFlag": false
+    },
+    {
+      "id": "6.4",
+      "domainId": "D6",
+      "code": "6.4",
+      "title": "Manages the care of the patient following solid organ transplant under supervision",
+      "hilloIds": [
+        5,
+        7
+      ],
+      "subtopics": [
+        "Factors determining perioperative risk",
+        "Importance of preoperative health status on postoperative outcomes",
+        "Indications for, and interpretation of pre-operative investigations",
+        "Perioperative implications of current drug therapy",
+        "Implications for postoperative care of common acute and chronic medical conditions (see 3.1 and 3.2)",
+        "Implications of type of anaesthesia (general/regional/local) for perioperative care",
+        "Solid organ-specific transplantation (heart-lung, liver, renal): peri-operative considerations, pharmacological management, post-operative care and potential complications",
+        "Immunosuppression and rejection",
+        "Implications of type / site of surgery for postoperative management and potential complications within the first 24 hours of surgery",
+        "Criteria for admission to, and discharge from ICU - factors influencing intensity and site of care (ward, high dependency unit (HDU), intensive care unit (ICU))",
+        "Indications for and methods of perioperative anti-thrombotic treatment",
+        "Recognition, assessment and management of acute pain"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "ICU care after liver, renal, heart/lung transplantation, immunosuppressive drug toxicities (tacrolimus/ciclosporin), and rejection.",
+      "examinerFlag": false
+    },
+    {
+      "id": "6.5",
+      "domainId": "D6",
+      "code": "6.5",
+      "title": "Manages the pre and postoperative care of the trauma patient under supervision",
+      "hilloIds": [
+        5,
+        7
+      ],
+      "subtopics": [
+        "Factors determining perioperative risk",
+        "Importance of preoperative health status on postoperative outcomes",
+        "Indications for, and interpretation of pre-operative investigations",
+        "Dangers of emergency anaesthesia and surgery",
+        "Perioperative implications of current drug therapy",
+        "Consent and assent in the competent and non-competent patient",
+        "Implications for postoperative care of common acute and chronic medical conditions (see 3.1 and 3.2)",
+        "Indications for and methods of perioperative anti-thrombotic treatment",
+        "Recognition, assessment and management of acute pain",
+        "Implications of type of anaesthesia (general/regional/local) for perioperative care",
+        "Implications of type / site of surgery for postoperative management and potential complications within the first 24 hours of surgery",
+        "Assessment and management of commonly encountered perioperative conditions & complications including:"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Post-op trauma ICU care: fat embolism, rhabdomyolysis, compartment syndrome, and DVT prophylaxis timing.",
+      "examinerFlag": false
+    },
+    {
+      "id": "7.1",
+      "domainId": "D7",
+      "code": "7.1",
+      "title": "Identifies and attempts to minimise the physical and psychosocial consequences of critical illness for patients and families",
+      "hilloIds": [
+        1,
+        8,
+        11
+      ],
+      "subtopics": [
+        "Common symptomatology following critical illness",
+        "Causes and methods of minimising distress in patients",
+        "The role of patient's relatives and their contribution to care",
+        "Physiological effects of pain and anxiety",
+        "Stress responses",
+        "Recognition and methods of assessment of pain",
+        "Principles of acute pain management",
+        "Pharmakokinetics, pharmacodynamics, indications and complications of commonly used analgesic, hypnotic, and neuromuscular blocking drugs in patients with normal and abnormal organ …",
+        "Sleep deprivation and its consequences",
+        "Causes and management of acute confusional states",
+        "Sensory deprivation / sensory overload",
+        "Environmental and drug-related psychopathology associated with critical illness (e.g."
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Post-Intensive Care Syndrome (PICS), ICU diaries, sleep hygiene, and family psychological morbidity.",
+      "examinerFlag": false
+    },
+    {
+      "id": "7.2",
+      "domainId": "D7",
+      "code": "7.2",
+      "title": "Manages the assessment, prevention and treatment of pain and delirium",
+      "hilloIds": [
+        8,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Physiological effects of pain and anxiety",
+        "Stress responses",
+        "Causes and methods of minimising distress in patients",
+        "Recognition and methods of assessment of pain",
+        "Principles of acute pain management",
+        "Pharmakokinetics, pharmacodynamics, indications and complications of commonly used analgesic, hypnotic, and neuromuscular blocking drugs in patients with normal and abnormal organ …",
+        "Indications, contra-indications, methods and complications of regional analgesia in critical illness",
+        "Patient-controlled analgesia",
+        "Environmental and drug-related psychopathology associated with critical illness (e.g.",
+        "anxiety, sleep disorders, hallucinations, drug withdrawal)",
+        "Causes and management of acute confusional states",
+        "Relevance and methods to care for skin, mouth, eyes and bowels, and to maintain mobility and muscle strength in critically ill patients"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Pain scores (CPOT/BPS) and ICU delirium (CAM-ICU, ICDSC, non-pharmacological bundles) go beyond FRCA acute pain.",
+      "examinerFlag": false
+    },
+    {
+      "id": "7.3",
+      "domainId": "D7",
+      "code": "7.3",
+      "title": "Manages sedation and neuromuscular blockade",
+      "hilloIds": [
+        7,
+        8,
+        10
+      ],
+      "subtopics": [
+        "Physiological effects of pain and anxiety",
+        "Causes and methods of minimising distress in patients",
+        "Stress responses",
+        "Causes and management of acute confusional states",
+        "Recognition and assessment of anxiety",
+        "Environmental and drug-related psychopathology associated with critical illness (e.g.",
+        "anxiety, sleep disorders, hallucinations, drug withdrawal)",
+        "Sensory deprivation / sensory overload",
+        "Pharmakokinetics, pharmacodynamics, indications and complications of commonly used analgesic, hypnotic, and neuromuscular blocking drugs in patients with normal and abnormal organ …",
+        "Methods of measuring depth of sedation; effects of over-sedation and strategies to avoid this; sedation holds",
+        "Consequences of immobilisation and mobilisation techniques (including disuse atrophy, foot-drop, ectopic calcification)",
+        "Causes, prevention and management of critical illness polyneuropathy, motor neuropathy, and myopathy"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Sedation holds, RASS targets, dexmedetomidine (Examiner Flag), propofol infusion syndrome, and ICU neuromuscular blockade.",
+      "examinerFlag": true,
+      "examinerNote": "Oct 2024 Report: Pharmacology and practical use of dexmedetomidine in ICU sedation scored poorly."
+    },
+    {
+      "id": "7.4",
+      "domainId": "D7",
+      "code": "7.4",
+      "title": "Communicates the continuing care requirements, including rehabilitation, of patients at ICU discharge to health care professionals, patients and relatives",
+      "hilloIds": [
+        1,
+        8,
+        9,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Criteria for admission to, and discharge from ICU - factors influencing intensity and site of care (ward, high dependency unit (HDU), intensive care unit (ICU))",
+        "Common symptomatology following critical illness",
+        "Common risk factors for post-ICU mortality or re-admission and their minimisation",
+        "Post-traumatic stress disorders",
+        "Environmental and drug-related psychopathology associated with critical illness (e.g.",
+        "anxiety, sleep disorders, hallucinations, drug withdrawal)",
+        "Consequences of immobilisation and mobilisation techniques (including disuse atrophy, foot-drop, ectopic calcification)",
+        "Causes, prevention and management of critical illness polyneuropathy, motor neuropathy, and myopathy",
+        "Fluid and caloric requirements in the critically ill patient including electrolytes, vitamins, trace elements and principles of immunonutrition",
+        "Principles of rehabilitation: physical and psychological",
+        "Methods of communicating with patients who are unable to speak",
+        "Causes and methods of minimising distress in patients"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "NICE CG83 rehabilitation after critical illness, step-down communication, and critical care recovery clinics.",
+      "examinerFlag": false
+    },
+    {
+      "id": "7.5",
+      "domainId": "D7",
+      "code": "7.5",
+      "title": "Manages the safe and timely discharge of patients from the ICU",
+      "hilloIds": [
+        1,
+        8,
+        9,
+        11
+      ],
+      "subtopics": [
+        "Common symptomatology following critical illness",
+        "The role of patient's relatives and their contribution to care",
+        "Criteria for admission to, and discharge from ICU – factors influencing intensity and site of care (ward, high dependency unit (HDU), intensive care unit (ICU))",
+        "Common risk factors for post-ICU mortality or re-admission and their minimisation",
+        "Management of tracheostomy: care and avoidance of complications outside the ICU",
+        "Methods to minimise potential psychological trauma to the patient and their family of transfer from the ICU (especially with regard to long term ICU patients)",
+        "Long-term ventilation outside the ICU environment (e.g. home ventilation)",
+        "Potential psychological impact of inter-hospital transfer and family dislocation",
+        "Anticipate the development of pain and/or anxiety and adopt strategies for its prevention or minimisation",
+        "Work with colleagues and relatives to minimise patient distress",
+        "Appropriate and timely referral to specialists / allied health professionals",
+        "Ensure effective information exchange before patient discharge from ICU"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "GPICS safe ICU discharge criteria, out-of-hours discharge risk, and readmission prevention.",
+      "examinerFlag": false
+    },
+    {
+      "id": "7.6",
+      "domainId": "D7",
+      "code": "7.6",
+      "title": "Co-ordinates patient follow up in hospital (outreach & tracheostomy step-down)",
+      "hilloIds": [
+        1,
+        8,
+        9
+      ],
+      "subtopics": [
+        "Follow-up of patients after ICU discharge to the ward and critical care outreach",
+        "Care of tracheostomy outside the ICU and elective decannulation pathways",
+        "Risk factors for post-ICU mortality or unplanned readmission and their minimisation"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Post-ICU ward follow-up, critical care outreach, and tracheostomy decannulation pathways.",
+      "examinerFlag": false
+    },
+    {
+      "id": "7.7",
+      "domainId": "D7",
+      "code": "7.7",
+      "title": "Co-ordinates patient follow up and rehabilitation after hospital discharge (NICE CG83)",
+      "hilloIds": [
+        1,
+        8,
+        9
+      ],
+      "subtopics": [
+        "NICE CG83 rehabilitation after critical illness: structured follow-up at 2–3 months",
+        "Screening for PTSD, anxiety, depression, cognitive impairment and ICU-acquired weakness",
+        "Long-term home ventilation pathways and family/carer support"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Post-hospital ICU follow-up clinics, PTSD/anxiety screening, and long-term functional outcomes.",
+      "examinerFlag": false
+    },
+    {
+      "id": "8.1",
+      "domainId": "D8",
+      "code": "8.1",
+      "title": "Manages the process of withholding or withdrawing treatment with the multidisciplinary team",
+      "hilloIds": [
+        1,
+        8,
+        9,
+        11
+      ],
+      "subtopics": [
+        "Basic ethical principles: autonomy, beneficence, non-maleficence, justice",
+        "Ethical and legal issues in decision-making for the incompetent patient: incapacity",
+        "Difference between euthanasia and allowing death to occur: doctrine of double effect",
+        "Withholding and withdrawing treatment: omission and commission",
+        "Decision-making processes for withholding and withdrawing life sustaining therapies including documentation and iterative review",
+        "The limitations of intensive care medicine – expectations of what can and cannot be achieved",
+        "Principles of delivering bad news to patients and families",
+        "Local resources available to support dying patients and their families, and how to access them",
+        "Cultural and religious practices of relevance when caring for dying patients and their families",
+        "Principles of pain and symptom management",
+        "Procedure for withdrawing treatment and support",
+        "Procedure for pronouncing life extinct and subsequently completion of death certification"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "GMC/FICM framework for withholding/withdrawing life-sustaining treatment and resolving family-clinician disagreement.",
+      "examinerFlag": false
+    },
+    {
+      "id": "8.2",
+      "domainId": "D8",
+      "code": "8.2",
+      "title": "Discusses end of life care with patients and their families / surrogates",
+      "hilloIds": [
+        1,
+        8,
+        9,
+        10
+      ],
+      "subtopics": [
+        "Basic ethical principles: autonomy, beneficence, non-maleficence, justice",
+        "Ethical and legal issues in decision-making for the incompetent patient: incapacity",
+        "Difference between euthanasia and allowing death to occur: doctrine of double effect",
+        "With-holding and withdrawing treatment: omission and commission",
+        "Decision-making processes for withholding and withdrawing life sustaining therapies including documentation and iterative review",
+        "The limitations of intensive care medicine - expectations of what can and cannot be achieved",
+        "Principles of delivering bad news to patients and families",
+        "Local resources available to support dying patients and their families, and how to access them",
+        "Bereavement: anticipating and responding to grief",
+        "Principles of pain and symptom management",
+        "Cultural and religious practices of relevance when caring for dying patients and their families",
+        "Causes and prognosis of vegetative states"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Breaking bad news, ceiling-of-treatment discussions, and shared decision-making with surrogates.",
+      "examinerFlag": false
+    },
+    {
+      "id": "8.3",
+      "domainId": "D8",
+      "code": "8.3",
+      "title": "Manages palliative care of the critically ill patient",
+      "hilloIds": [
+        1,
+        8,
+        9
+      ],
+      "subtopics": [
+        "Basic ethical principles: autonomy, beneficence, non-maleficence, justice",
+        "Ethical and legal issues in decision-making for the incompetent patient: incapacity",
+        "Difference between euthanasia and allowing death to occur: doctrine of double effect",
+        "Principles of delivering bad news to patients and families",
+        "Local resources available to support dying patients and their families, and how to access them",
+        "Cultural and religious practices of relevance when caring for dying patients and their families",
+        "Principles of pain and symptom management",
+        "Recognise when treatment is unnecessary or futile",
+        "Willing and able to communicate and discuss issues pertaining to end of life with patients and relatives",
+        "Discuss treatment options with a patient or relatives before ICU admission",
+        "Differentiate competent from incompetent statements by patients",
+        "Participate in timely discussion and regular review of ‘do not attempt resuscitation’ orders and treatment limitation decisions"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Symptom control during withdrawal of ventilation/organ support and palliative care in ICU.",
+      "examinerFlag": false
+    },
+    {
+      "id": "8.4",
+      "domainId": "D8",
+      "code": "8.4",
+      "title": "Performs brain-stem death testing",
+      "hilloIds": [
+        1,
+        8
+      ],
+      "subtopics": [
+        "Basic ethical principles: autonomy, beneficence, non-maleficence, justice",
+        "Causes of brain stem death",
+        "Legal aspects of brain stem death diagnosis",
+        "Applied anatomy and physiology of the brain and nervous system including cerebral blood supply, base of skull, autonomic nervous system and cranial nerves",
+        "Physiological changes associated with brain stem death",
+        "Preconditions and exclusions for the diagnosis of brain stem death",
+        "Clinical, imaging and electrophysiologic tests to diagnose brain death: applicability",
+        "Cultural and religious factors which may influence attitude to brain stem death and organ donation",
+        "Responsibilities in relation to legal authorities for certifying death (e.g. coroner, procurator fiscal or equivalent), and reasons for referral",
+        "Document pre-conditions and exclusions to brain stem death testing",
+        "Consult and confirm findings of brain stem function tests with colleagues as required by local / national policy or as indicated",
+        "Perform and document tests of brain stem function"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "AoMRC 2008/2025 Code of Practice for Diagnosis and Confirmation of Death (DNC): preconditions, exclusions, cranial nerves, apnoea test.",
+      "examinerFlag": false
+    },
+    {
+      "id": "8.5",
+      "domainId": "D8",
+      "code": "8.5",
+      "title": "Manages the physiological support of the organ donor Basic ethical principles: autonomy, beneficence, non-maleficence, justice",
+      "hilloIds": [
+        1,
+        6,
+        8
+      ],
+      "subtopics": [
+        "Causes of brain stem death",
+        "Role of national organ/tissue procurement authority and procedures for referral",
+        "Responsibilities and activities of transplant co-ordinators",
+        "Physiological changes associated with brain stem death",
+        "Principles of management of the organ donor (according to national / local policy)",
+        "Common investigations and procedures undertaken in the ICU prior to organ donation",
+        "Explain the concept and practicalities of brain stem death and organ donation clearly",
+        "Liaise with transplant co-ordinators (local organ donation authority) to plan management of the organ donor",
+        "Monitor vital physiological functions as indicated",
+        "Recognise and rapidly respond to adverse trends in monitored parameters",
+        "Aware of the emotional needs of self and others; seeks and offers support appropriately",
+        "Obtain consent/assent for treatment, research, autopsy or organ donation"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Physiological optimisation of the DBD organ donor (Extended Criteria, diabetes insipidus, methylprednisolone, lung-protective targets).",
+      "examinerFlag": false
+    },
+    {
+      "id": "8.6",
+      "domainId": "D8",
+      "code": "8.6",
+      "title": "Manages donation following cardiac death",
+      "hilloIds": [
+        1,
+        8,
+        9
+      ],
+      "subtopics": [
+        "Basic ethical principles: autonomy, beneficence, non-maleficence, justice",
+        "Common investigations and procedures undertaken in the ICU prior to organ donation",
+        "Procedure for pronouncing life extinct and subsequent completion of death certification",
+        "Responsibilities in relation to legal authorities for certifying death (e.g. Coroner, Procurator",
+        "Fiscal or equivalent), and reasons for referral",
+        "Legal and ethical framework for decision making",
+        "Role of national organ/tissue procurement authority and procedures for referral",
+        "Transplant team members and their roles",
+        "Responsibilities and activities of transplant co-ordinators",
+        "Recognise when treatment is unnecessary or futile",
+        "Identify potential non heart beating donors",
+        "Lead a discussion about end of life goals, preferences and decisions with a patient and/or their relatives"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Donation after Circulatory Death (DCD) Maastricht categories, warm ischaemia time, and ethical separation of care.",
+      "examinerFlag": false
+    },
+    {
+      "id": "9.1",
+      "domainId": "D9",
+      "code": "9.1",
+      "title": "Describes the recognition of the acutely ill child and initial management of paediatric emergencies",
+      "hilloIds": [
+        5,
+        6,
+        13
+      ],
+      "subtopics": [
+        "Key stages of physical and psychological development",
+        "Major anatomical and physiological differences between adults and children",
+        "Pathophysiology and principles of management of disorders which are life-threatening to paediatric patients (may include: acute respiratory failure, cardiac failure, trauma, severe…",
+        "Paediatric management of conditions common to both children and adults (e.g. acute severe asthma, renal failure, trauma)",
+        "Paediatric resuscitation and the differences between adult and paediatric resuscitation",
+        "Principles of paediatric airway management: methods and techniques; calculation of tube sizes; selection of masks and airways",
+        "Principles of mechanical ventilation in a child",
+        "Preparation for and methods of securing venous access",
+        "Intraosseous cannulation",
+        "Estimation of blood volume, replacement of fluid loss",
+        "Paediatric dosing of common emergency drugs",
+        "General principles for stabilising the critically ill or injured child until senior or more experienced help arrives"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Paediatric emergency stabilisation for adult intensivists: weight estimation, croup/epiglottitis/bronchiolitis, sepsis, DKA, collapsed neonate (Examiner Flag).",
+      "examinerFlag": true,
+      "examinerNote": "Oct 2024 & Mar 2025 Reports: Paediatric questions and estimating the weight of a child (APLS formula) scored poorly."
+    },
+    {
+      "id": "9.2",
+      "domainId": "D9",
+      "code": "9.2",
+      "title": "Describes the national legislation and guidelines relating to child protection and their relevance to critical care",
+      "hilloIds": [
+        1,
+        2,
+        10,
+        13
+      ],
+      "subtopics": [
+        "Key stages of physical and psychological development",
+        "Principles of communication (verbal and non-verbal) with children of different ages; awareness of the consequences of the language used to impart information",
+        "Legal and ethical aspects of caring for children",
+        "Issues of consent in children",
+        "National child protection guidelines",
+        "Lead, delegate and supervise others appropriately according to experience and role",
+        "Anticipates and prevents problems during transfer",
+        "Appreciates the importance of communication between referring, transporting and receiving staff",
+        "Desire to minimise patient distress",
+        "Recognises personal limitations, seeks and accepts assistance or supervision (knows how, when and who to ask)"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "UK child protection legislation (Children Act, Working Together, non-accidental injury red flags in ICU).",
+      "examinerFlag": false
+    },
+    {
+      "id": "10.1",
+      "domainId": "D10",
+      "code": "10.1",
+      "title": "Undertakes the transport of the mechanically ventilated critically ill patient outside the ICU",
+      "hilloIds": [
+        5,
+        9,
+        10
+      ],
+      "subtopics": [
+        "Indications, risks and benefits of patient transfer (intra / inter hospital)",
+        "Criteria for admission to, and discharge from ICU - factors influencing intensity and site of care (ward, high dependency unit (HDU), intensive care unit (ICU))",
+        "Principles of safe patient transfer (before, during and after)",
+        "Ethical issues surrounding transfer",
+        "Strategies to avoid transfer-use of other facilities",
+        "Strategies to manage the unique problems associated with patient transfer - limitations of space, personnel, monitoring and equipment",
+        "Advantages and disadvantages of road ambulance, fixed and rotary wing aircraft including problems associated with altitude, noise, lighting conditions, vibration, acceleration and …",
+        "Selection of mode of transport based upon clinical requirements, distance, vehicle availability and environmental conditions",
+        "Determination of required number of physicians / nurses / others during transfer and the role of paramedical personnel",
+        "Selection and operation of transport equipment: size, weight, portability, power supply/battery life, oxygen availability, durability and performance under conditions of transport",
+        "Principles of monitoring under transport conditions",
+        "Homeostatic interaction between patient and environment (e.g. thermoregulation, posture / positioning)"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "ICS/FICM/AAGBI guidelines for safe transfer of critically ill patients, oxygen cylinder calculations, and physiological hazards of transport.",
+      "examinerFlag": false
+    },
+    {
+      "id": "11.1",
+      "domainId": "D11",
+      "code": "11.1",
+      "title": "Leads a daily multidisciplinary ward round",
+      "hilloIds": [
+        1,
+        2,
+        9
+      ],
+      "subtopics": [
+        "Roles of different members of the multidisciplinary team and local referral practices",
+        "Triage and management of competing priorities",
+        "Principles of crisis management, conflict resolution, negotiation and debriefing",
+        "Demonstrate initiative in problem solving",
+        "Confirm accuracy of clinical information provided by members of the health care team with particular emphasis on that information which is handed over at admission and at shift cha…",
+        "Summarise a case history",
+        "Assemble clinical and laboratory data, logically compare all potential solutions to the patient's problems, prioritise them and establish a clinical management plan",
+        "Establish a management plan based on clinical and laboratory information",
+        "Consider potential interactions when prescribing drugs and therapies",
+        "Listen effectively",
+        "Consider risk-benefit and cost-benefit of alternative drugs and therapies",
+        "Organise multidisciplinary care for groups of patients in the ICU"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Leading the ICU MDT ward round, daily care bundles (FAST-HUG), and prioritising competing ICU beds.",
+      "examinerFlag": false
+    },
+    {
+      "id": "11.2",
+      "domainId": "D11",
+      "code": "11.2",
+      "title": "Complies with local infection control measures",
+      "hilloIds": [
+        1,
+        2,
+        5,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Epidemiology and prevention of infection in the ICU",
+        "Types of organisms – emergence of resistant strains, mode of transfer, opportunistic and nosocomial infections; difference between contamination, colonisation and infection",
+        "Risk of colonisation with potentially pathogenic micro-organisms and the factors associated with patient, staff, equipment and environmental colonisation",
+        "Recognition of patient groups at high risk of developing infectious complications",
+        "Autogenous infection: routes and methods of prevention",
+        "Cross infection: modes of transfer and common agents",
+        "Ventilator associated pneumonia: definition, pathogenesis and prevention",
+        "Requirements for microbiological surveillance and clinical sampling",
+        "Benefits and risks of different prophylactic antibiotic regimens",
+        "Local patterns of bacterial resistance and antibiotic policy",
+        "Infections from contaminated blood / body fluids; strategy",
+        "Local policies and procedures relevant to practice"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "ICU infection control, ICCQIP, ventilator care bundle, CVC/CAUTI prevention, and isolation/outbreak management.",
+      "examinerFlag": false
+    },
+    {
+      "id": "11.3",
+      "domainId": "D11",
+      "code": "11.3",
+      "title": "Identifies environmental hazards and promotes safety for patients and staff",
+      "hilloIds": [
+        1,
+        2,
+        5,
+        9,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Physical requirements of ICU design",
+        "Staff safety: susceptibility to harmful physical, chemical and infectious hazards in the ICU",
+        "Environmental control of temperature, humidity, air changes and scavenging systems for waste gases and vapours",
+        "Measurement of gas and vapour concentrations, (oxygen, carbon dioxide, nitrous oxide, and volatile anaesthetic agents) - environmental safety",
+        "Hazards associated with ionising radiation and methods to limit these in the ICU",
+        "Electrical safety: conditions which predispose to the occurrence of macro-shock / micro- shock; physical dangers of electrical currents; relevant standards regarding safe use of el…",
+        "Equipment requirements and selection: clinical need and priority; accuracy, reliability, safety and practical issues (ease of use, acceptance by staff)",
+        "Local policies and procedures relevant to practice",
+        "Published standards of care at local, national and international level (including consensus statements and care bundles)",
+        "Identification and critical appraisal of literature; integration of findings into local clinical practice",
+        "Epidemiology and prevention of infection in the ICU",
+        "Risk of colonisation with potentially pathogenic micro-organisms and the factors associated with patient, staff, equipment and environmental colonisation"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Radiation, MRI, laser, and sharps safety overlap with FRCA; ICU ergonomic/manual handling & staff wellbeing are FFICM.",
+      "examinerFlag": false
+    },
+    {
+      "id": "11.4",
+      "domainId": "D11",
+      "code": "11.4",
+      "title": "Identifies and minimises risk of critical incidents and adverse events, including complications of critical illness",
+      "hilloIds": [
+        1,
+        2,
+        5,
+        9,
+        10
+      ],
+      "subtopics": [
+        "Common sources of error and factors which contribute to critical incidents / adverse events (ICU environment, personnel, equipment, therapy and patient factors)",
+        "Pathogenesis, risk factors, prevention, diagnosis and treatment of complications of ICU management including:",
+        "nosocomial infection",
+        "ventilator associated pneumonia (VAP)",
+        "ventilator associated lung injury - pulmonary barotrauma/volutrauma",
+        "pulmonary oxygen toxicity",
+        "thromboembolism (venous, arterial, pulmonary, intracardiac)",
+        "stress ulceration",
+        "malnutrition; refeeding syndromes",
+        "critical illness poly-neuropathy, motor-neuropathy and myopathy",
+        "Modification of treatment or therapy to minimise the risk of complications and appropriate monitoring to allow early detection of complications",
+        "Recognition of patient groups at high risk for developing complications"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Critical incident reporting, Datix/PSIRF, never events (NGT/wrong blood), and Duty of Candour.",
+      "examinerFlag": false
+    },
+    {
+      "id": "11.5",
+      "domainId": "D11",
+      "code": "11.5",
+      "title": "Organises a case conference",
+      "hilloIds": [
+        2,
+        9
+      ],
+      "subtopics": [
+        "Roles of different members of the multidisciplinary team and local referral practices",
+        "Principles of crisis management, conflict resolution, negotiation and debriefing",
+        "Summarise a case history",
+        "Plan long-term multidisciplinary care for patients in the ICU"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Organising MDT case conferences for complex prolonged-stay ICU patients.",
+      "examinerFlag": false
+    },
+    {
+      "id": "11.6",
+      "domainId": "D11",
+      "code": "11.6",
+      "title": "Critically appraises and applies guidelines, protocols and care bundles",
+      "hilloIds": [
+        1,
+        2,
+        3,
+        8,
+        9
+      ],
+      "subtopics": [
+        "Purpose and process of quality improvement activities such as evidence-based practice, best practice guidelines & benchmarking and change management",
+        "Purpose and methods of clinical audit (e.g. mortality reviews, complication rates) and quality improvement",
+        "Published standards of care at local, national and international level (including consensus statements and care bundles)",
+        "Local policies and procedures relevant to practice",
+        "Treatment algorithms for common medical emergencies",
+        "Recent advances in medical research relevant to intensive care",
+        "Identification and critical appraisal of literature; integration of findings into local clinical practice; critical appraisal of whether this evidence is relevant to this particula…",
+        "Principles of appraisal of evidence: levels of evidence; interventions; diagnostic tests; prognosis; integrative literature (meta-analyses, practice guidelines, decision and econom…",
+        "Principles of applied research and epidemiology necessary to evaluate new guidelines / forms of therapy",
+        "Research methods (see basic sciences)",
+        "Statistical concepts (see basic sciences)",
+        "Aware of relevant guidelines and consensus statements and apply these effectively in everyday practice under local conditions"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Critical appraisal and application of UK national guidelines (GPICS v2.1, NICE, ICS, BTS, FICM).",
+      "examinerFlag": true,
+      "examinerNote": "Mar 2025 Report: Awareness and application of national UK guidelines relevant to ICM practice (BTS, NICE, ICS/FICM, RCUK)."
+    },
+    {
+      "id": "11.7",
+      "domainId": "D11",
+      "code": "11.7",
+      "title": "Describes commonly used scoring systems for assessment of severity of illness, case mix and workload",
+      "hilloIds": [
+        1,
+        2,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Principles of outcome prediction / prognostic indicators and treatment intensity scales; limitations of scoring systems in predicting individual patient outcome",
+        "Process and outcome measurement",
+        "Principles of general and organ-specific scoring systems and their usefulness in assessing likely outcome of an illness (e.g. Glasgow Coma Scale, APACHE II and III, PRISM, MEWS, or…",
+        "One general method for measuring severity of illness (severity scoring systems)",
+        "Influence of injury or illness being considered on the validity of a scoring system as a predictor of likely outcome (e.g. Glasgow Coma Score (GCS) in head injury versus drug overd…",
+        "Principles of case-mix adjustment"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "APACHE II, ICNARC CMP model, SOFA/qSOFA, Charlson, Rockwood CFS, Standardised Mortality Ratio (SMR), and nursing ratios (GPICS).",
+      "examinerFlag": false
+    },
+    {
+      "id": "11.8",
+      "domainId": "D11",
+      "code": "11.8",
+      "title": "Demonstrates an understanding of the managerial and administrative responsibilities of the ICM specialist",
+      "hilloIds": [
+        1,
+        2,
+        3,
+        9,
+        10
+      ],
+      "subtopics": [
+        "Principles of resource management; ethics of resource allocation in the face of competing claims to care",
+        "Concept of risk: benefit ratio and cost effectiveness of therapies",
+        "Principles of national / local health care legislation applicable to ICM practice",
+        "Principles of crisis management, conflict resolution, negotiation and debriefing",
+        "Purpose and methods of clinical audit (e.g. mortality reviews, complication rates) and quality improvement",
+        "Recent advances in medical research relevant to intensive care",
+        "Identification and critical appraisal of literature; integration of findings into local clinical practice",
+        "Principles of appraisal of evidence: levels of evidence; interventions; diagnostic tests; prognosis; integrative literature (meta-analyses, practice guidelines, decision and econom…",
+        "Local policies and procedures relevant to practice",
+        "Published standards of care at local, national and international level (including consensus statements and care bundles)",
+        "Understand the legislative framework within which healthcare is provided in the UK – in particular death certification and the role of the Coroner/Procurator Fiscal. child protecti…",
+        "Freedom of Information Acts; provision of continuing care and community nursing care by a local authorities"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "GPICS staffing standards, critical care networks, surge capacity, bed flow, and NHS commissioning.",
+      "examinerFlag": false
+    },
+    {
+      "id": "12.1",
+      "domainId": "D12",
+      "code": "12.1",
+      "title": "Communicates effectively with patients and relatives",
+      "hilloIds": [
+        1,
+        2,
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Communicates effectively with patients and relatives"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Communication skills overlap with FRCA SOE/OSCE, framed around complex ICU family/end-of-life conversations.",
+      "examinerFlag": false
+    },
+    {
+      "id": "12.2",
+      "domainId": "D12",
+      "code": "12.2",
+      "title": "Communicates effectively with members of the health care team",
+      "hilloIds": [
+        1,
+        2,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Communicates effectively with members of the health care team"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "MDT communication and SBAR escalation across referring specialties.",
+      "examinerFlag": false
+    },
+    {
+      "id": "12.3",
+      "domainId": "D12",
+      "code": "12.3",
+      "title": "Maintains accurate and legible records / documentation",
+      "hilloIds": [
+        1,
+        2,
+        5,
+        8,
+        9,
+        10
+      ],
+      "subtopics": [
+        "Consent and assent in the competent and non-competent patient",
+        "Principles of the guidance given by the GMC on consent, in particular:",
+        "Understand that consent is a process that may culminate in, but is not limited to, the completion of a consent form",
+        "Understand the particular importance of considering the patient's level of understanding and mental state (and also that of the relatives/carers where relevant) and how this may im…",
+        "Principles of delivering bad news to patients and families",
+        "Principles of crisis management, conflict resolution, negotiation and debriefing",
+        "Strategies to communicate to the general population critical care issues and their impact on the maintenance and improvement of health care.",
+        "Communicate with patients and relatives - give accurate information and re-iterate to ensure comprehension; clarify ambiguities",
+        "Discuss treatment options with a patient or relatives before ICU admission",
+        "Differentiate competent from incompetent statements by patients",
+        "Listen effectively",
+        "Use non-verbal communication appropriately"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "GMC Good Medical Practice record-keeping and contemporaneous documentation.",
+      "examinerFlag": false
+    },
+    {
+      "id": "12.4",
+      "domainId": "D12",
+      "code": "12.4",
+      "title": "Involves patients (or their surrogates if applicable) in decisions about care and treatment",
+      "hilloIds": [
+        1,
+        2,
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Involves patients (or their surrogates if applicable) in decisions about care and treatment"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Mental Capacity Act 2005, Adults with Incapacity (Scotland), Best Interests, IMCA, LPA, Advance Decisions (ADRT), and DoLS/LPS (Examiner Flag).",
+      "examinerFlag": true,
+      "examinerNote": "Mar 2025 Report: Capacity assessment when refusing life-saving treatment, Best Interests decision-making, and blood refusal."
+    },
+    {
+      "id": "12.5",
+      "domainId": "D12",
+      "code": "12.5",
+      "title": "Demonstrates respect of cultural and religious beliefs and an awareness of their impact on decision making",
+      "hilloIds": [
+        1,
+        2,
+        5,
+        8,
+        9
+      ],
+      "subtopics": [
+        "Demonstrates respect of cultural and religious beliefs and an awareness of their impact on decision making"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Cultural/religious considerations in ICU, specifically Jehovah's Witness blood refusal and end-of-life beliefs (Mar 2025 Examiner Flag).",
+      "examinerFlag": false
+    },
+    {
+      "id": "12.6",
+      "domainId": "D12",
+      "code": "12.6",
+      "title": "Respects privacy, dignity, confidentiality and legal constraints on the use of patient data",
+      "hilloIds": [
+        1,
+        2,
+        8,
+        9,
+        11
+      ],
+      "subtopics": [
+        "Basic ethical principles: autonomy, beneficence, non-maleficence, justice",
+        "Consent and assent in the competent and non-competent patient",
+        "Ethical and legal issues in decision-making for the incompetent patient",
+        "Principles of crisis management, conflict resolution, negotiation and debriefing",
+        "Principles of delivering bad news to patients and families",
+        "Communicate with patients and relatives - give accurate information and re-iterate to ensure comprehension; clarify ambiguities",
+        "Involve patients in decisions about their care and treatment when appropriate",
+        "Discuss treatment options with a patient or relatives before ICU admission",
+        "Differentiate competent from incompetent statements by patients",
+        "Obtain consent/assent for treatment, research, autopsy or organ donation",
+        "Listen effectively"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Caldicott principles, GDPR, confidentiality, and coroner referrals.",
+      "examinerFlag": false
+    },
+    {
+      "id": "12.7",
+      "domainId": "D12",
+      "code": "12.7",
+      "title": "Collaborates and consults; promotes team-working",
+      "hilloIds": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "subtopics": [
+        "Collaborates and consults; promotes team-working"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Human factors, leadership, and teamworking (shared with FRCA).",
+      "examinerFlag": false
+    },
+    {
+      "id": "12.8",
+      "domainId": "D12",
+      "code": "12.8",
+      "title": "Ensures continuity of care through effective hand-over of clinical information",
+      "hilloIds": [
+        1,
+        2,
+        5,
+        7,
+        8,
+        9
+      ],
+      "subtopics": [
+        "Ensures continuity of care through effective hand-over of clinical information"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Structured clinical handover and continuity of care.",
+      "examinerFlag": false
+    },
+    {
+      "id": "12.9",
+      "domainId": "D12",
+      "code": "12.9",
+      "title": "Supports clinical staff outside the ICU to enable the delivery of effective care",
+      "hilloIds": [
+        1,
+        2,
+        5,
+        7,
+        9
+      ],
+      "subtopics": [
+        "Supports clinical staff outside the ICU to enable the delivery of effective care"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Critical care outreach, NEWS2 escalation, and supporting ward teams.",
+      "examinerFlag": false
+    },
+    {
+      "id": "12.10",
+      "domainId": "D12",
+      "code": "12.10",
+      "title": "Appropriately supervises, and delegates to others, the delivery of patient care",
+      "hilloIds": [
+        2,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "subtopics": [
+        "Management of information",
+        "Principles of crisis management, conflict resolution, negotiation and debriefing",
+        "Principles of professional appraisal and constructive feedback",
+        "Act appropriately as a member or leader of the team (according to skills and experience)",
+        "Communicate effectively with professional colleagues to obtain accurate information and plan care",
+        "Consult and take into account the views of referring clinicians; promote their participation in decision making where appropriate",
+        "Liaise with medical and nursing staff in other departments to ensure optimal communication and continuing care after ICU discharge",
+        "Respect, acknowledge and encourage the work of others",
+        "Contribute to professional meetings - understand their rules, structure and etiquette",
+        "Listen effectively"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Clinical supervision and appropriate delegation.",
+      "examinerFlag": false
+    },
+    {
+      "id": "12.11",
+      "domainId": "D12",
+      "code": "12.11",
+      "title": "Takes responsibility for safe patient care",
+      "hilloIds": [
+        2,
+        5,
+        7,
+        9,
+        11
+      ],
+      "subtopics": [
+        "Takes responsibility for safe patient care"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Professional responsibility and personal limitations.",
+      "examinerFlag": false
+    },
+    {
+      "id": "12.12",
+      "domainId": "D12",
+      "code": "12.12",
+      "title": "Formulates clinical decisions with respect for ethical and legal principles",
+      "hilloIds": [
+        1,
+        2,
+        3,
+        8,
+        9
+      ],
+      "subtopics": [
+        "Formulates clinical decisions with respect for ethical and legal principles"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Medical ethics (4 pillars, futility, Court of Protection escalation, Organ Donation deemed consent / Max and Keira's Law).",
+      "examinerFlag": false
+    },
+    {
+      "id": "12.13",
+      "domainId": "D12",
+      "code": "12.13",
+      "title": "Seeks learning opportunities and integrates new knowledge into clinical practice",
+      "hilloIds": [
+        1,
+        2,
+        3,
+        4,
+        9
+      ],
+      "subtopics": [
+        "Seeks learning opportunities and integrates new knowledge into clinical practice"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "CPD and evidence-based integration into practice.",
+      "examinerFlag": false
+    },
+    {
+      "id": "12.14",
+      "domainId": "D12",
+      "code": "12.14",
+      "title": "Participates in multidisciplinary teaching",
+      "hilloIds": [
+        2,
+        4,
+        9
+      ],
+      "subtopics": [
+        "Participates in multidisciplinary teaching"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Multidisciplinary teaching and simulation.",
+      "examinerFlag": false
+    },
+    {
+      "id": "12.15",
+      "domainId": "D12",
+      "code": "12.15",
+      "title": "Participates in quality improvement under supervision",
+      "hilloIds": [
+        1,
+        2,
+        9
+      ],
+      "subtopics": [
+        "Basic ethical principles: autonomy, beneficence, non-maleficence, justice",
+        "Ethical and legal issues in decision-making for the incompetent patient",
+        "Management of information",
+        "Principles of crisis management, conflict resolution, negotiation and debriefing",
+        "Principles of professional appraisal and constructive feedback",
+        "Principles of adult education and factors that promote learning",
+        "Methods of quality improvement and translating findings into sustained change in practice",
+        "Use of information technology to optimize patient care and life-long learning",
+        "Identification and critical appraisal of literature; integration of findings into local clinical practice",
+        "Principles of appraisal of evidence: levels of evidence; interventions; diagnostic tests; prognosis; integrative literature (meta-analyses, practice guidelines, decision and econom…",
+        "Principles of applied research and epidemiology necessary to evaluate new guidelines / forms of therapy",
+        "Principles of medical research: research questions; protocol design; power analysis, data collection, data analysis and interpretation of results; manuscript preparation and public…"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "PDSA quality improvement, clinical audit, and research governance (GCP, deferred consent in emergency ICU trials).",
+      "examinerFlag": false
+    },
+    {
+      "id": "BS-ANAT-RESP",
+      "domainId": "BS",
+      "code": "BS.1",
+      "title": "Anatomy: Respiratory tract, thorax, thoracic inlet, diaphragm & paediatric airway differences",
+      "hilloIds": [
+        5,
+        6,
+        10,
+        13
+      ],
+      "subtopics": [
+        "Mouth, nose, pharynx, larynx, trachea, bronchial tree & paediatric anatomical differences",
+        "Pleura, mediastinum, thoracic inlet, 1st rib, diaphragm & respiratory muscle innervation",
+        "CXR anatomical landmarks and lung segmental anatomy"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Airway, larynx, thoracic inlet, pleura, and diaphragm anatomy are extensively tested in Primary FRCA.",
+      "examinerFlag": false
+    },
+    {
+      "id": "BS-ANAT-CV",
+      "domainId": "BS",
+      "code": "BS.2",
+      "title": "Anatomy: Heart, conducting system, coronary/great vessels & foetal circulation",
+      "hilloIds": [
+        5,
+        6,
+        14
+      ],
+      "subtopics": [
+        "Cardiac chambers, valves, coronary arteries, conducting system & pericardium",
+        "Great vessels, central/peripheral veins & arteries, congenital variants & foetal circulation"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Cardiac chambers, conducting system, great vessels, and foetal circulation are Primary FRCA staples.",
+      "examinerFlag": false
+    },
+    {
+      "id": "BS-ANAT-NEURO",
+      "domainId": "BS",
+      "code": "BS.3",
+      "title": "Anatomy: Brain, cerebral blood supply, CSF, spinal cord, cranial & peripheral nerves",
+      "hilloIds": [
+        6,
+        10,
+        12
+      ],
+      "subtopics": [
+        "Circle of Willis, cerebral venous drainage, CSF production/flow & blood-brain barrier",
+        "Spinal cord tracts, meninges, vertebral column & C-spine trauma radiology landmarks",
+        "Cranial nerves (brainstem death relevance), autonomic nervous system & plexuses"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Brain subdivisions, spinal tracts, CSF circulation, brachial plexus, and cranial nerves are core Primary FRCA.",
+      "examinerFlag": false
+    },
+    {
+      "id": "BS-ANAT-SURF",
+      "domainId": "BS",
+      "code": "BS.4",
+      "title": "Anatomy: Surface landmarks for CVC, chest drains, surgical airway, pericardiocentesis & abdomen",
+      "hilloIds": [
+        5,
+        6,
+        10
+      ],
+      "subtopics": [
+        "Anterior triangle of neck, femoral triangle & antecubital fossa landmarks",
+        "Cricothyroidotomy/tracheostomy, triangle of safety (chest drain) & pericardiocentesis",
+        "Gross anatomy and blood supply of abdominal organs & abdominal wall"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Surface anatomy for CVC, chest drain, cricothyroidotomy, and pericardiocentesis overlaps strongly with FRCA.",
+      "examinerFlag": false
+    },
+    {
+      "id": "BS-PHYS-CELL",
+      "domainId": "BS",
+      "code": "BS.5",
+      "title": "Physiology & Biochemistry: Acid-base buffers, body fluids, haematology, immunology & muscle/NMJ",
+      "hilloIds": [
+        5,
+        6
+      ],
+      "subtopics": [
+        "Acid-base balance, Henderson-Hasselbalch, Stewart strong-ion approach & electrolytes",
+        "Capillary Starling forces, oncotic pressure, osmolarity/osmolality & special fluids (CSF/pleural)",
+        "Haemoglobin variants, coagulation cascade, innate/adaptive immunity & neuromuscular junction"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Cell membranes, immunity, acid-base buffers, oncotic pressure, and neuromuscular junction are core FRCA.",
+      "examinerFlag": false
+    },
+    {
+      "id": "BS-PHYS-RESP",
+      "domainId": "BS",
+      "code": "BS.6",
+      "title": "Physiology: O2/CO2 transport, oxygen delivery (DO2/VO2), V/Q & IPPV/PEEP cardio-respiratory interactions",
+      "hilloIds": [
+        5,
+        6,
+        10
+      ],
+      "subtopics": [
+        "Oxygen cascade, oxyhaemoglobin dissociation curve, DO2/VO2 equations & oxygen extraction",
+        "CO2 carriage (bicarbonate, carbamino, Haldane effect) & respiratory quotient",
+        "V/Q mismatch, shunt, dead space, hypoxic pulmonary vasoconstriction & PEEP/IPPV effects"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "O2/CO2 transport and V/Q overlap with FRCA, but IPPV/PEEP cardio-respiratory interactions and O2 delivery equations remain Examiner Red Flags.",
+      "examinerFlag": true,
+      "examinerNote": "Mar 2024 & Mar 2025 Reports: Basic science of CO2 transport/carriage and physiology of oxygen delivery (DO2/VO2)."
+    },
+    {
+      "id": "BS-PHYS-CV",
+      "domainId": "BS",
+      "code": "BS.7",
+      "title": "Physiology: Cardiac cycle, pressure-volume loops, Guyton venous return & shock haemodynamics",
+      "hilloIds": [
+        5,
+        6,
+        14
+      ],
+      "subtopics": [
+        "Cardiac action potentials, excitation-contraction coupling & pressure-volume loops",
+        "Guyton venous return (MSFP), Starling curve, coronary perfusion & microcirculation"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Cardiac cycle and Starling curve are FRCA, though Guyton venous return & ICU haemodynamics frequently catch candidates out.",
+      "examinerFlag": true,
+      "examinerNote": "Mar 2024 Report: Cardiac physiology (pressure-volume loops, venous return, Starling curve) flagged as weak."
+    },
+    {
+      "id": "BS-PHYS-RENAL",
+      "domainId": "BS",
+      "code": "BS.8",
+      "title": "Physiology: Renal blood flow, GFR, tubular handling, fluid/electrolyte balance & AKI pathophysiology",
+      "hilloIds": [
+        6
+      ],
+      "subtopics": [
+        "Renal autoregulation, tubuloglomerular feedback, GFR & plasma clearance equations",
+        "Loop of Henle, distal tubule/collecting duct, RAAS, ADH & acid-base excretion",
+        "Pathophysiology of pre-renal, intrinsic, post-renal AKI and rhabdomyolysis"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "GFR, clearance, and tubular physiology are FRCA; pathophysiology of AKI and electrolyte handling are key for ICU.",
+      "examinerFlag": false
+    },
+    {
+      "id": "BS-PHYS-NEURO",
+      "domainId": "BS",
+      "code": "BS.9",
+      "title": "Physiology: ICP, Monro-Kellie doctrine, cerebral autoregulation, spinal shock & pain pathways",
+      "hilloIds": [
+        6,
+        12
+      ],
+      "subtopics": [
+        "Monro-Kellie doctrine, CPP = MAP - ICP, CO2/O2 reactivity & pressure autoregulation",
+        "Spinal cord injury syndromes, autonomic dysreflexia & nociceptive/neuropathic pathways"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "ICP, Monro-Kellie, CBF autoregulation, and pain pathways overlap with FRCA; spinal cord lesions & brain injury physiology are FFICM.",
+      "examinerFlag": false
+    },
+    {
+      "id": "BS-PHYS-GI",
+      "domainId": "BS",
+      "code": "BS.10",
+      "title": "Physiology & Metabolism: Hepatic function, gut motility, stress response, starvation & thermoregulation",
+      "hilloIds": [
+        6
+      ],
+      "subtopics": [
+        "Hepatic blood supply, synthetic/metabolic/detoxification functions & LFT interpretation",
+        "Metabolic response to trauma/sepsis, starvation vs refeeding physiology & trace elements",
+        "Body temperature regulation, hypothermia and hyperthermia syndromes"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Liver metabolic functions, LFTs, gut motility, trace elements, starvation/stress response, and refeeding metabolism.",
+      "examinerFlag": false
+    },
+    {
+      "id": "BS-PHYS-ENDO",
+      "domainId": "BS",
+      "code": "BS.11",
+      "title": "Physiology: Adrenal, thyroid, parathyroid/calcium, pancreas & maternal physiology of pregnancy",
+      "hilloIds": [
+        5,
+        6
+      ],
+      "subtopics": [
+        "HPA axis, cortisol/aldosterone, catecholamines, insulin/glucagon & stress hyperglycaemia",
+        "Thyroid hormone axis and PTH/vitamin D/calcitonin calcium homeostasis",
+        "Cardiorespiratory, haematological and renal physiological changes of pregnancy"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "Adrenocortical, thyroid/parathyroid, calcium homeostasis, endocrine pancreas, and physiological changes of pregnancy.",
+      "examinerFlag": false
+    },
+    {
+      "id": "BS-PHARM-CHEM",
+      "domainId": "BS",
+      "code": "BS.12",
+      "title": "Pharmacology: Physicochemistry, receptor dynamics, Michaelis-Menten kinetics & enzyme induction/inhibition",
+      "hilloIds": [
+        6,
+        10
+      ],
+      "subtopics": [
+        "pKa/ionisation, partition coefficients, protein binding & stereoisomerism",
+        "Agonists/antagonists/partial/inverse agonists, second messengers & ion channels",
+        "Zero vs first-order kinetics, Michaelis-Menten, CYP450 inducers/inhibitors & drug interactions"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Ionisation, pKa, partition coefficients, isomerism, and Michaelis-Menten kinetics are classic Primary FRCA.",
+      "examinerFlag": false
+    },
+    {
+      "id": "BS-PHARM-PK",
+      "domainId": "BS",
+      "code": "BS.13",
+      "title": "Pharmacology: ICU Pharmacokinetics/Pharmacodynamics, organ failure & CRRT drug clearance",
+      "hilloIds": [
+        6
+      ],
+      "subtopics": [
+        "Vd expansion in sepsis/oedema, hypoalbuminaemia & augmented renal clearance (ARC)",
+        "Antibiotic PK/PD targets: time-dependent (fT>MIC), concentration-dependent (Cmax/MIC, AUC/MIC)",
+        "Effects of AKI, hepatic failure and CRRT (sieving coefficient, protein binding) on dosing"
+      ],
+      "frcaOverlap": "ficm-unique",
+      "frcaRationale": "PK/PD changes in critical illness (augmented renal clearance, hypoalbuminaemia, Vd expansion, CRRT clearance) — high-yield FFICM.",
+      "examinerFlag": true,
+      "examinerNote": "Oct 2024 Report: ICU pharmacokinetics/pharmacodynamics, antibiotic dosing in critical illness/CRRT, dexmedetomidine, and oseltamivir."
+    },
+    {
+      "id": "BS-PHARM-SYST",
+      "domainId": "BS",
+      "code": "BS.14",
+      "title": "Systemic Pharmacology: ICU sedatives, vasoactives, antimicrobials, anticoagulants & immunosuppressants",
+      "hilloIds": [
+        6,
+        10
+      ],
+      "subtopics": [
+        "Dexmedetomidine, propofol, midazolam, ketamine, opioids & neuromuscular blockers",
+        "Noradrenaline, adrenaline, vasopressin, milrinone, levosimendan, amiodarone & antihypertensives",
+        "Antimicrobials (incl. oseltamivir, antifungals), anticoagulants/reversal, steroids & immunosuppressants"
+      ],
+      "frcaOverlap": "partial",
+      "frcaRationale": "Anaesthetics/opioids/NMBs are high FRCA; focus on ICU antibiotics, immunosuppressants, anticoagulants, and dexmedetomidine.",
+      "examinerFlag": false
+    },
+    {
+      "id": "BS-PHYS-MEAS",
+      "domainId": "BS",
+      "code": "BS.15",
+      "title": "Physics & Clinical Measurement: Gas laws, flow, transducers/damping, capnography, oximetry & ultrasound",
+      "hilloIds": [
+        6,
+        10
+      ],
+      "subtopics": [
+        "Gas laws, Poiseuille/Bernoulli, humidity, latent heat & pneumotachographs",
+        "Arterial transducers, natural frequency, resonance & damping (square-wave test)",
+        "Capnography, pulse oximetry, blood gas electrodes, cardiac output measurement & electrical safety"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Gas laws, Poiseuille/Bernoulli, transducers/damping, capnography, oximetry, and electrical safety are classic Primary FRCA.",
+      "examinerFlag": false
+    },
+    {
+      "id": "BS-STATS",
+      "domainId": "BS",
+      "code": "BS.16",
+      "title": "Research & Statistics: Trial design, power, parametric/non-parametric tests, CIs, Type I/II errors & meta-analysis",
+      "hilloIds": [
+        3
+      ],
+      "subtopics": [
+        "RCT/cohort/case-control design, bias, blinding, intention-to-treat & power/sample size",
+        "Parametric vs non-parametric distributions, central tendency, variability & confidence intervals",
+        "Hypothesis testing, p-values, Type I/II errors, NNT/ARR/OR/RR & forest plots/meta-analysis"
+      ],
+      "frcaOverlap": "high-frca",
+      "frcaRationale": "Study design, power, parametric/non-parametric tests, Type I/II errors, and meta-analysis are core FRCA.",
+      "examinerFlag": false
+    }
+  ]
+}
