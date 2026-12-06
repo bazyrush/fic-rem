@@ -65,6 +65,17 @@ export interface ClinicalDataRow {
   flag?: 'high' | 'low' | 'normal';
 }
 
+export interface QuestionReference {
+  title: string;
+  url: string;
+}
+
+export interface QuestionProvenance {
+  origin: 'ficm-case' | 'de-novo';
+  derivationNote: string;
+  references: QuestionReference[];
+}
+
 export interface SbaQuestion {
   id: string;
   type: 'short' | 'long';
@@ -80,6 +91,7 @@ export interface SbaQuestion {
   topicIds: string[];
   sourceCaseId: string | null;
   examinerFlag: boolean;
+  provenance?: QuestionProvenance;
 }
 
 export interface TopicProgress {
@@ -137,11 +149,19 @@ export interface AppSettings {
   updatedAt: string;
 }
 
+export interface QuestionFlagEntry {
+  learning: boolean;
+  suspicious: boolean;
+  note: string;
+  updatedAt: string;
+}
+
 export interface UserProgressState {
   schemaVersion: number;
   topicProgress: Record<string, TopicProgress>;
   caseProgress: Record<string, CaseProgress>;
   questionAttempts: QuestionAttempt[];
+  questionFlags: Record<string, QuestionFlagEntry>;
   activeSession: ActiveQuizSession | null;
   settings: AppSettings;
   lastModifiedAt: string;

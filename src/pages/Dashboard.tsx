@@ -1,4 +1,4 @@
-import React, { useMemo } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import {
   AlertTriangle,
   ArrowRight,
@@ -7,12 +7,18 @@ import {
   Cloud,
   CloudOff,
   Play,
+  RefreshCw,
   Sparkles,
   Target,
   Zap,
 } from 'lucide-react';
 import { useAppStore } from '../store/useAppStore';
-import { BYRON_QUIPS, ByronAvatar, REMI_QUIPS, RemiAvatar } from '../components/Mascots';
+import {
+  BYRON_DASHBOARD_QUIPS,
+  ByronAvatar,
+  REMI_DASHBOARD_QUIPS,
+  RemiAvatar,
+} from '../components/Mascots';
 import { InfoBadge, Toggletip, TooltipWrap } from '../components/Tooltip';
 
 export type NavTab = 'dashboard' | 'syllabus' | 'cases' | 'quiz';
@@ -55,10 +61,18 @@ export const Dashboard: React.FC<DashboardProps> = ({
 
   const topTopic = priorityQueue[0]?.topic;
 
-  // Deterministic friendly quip per day/attempt count (non-jarring)
-  const quipIdx = (state.questionAttempts.length + overallReadiness.completedTopics) % REMI_QUIPS.length;
-  const showByronCameo =
-    state.settings.doggoMode && (state.questionAttempts.length + casesReadCount) % 3 === 1;
+  const [quipOffset, setQuipOffset] = useState(0);
+  useEffect(() => {
+    const id = window.setInterval(() => {
+      setQuipOffset((prev) => prev + 1);
+    }, 14000);
+    return () => window.clearInterval(id);
+  }, []);
+
+  const remiQuip =
+    REMI_DASHBOARD_QUIPS[(state.questionAttempts.length + quipOffset) % REMI_DASHBOARD_QUIPS.length];
+  const byronQuip =
+    BYRON_DASHBOARD_QUIPS[(casesReadCount + quipOffset) % BYRON_DASHBOARD_QUIPS.length];
 
   const hasResumableSession = Boolean(state.activeSession && !state.activeSession.completedAt);
 
@@ -66,57 +80,86 @@ export const Dashboard: React.FC<DashboardProps> = ({
     <div className="space-y-6">
       {/* Greeting & Companion Header */}
       <section className="rounded-2xl border border-stone-200 bg-white p-5 shadow-xs dark:border-slate-700 dark:bg-slate-800">
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-          <div className="flex items-start gap-4">
-            {state.settings.doggoMode && (
-              <RemiAvatar
-                mood={overallReadiness.attemptsThisWeek >= 10 ? 'celebrating' : 'happy'}
-                size={68}
-                className="shrink-0"
-              />
-            )}
-            <div>
-              <div className="flex flex-wrap items-center gap-2">
-                <h1 className="text-xl font-bold tracking-tight sm:text-2xl">
-                  Welcome back, {state.settings.userName}
-                </h1>
-                <TooltipWrap tip="Open Settings to configure automated Google Drive sync, download a JSON backup, or export Excel/CSV.">
-                  <button
-                    type="button"
-                    onClick={onOpenSettings}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-stone-200 bg-stone-50 px-2.5 py-0.5 text-xs font-medium text-stone-700 hover:bg-stone-100 dark:border-slate-600 dark:bg-slate-700 dark:text-slate-200"
-                  >
-                    {syncStatus.state === 'synced' ? (
-                      <Cloud className="h-3.5 w-3.5 text-teal-600 dark:text-teal-400" />
-                    ) : (
-                      <CloudOff className="h-3.5 w-3.5 text-stone-500" />
-                    )}
-                    <span>{syncStatus.message}</span>
-                  </button>
-                </TooltipWrap>
-              </div>
-              <p className="mt-1 text-sm text-stone-600 dark:text-slate-300">
-                FRCA-smart FFICM SBA prep — focusing your energy on{' '}
-                <span className="font-semibold text-teal-800 dark:text-teal-300">
-                  {overallReadiness.ficmUniqueTotal} FICM-unique topics
-                </span>{' '}
-                and <span className="font-semibold">{cases.length} FICM Cases of the Month</span>.
-              </p>
+        <div className="flex flex-col gap-4">
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <div className="flex items-center gap-3.5">
               {state.settings.doggoMode && (
-                <p className="mt-2 inline-flex items-center gap-1.5 rounded-lg bg-amber-50 px-2.5 py-1 text-xs font-medium text-amber-900 dark:bg-amber-950/50 dark:text-amber-200">
-                  <Sparkles className="h-3.5 w-3.5 text-amber-600" aria-hidden="true" />
-                  {REMI_QUIPS[quipIdx]}
-                </p>
+                <RemiAvatar
+                  mood={overallReadiness.attemptsThisWeek >= 10 ? 'happy' : 'sleepy'}
+                  size={66}
+                  className="shrink-0"
+                />
               )}
+              <div>
+                <div className="flex flex-wrap items-center gap-2">
+                  <h1 className="text-xl font-bold tracking-tight sm:text-2xl">
+                    Welcome back, {state.settings.userName}
+                  </h1>
+                  <TooltipWrap tip="Open Settings to configure automated Google Drive sync, download a JSON backup, or export Excel/CSV.">
+                    <button
+                      type="button"
+                      onClick={onOpenSettings}
+                      className="inline-flex items-center gap-1.5 rounded-full border border-stone-200 bg-stone-50 px-2.5 py-0.5 text-xs font-medium text-stone-700 hover:bg-stone-100 dark:border-slate-600 dark:bg-slate-700 dark:text-slate-200"
+                    >
+                      {syncStatus.state === 'synced' ? (
+                        <Cloud className="h-3.5 w-3.5 text-teal-600 dark:text-teal-400" />
+                      ) : (
+                        <CloudOff className="h-3.5 w-3.5 text-stone-500" />
+                      )}
+                      <span>{syncStatus.message}</span>
+                    </button>
+                  </TooltipWrap>
+                </div>
+                <p className="mt-1 text-sm text-stone-600 dark:text-slate-300">
+                  FRCA-smart FFICM SBA prep — focusing your energy on{' '}
+                  <span className="font-semibold text-teal-800 dark:text-teal-300">
+                    {overallReadiness.ficmUniqueTotal} FICM-unique topics
+                  </span>{' '}
+                  and <span className="font-semibold">{cases.length} FICM Cases of the Month</span>.
+                </p>
+              </div>
             </div>
+
+            {state.settings.doggoMode && (
+              <TooltipWrap tip="Cycle Remi & Byron's motivational quotes right now.">
+                <button
+                  type="button"
+                  onClick={() => setQuipOffset((prev) => prev + 1)}
+                  className="touch-target inline-flex items-center gap-1.5 self-start rounded-xl border border-stone-200 bg-stone-50 px-3 py-1.5 text-xs font-semibold text-stone-700 hover:bg-stone-100 sm:self-center dark:border-slate-600 dark:bg-slate-700 dark:text-slate-200"
+                >
+                  <RefreshCw className="h-3.5 w-3.5 text-amber-600" />
+                  New pep talk
+                </button>
+              </TooltipWrap>
+            )}
           </div>
 
-          {showByronCameo && (
-            <div className="flex items-center gap-2.5 self-start rounded-xl border border-stone-200 bg-stone-50 px-3 py-2 text-xs text-stone-600 sm:self-center dark:border-slate-600 dark:bg-slate-700/60 dark:text-slate-300">
-              <ByronAvatar mood="mildly-impressed" size={40} className="shrink-0" />
-              <span className="max-w-[190px] leading-snug">
-                {BYRON_QUIPS[state.questionAttempts.length % BYRON_QUIPS.length]}
-              </span>
+          {state.settings.doggoMode && (
+            <div className="grid gap-3 md:grid-cols-2">
+              <div className="flex items-center gap-3 rounded-xl border border-amber-200/80 bg-amber-50/70 p-3 dark:border-amber-900/60 dark:bg-amber-950/35">
+                <RemiAvatar mood="happy" size={48} className="shrink-0" />
+                <div className="min-w-0 text-xs">
+                  <p className="flex items-center gap-1 font-bold text-amber-900 dark:text-amber-200">
+                    <Sparkles className="h-3.5 w-3.5 text-amber-600" aria-hidden="true" />
+                    Remi (Princess · Blankies &amp; Nuggets)
+                  </p>
+                  <p className="mt-0.5 leading-snug text-amber-950/90 dark:text-amber-100/90">
+                    {remiQuip}
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-3 rounded-xl border border-stone-200 bg-stone-50/90 p-3 dark:border-slate-600 dark:bg-slate-700/50">
+                <ByronAvatar mood="supervising" size={48} className="shrink-0" />
+                <div className="min-w-0 text-xs">
+                  <p className="font-bold text-stone-800 dark:text-slate-100">
+                    Byron (Weatherproof Border Weirdo)
+                  </p>
+                  <p className="mt-0.5 leading-snug text-stone-600 dark:text-slate-300">
+                    {byronQuip}
+                  </p>
+                </div>
+              </div>
             </div>
           )}
         </div>

@@ -12,8 +12,13 @@ import { SyllabusTracker } from './pages/SyllabusTracker';
 import { CaseExplorer } from './pages/CaseExplorer';
 import { LaunchRequest, SbaQuiz } from './pages/SbaQuiz';
 import { SettingsModal } from './components/SettingsModal';
-import { RemiAvatar } from './components/Mascots';
+import {
+  BYRON_CHEER_QUIPS,
+  REMI_CHEER_QUIPS,
+  RemiAvatar,
+} from './components/Mascots';
 import { TooltipWrap } from './components/Tooltip';
+import { CompanionCheer, CompanionToast } from './components/CompanionToast';
 
 const PAGE_TITLES: Record<NavTab, string> = {
   dashboard: 'Dashboard | Remi & Grace · FFICM SBA Hub',
@@ -30,6 +35,23 @@ const AppShell: React.FC = () => {
   const [launchRequest, setLaunchRequest] = useState<LaunchRequest | null>(null);
   const [focusMode, setFocusMode] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [cheer, setCheer] = useState<CompanionCheer | null>(null);
+
+  const triggerCheer = useCallback(
+    (contextLabel: string) => {
+      if (!state.settings.doggoMode) return;
+      const seed = Date.now();
+      const who: 'remi' | 'byron' = seed % 2 === 0 ? 'remi' : 'byron';
+      const pool = who === 'remi' ? REMI_CHEER_QUIPS : BYRON_CHEER_QUIPS;
+      const msg = pool[seed % pool.length];
+      setCheer({
+        id: seed,
+        who,
+        message: `${contextLabel} — ${msg}`,
+      });
+    },
+    [state.settings.doggoMode],
+  );
 
   // Keep <title> updated for SPA accessibility (modern-web-guidance: accessibility)
   useEffect(() => {
@@ -180,6 +202,7 @@ const AppShell: React.FC = () => {
               onClearFocusTopic={() => setFocusTopicId(null)}
               onOpenCase={openCase}
               onStartTopicQuiz={(topicId) => startSprint({ topicId, count: 10 })}
+              onCelebrateTick={(title) => triggerCheer(`Ticked "${title.slice(0, 32)}…"`)}
             />
           )}
           {activeTab === 'cases' && (
@@ -188,6 +211,7 @@ const AppShell: React.FC = () => {
               onClearFocusCase={() => setFocusCaseId(null)}
               onJumpToTopic={jumpToTopic}
               onStartCaseQuiz={(caseId) => startSprint({ caseId })}
+              onCelebrateCase={(caseNum) => triggerCheer(`Reviewed FICM Case #${caseNum}`)}
             />
           )}
           {activeTab === 'quiz' && (
@@ -234,6 +258,7 @@ const AppShell: React.FC = () => {
       </div>
 
       <SettingsModal open={settingsOpen} onClose={() => setSettingsOpen(false)} />
+      <CompanionToast cheer={cheer} onDismiss={() => setCheer(null)} />
     </div>
   );
 };

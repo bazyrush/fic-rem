@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Coffee, Pause, Play, RotateCcw, Timer } from 'lucide-react';
 import { Toggletip, TooltipWrap } from './Tooltip';
+import { BREAK_QUIPS } from './Mascots';
 
 interface FocusTimerProps {
   defaultMinutes?: 5 | 15 | 25;
@@ -114,8 +115,8 @@ export const FocusTimer: React.FC<FocusTimerProps> = ({ defaultMinutes = 5, comp
 
       {finished && (
         <p className="mt-2 flex items-center gap-1.5 text-xs font-medium text-teal-800 dark:text-teal-300">
-          <Coffee className="h-3.5 w-3.5" aria-hidden="true" />
-          Nice work, Grace — stretch, hydrate, or go fuss Remi!
+          <Coffee className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+          <span>{BREAK_QUIPS[minutes % BREAK_QUIPS.length]}</span>
         </p>
       )}
     </div>

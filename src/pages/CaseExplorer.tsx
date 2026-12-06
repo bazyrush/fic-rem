@@ -16,6 +16,7 @@ interface CaseExplorerProps {
   onClearFocusCase: () => void;
   onJumpToTopic: (topicId: string) => void;
   onStartCaseQuiz: (caseId: string) => void;
+  onCelebrateCase?: (caseNumber: string) => void;
 }
 
 export const CaseExplorer: React.FC<CaseExplorerProps> = ({
@@ -23,6 +24,7 @@ export const CaseExplorer: React.FC<CaseExplorerProps> = ({
   onClearFocusCase,
   onJumpToTopic,
   onStartCaseQuiz,
+  onCelebrateCase,
 }) => {
   const { syllabus, cases, questions, state, toggleCaseRead } = useAppStore();
 
@@ -204,7 +206,10 @@ export const CaseExplorer: React.FC<CaseExplorerProps> = ({
                   >
                     <button
                       type="button"
-                      onClick={() => toggleCaseRead(c.id)}
+                      onClick={() => {
+                        toggleCaseRead(c.id);
+                        if (!isRead) onCelebrateCase?.(c.caseNumber);
+                      }}
                       aria-pressed={isRead}
                       className={`touch-target inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold ${
                         isRead

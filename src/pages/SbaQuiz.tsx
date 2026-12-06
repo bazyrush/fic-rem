@@ -3,9 +3,13 @@ import {
   AlertTriangle,
   ArrowLeft,
   ArrowRight,
+  Bookmark,
   CheckCircle2,
+  ClipboardCopy,
+  ExternalLink,
   Eye,
   EyeOff,
+  FileSearch,
   Flag,
   Play,
   RotateCcw,
@@ -16,7 +20,13 @@ import {
 import { useAppStore } from '../store/useAppStore';
 import { ActiveQuizSession, SbaOptionKey, SbaQuestion } from '../types';
 import { FocusTimer } from '../components/FocusTimer';
-import { ByronAvatar, RemiAvatar } from '../components/Mascots';
+import {
+  BYRON_CHEER_QUIPS,
+  ByronAvatar,
+  MISS_ENCOURAGEMENT_QUIPS,
+  REMI_CHEER_QUIPS,
+  RemiAvatar,
+} from '../components/Mascots';
 import { InfoBadge, Toggletip, TooltipWrap } from '../components/Tooltip';
 
 const OPTION_KEYS: SbaOptionKey[] = ['A', 'B', 'C', 'D', 'E'];
@@ -61,6 +71,8 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
     state,
     topicMetrics,
     recordAttempt,
+    toggleQuestionFlag,
+    setQuestionFlagNote,
     setActiveSession,
     updateActiveSession,
   } = useAppStore();
@@ -72,6 +84,8 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
   const [onlyUnseenOrWrong, setOnlyUnseenOrWrong] = useState(false);
   const [customCount, setCustomCount] = useState(10);
   const [showSummary, setShowSummary] = useState(false);
+  const [showDerivation, setShowDerivation] = useState(false);
+  const [copiedReport, setCopiedReport] = useState(false);
 
   const topicMap = useMemo(() => new Map(syllabus.topics.map((t) => [t.id, t])), [syllabus.topics]);
   const caseMap = useMemo(() => new Map(cases.map((c) => [c.id, c])), [cases]);
@@ -362,19 +376,19 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
           updateActiveSession((p) => (p ? { ...p, currentIndex: p.currentIndex + 1 } : null));
         }
       } else if (key === 'F') {
-        updateActiveSession((p) =>
-          p
-            ? {
-                ...p,
-                flagged: { ...p.flagged, [currentQuestion.id]: !p.flagged[currentQuestion.id] },
-              }
-            : null,
-        );
+        toggleQuestionFlag(currentQuestion.id, 'learning');
+      } else if (key === 'S') {
+        toggleQuestionFlag(currentQuestion.id, 'suspicious');
       }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
   });
+
+  // Reset Derivation drawer collapsed whenever changing question
+  useEffect(() => {
+    setShowDerivation(false);
+  }, [currentQuestion?.id]);
 
   // 1) SUMMARY SCREEN
   if (session && showSummary) {
@@ -396,8 +410,8 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
         <section className="rounded-2xl border border-stone-200 bg-white p-6 text-center dark:border-slate-700 dark:bg-slate-800">
           {state.settings.doggoMode && (
             <div className="mb-3 flex items-center justify-center gap-4">
-              <RemiAvatar mood={pct >= 65 ? 'celebrating' : 'happy'} size={78} />
-              {pct >= 70 && <ByronAvatar mood="mildly-impressed" size={56} />}
+              <RemiAvatar mood={pct >= 65 ? 'happy' : 'sleepy'} size={78} />
+              <ByronAvatar mood={pct >= 65 ? 'mildly-impressed' : 'supervising'} size={66} />
             </div>
           )}
           <h1 className="text-2xl font-bold">Sprint Complete, Grace!</h1>
@@ -472,10 +486,20 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
     const chosen = session.answers[currentQuestion.id];
     const isSubmitted = Boolean(session.submitted[currentQuestion.id]);
     const crossed = session.crossedOut[currentQuestion.id] ?? [];
-    const isFlagged = Boolean(session.flagged[currentQuestion.id]);
+    const qFlag = state.questionFlags[currentQuestion.id] ?? {
+      learning: false,
+      suspicious: false,
+      note: '',
+      updatedAt: '',
+    };
+    const isLearningFlagged = qFlag.learning;
+    const isSuspiciousFlagged = qFlag.suspicious;
     const sourceCase = currentQuestion.sourceCaseId
       ? caseMap.get(currentQuestion.sourceCaseId)
       : undefined;
+    const provenanceOrigin =
+      currentQuestion.provenance?.origin ??
+      (currentQuestion.sourceCaseId ? 'ficm-case' : 'de-novo');
 
     const remainingSecs =
       session.timeLimitSeconds !== null
@@ -518,34 +542,41 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
             </InfoBadge>
           </div>
 
-          <div className="tooltip-group flex items-center gap-2">
+          <div className="tooltip-group flex flex-wrap items-center gap-2">
             {remainingSecs !== null && (
               <span className="rounded-lg bg-stone-100 px-2.5 py-1 font-mono text-xs font-bold tabular-nums dark:bg-slate-700">
                 {fmtClock(remainingSecs)}
               </span>
             )}
-            <TooltipWrap tip="Bookmark this question for review (keyboard shortcut: F).">
+            <TooltipWrap tip="Flag for your own learning & later revision (keyboard shortcut: F).">
               <button
                 type="button"
-                onClick={() =>
-                  updateActiveSession((p) =>
-                    p
-                      ? {
-                          ...p,
-                          flagged: { ...p.flagged, [currentQuestion.id]: !isFlagged },
-                        }
-                      : null,
-                  )
-                }
-                aria-pressed={isFlagged}
+                onClick={() => toggleQuestionFlag(currentQuestion.id, 'learning')}
+                aria-pressed={isLearningFlagged}
                 className={`touch-target inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold ${
-                  isFlagged
-                    ? 'bg-amber-100 text-amber-900 dark:bg-amber-900/60 dark:text-amber-200'
+                  isLearningFlagged
+                    ? 'bg-amber-100 text-amber-950 ring-1 ring-amber-400 dark:bg-amber-900/60 dark:text-amber-200'
+                    : 'text-stone-500 hover:bg-stone-100 dark:text-slate-400 dark:hover:bg-slate-700'
+                }`}
+              >
+                <Bookmark className="h-3.5 w-3.5" />
+                {isLearningFlagged ? 'Learning' : 'Learn (F)'}
+              </button>
+            </TooltipWrap>
+
+            <TooltipWrap tip="Flag as clinically questionable or needs checking against current UK guidelines (keyboard shortcut: S).">
+              <button
+                type="button"
+                onClick={() => toggleQuestionFlag(currentQuestion.id, 'suspicious')}
+                aria-pressed={isSuspiciousFlagged}
+                className={`touch-target inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold ${
+                  isSuspiciousFlagged
+                    ? 'bg-rose-100 text-rose-950 ring-1 ring-rose-400 dark:bg-rose-950/70 dark:text-rose-200'
                     : 'text-stone-500 hover:bg-stone-100 dark:text-slate-400 dark:hover:bg-slate-700'
                 }`}
               >
                 <Flag className="h-3.5 w-3.5" />
-                {isFlagged ? 'Flagged' : 'Flag'}
+                {isSuspiciousFlagged ? 'Suspicious' : 'Suspect (S)'}
               </button>
             </TooltipWrap>
 
@@ -562,6 +593,23 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
           </div>
         </div>
 
+        {/* Optional Suspicious Question Note Banner */}
+        {isSuspiciousFlagged && (
+          <div className="rounded-xl border border-rose-200 bg-rose-50/70 px-3.5 py-2.5 text-xs dark:border-rose-900 dark:bg-rose-950/30">
+            <label htmlFor="suspect-note" className="font-semibold text-rose-900 dark:text-rose-200">
+              Flagged as Suspicious — optional note for double-checking ({currentQuestion.id}):
+            </label>
+            <input
+              id="suspect-note"
+              type="text"
+              value={qFlag.note}
+              onChange={(e) => setQuestionFlagNote(currentQuestion.id, e.target.value)}
+              placeholder="e.g. Check current BTS / NICE dose or unit…"
+              className="mt-1 w-full rounded-lg border border-rose-200 bg-white px-2.5 py-1.5 text-xs dark:border-rose-800 dark:bg-slate-900"
+            />
+          </div>
+        )}
+
         {/* Calm progress bar + optional ADHD focus timer */}
         <div className="h-2 w-full overflow-hidden rounded-full bg-stone-200 dark:bg-slate-700">
           <div
@@ -574,7 +622,27 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
 
         {/* Question Card */}
         <article className="rounded-2xl border border-stone-200 bg-white p-5 shadow-xs dark:border-slate-700 dark:bg-slate-800">
-          <div className="mb-3 flex flex-wrap items-center gap-1.5">
+          <div className="tooltip-group mb-3 flex flex-wrap items-center gap-1.5">
+            <InfoBadge
+              tip={
+                provenanceOrigin === 'ficm-case'
+                  ? isSubmitted && sourceCase
+                    ? `Derived from official FICM Case of the Month #${sourceCase.caseNumber}: "${sourceCase.title}". Click "Show Derivation & Guidelines" below after submitting for full references.`
+                    : 'Derived from an official FICM Case of the Month (case number & guideline links appear after you submit so nothing spoils the diagnosis).'
+                  : 'De novo SBA authored from the official FFICM Syllabus v1.0 & UK guidelines. Click "Show Derivation & Guidelines" after submitting to inspect references.'
+              }
+              className={`rounded-full px-2.5 py-0.5 text-[11px] font-semibold ${
+                provenanceOrigin === 'ficm-case'
+                  ? 'bg-indigo-100 text-indigo-900 dark:bg-indigo-950/70 dark:text-indigo-200'
+                  : 'bg-teal-100 text-teal-900 dark:bg-teal-950/70 dark:text-teal-200'
+              }`}
+            >
+              {provenanceOrigin === 'ficm-case'
+                ? isSubmitted && sourceCase
+                  ? `FICM Case #${sourceCase.caseNumber}`
+                  : 'FICM Case-Derived'
+                : 'De Novo · Syllabus'}
+            </InfoBadge>
             {currentQuestion.examinerFlag && (
               <span className="inline-flex items-center gap-1 rounded-full bg-rose-100 px-2.5 py-0.5 text-[11px] font-semibold text-rose-900 dark:bg-rose-950/70 dark:text-rose-200">
                 <AlertTriangle className="h-3 w-3" aria-hidden="true" />
@@ -813,10 +881,26 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
                     : `Incorrect — Best Answer is Option ${currentQuestion.correctOption}`}
                 </h2>
               </div>
-              {state.settings.doggoMode && chosen === currentQuestion.correctOption && (
-                <RemiAvatar mood="celebrating" size={40} />
-              )}
+              {state.settings.doggoMode &&
+                (session.currentIndex % 2 === 0 ? (
+                  <RemiAvatar mood="happy" size={44} />
+                ) : (
+                  <ByronAvatar
+                    mood={chosen === currentQuestion.correctOption ? 'mildly-impressed' : 'supervising'}
+                    size={44}
+                  />
+                ))}
             </div>
+
+            {state.settings.doggoMode && (
+              <p className="rounded-xl bg-white/75 px-3 py-2 text-xs font-medium text-stone-700 dark:bg-slate-800/75 dark:text-slate-200">
+                {chosen === currentQuestion.correctOption
+                  ? session.currentIndex % 2 === 0
+                    ? REMI_CHEER_QUIPS[session.currentIndex % REMI_CHEER_QUIPS.length]
+                    : BYRON_CHEER_QUIPS[session.currentIndex % BYRON_CHEER_QUIPS.length]
+                  : MISS_ENCOURAGEMENT_QUIPS[session.currentIndex % MISS_ENCOURAGEMENT_QUIPS.length]}
+              </p>
+            )}
 
             <div className="rounded-xl bg-white/90 p-3.5 text-sm dark:bg-slate-800/90">
               <p className="font-bold text-teal-900 dark:text-teal-200">
@@ -840,6 +924,56 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
                 ))}
               </ul>
             </details>
+
+            {/* Hidden-until-answered Provenance, Derivation & External Guidelines */}
+            {currentQuestion.provenance && (
+              <div className="rounded-xl border border-stone-200 bg-white/85 p-3 text-xs dark:border-slate-700 dark:bg-slate-800/85">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <button
+                    type="button"
+                    onClick={() => setShowDerivation((v) => !v)}
+                    aria-expanded={showDerivation}
+                    className="inline-flex items-center gap-1.5 font-bold text-teal-800 hover:underline dark:text-teal-300"
+                  >
+                    <FileSearch className="h-4 w-4" />
+                    {showDerivation
+                      ? 'Hide Question Derivation & Guidelines'
+                      : 'Show Question Derivation & Guidelines'}
+                  </button>
+                  <span className="font-mono text-[11px] text-stone-400">
+                    ID: {currentQuestion.id}
+                  </span>
+                </div>
+
+                {showDerivation && (
+                  <div className="mt-2.5 space-y-2 border-t border-stone-200 pt-2.5 dark:border-slate-700">
+                    <p className="leading-relaxed text-stone-700 dark:text-slate-200">
+                      {currentQuestion.provenance.derivationNote}
+                    </p>
+                    <div>
+                      <p className="font-semibold text-stone-700 dark:text-slate-300">
+                        Guidance &amp; Source References:
+                      </p>
+                      <ul className="mt-1 space-y-1">
+                        {currentQuestion.provenance.references.map((ref, idx) => (
+                          <li key={idx}>
+                            <a
+                              href={ref.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1 font-medium text-teal-800 hover:underline dark:text-teal-300"
+                            >
+                              {ref.title}
+                              <ExternalLink className="h-3 w-3 shrink-0" />
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  </div>
+                )}
+              </div>
+            )}
 
             <div className="flex flex-wrap items-center gap-2 pt-1 text-xs">
               {sourceCase && (
@@ -874,6 +1008,29 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
   // 3) LAUNCHER VIEW
   const shortCount = questions.filter((q) => q.type === 'short').length;
   const longCount = questions.filter((q) => q.type === 'long').length;
+  const learningFlaggedQuestions = questions.filter(
+    (q) => state.questionFlags[q.id]?.learning,
+  );
+  const suspiciousFlaggedQuestions = questions.filter(
+    (q) => state.questionFlags[q.id]?.suspicious,
+  );
+
+  const copySuspiciousReport = async () => {
+    const report = suspiciousFlaggedQuestions.map((q) => ({
+      id: q.id,
+      stem: q.stem,
+      correctOption: q.correctOption,
+      note: state.questionFlags[q.id]?.note ?? '',
+      origin: q.provenance?.origin ?? (q.sourceCaseId ? 'ficm-case' : 'de-novo'),
+    }));
+    try {
+      await navigator.clipboard.writeText(JSON.stringify(report, null, 2));
+      setCopiedReport(true);
+      window.setTimeout(() => setCopiedReport(false), 2500);
+    } catch {
+      // ignore clipboard restrictions
+    }
+  };
 
   return (
     <div className="space-y-6">
@@ -979,6 +1136,64 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
             </div>
           </button>
         </TooltipWrap>
+      </section>
+
+      {/* Flagged Questions Bar (Learning vs Suspicious) */}
+      <section className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-stone-200 bg-white p-4 dark:border-slate-700 dark:bg-slate-800">
+        <div className="tooltip-group flex flex-wrap items-center gap-2">
+          <TooltipWrap tip="Review every SBA you bookmarked for your own learning & revision (shortcut F).">
+            <button
+              type="button"
+              disabled={learningFlaggedQuestions.length === 0}
+              onClick={() =>
+                startSession(
+                  'Flagged for Learning',
+                  'study',
+                  learningFlaggedQuestions,
+                  learningFlaggedQuestions.length,
+                  null,
+                )
+              }
+              className="touch-target inline-flex items-center gap-1.5 rounded-xl border border-amber-300 bg-amber-50 px-3 py-2 text-xs font-semibold text-amber-950 hover:bg-amber-100 disabled:opacity-45 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200"
+            >
+              <Bookmark className="h-3.5 w-3.5" />
+              Flagged for Learning ({learningFlaggedQuestions.length})
+            </button>
+          </TooltipWrap>
+
+          <TooltipWrap tip="Review SBAs you marked as suspicious or needing guideline verification (shortcut S).">
+            <button
+              type="button"
+              disabled={suspiciousFlaggedQuestions.length === 0}
+              onClick={() =>
+                startSession(
+                  'Flagged as Suspicious',
+                  'study',
+                  suspiciousFlaggedQuestions,
+                  suspiciousFlaggedQuestions.length,
+                  null,
+                )
+              }
+              className="touch-target inline-flex items-center gap-1.5 rounded-xl border border-rose-300 bg-rose-50 px-3 py-2 text-xs font-semibold text-rose-950 hover:bg-rose-100 disabled:opacity-45 dark:border-rose-800 dark:bg-rose-950/40 dark:text-rose-200"
+            >
+              <Flag className="h-3.5 w-3.5" />
+              Flagged as Suspicious ({suspiciousFlaggedQuestions.length})
+            </button>
+          </TooltipWrap>
+        </div>
+
+        {suspiciousFlaggedQuestions.length > 0 && (
+          <TooltipWrap tip="Copies all Suspicious-flagged question IDs and your notes as JSON so you can verify or report them.">
+            <button
+              type="button"
+              onClick={() => void copySuspiciousReport()}
+              className="touch-target inline-flex items-center gap-1.5 rounded-xl border border-stone-300 px-3 py-2 text-xs font-semibold hover:bg-stone-100 dark:border-slate-600 dark:hover:bg-slate-700"
+            >
+              <ClipboardCopy className="h-3.5 w-3.5" />
+              {copiedReport ? 'Copied Report!' : 'Copy Suspicious Report'}
+            </button>
+          </TooltipWrap>
+        )}
       </section>
 
       {/* Custom Session Builder */}

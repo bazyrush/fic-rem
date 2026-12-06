@@ -65,6 +65,8 @@ interface AppContextValue {
   toggleCaseRead: (caseId: string, read?: boolean) => void;
   setCaseNotes: (caseId: string, notes: string) => void;
   recordAttempt: (attempt: Omit<QuestionAttempt, 'id' | 'answeredAt'>) => void;
+  toggleQuestionFlag: (questionId: string, flagType: 'learning' | 'suspicious') => void;
+  setQuestionFlagNote: (questionId: string, note: string) => void;
   setActiveSession: (session: ActiveQuizSession | null) => void;
   updateActiveSession: (updater: (prev: ActiveQuizSession | null) => ActiveQuizSession | null) => void;
   updateSettings: (patch: Partial<AppSettings>) => void;
@@ -331,6 +333,58 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     [touchState],
   );
 
+  const toggleQuestionFlag = useCallback(
+    (questionId: string, flagType: 'learning' | 'suspicious') => {
+      const now = new Date().toISOString();
+      touchState((prev) => {
+        const cur = prev.questionFlags[questionId] ?? {
+          learning: false,
+          suspicious: false,
+          note: '',
+          updatedAt: now,
+        };
+        return {
+          ...prev,
+          questionFlags: {
+            ...prev.questionFlags,
+            [questionId]: {
+              ...cur,
+              [flagType]: !cur[flagType],
+              updatedAt: now,
+            },
+          },
+        };
+      });
+    },
+    [touchState],
+  );
+
+  const setQuestionFlagNote = useCallback(
+    (questionId: string, note: string) => {
+      const now = new Date().toISOString();
+      touchState((prev) => {
+        const cur = prev.questionFlags[questionId] ?? {
+          learning: false,
+          suspicious: false,
+          note: '',
+          updatedAt: now,
+        };
+        return {
+          ...prev,
+          questionFlags: {
+            ...prev.questionFlags,
+            [questionId]: {
+              ...cur,
+              note,
+              updatedAt: now,
+            },
+          },
+        };
+      });
+    },
+    [touchState],
+  );
+
   const setActiveSession = useCallback(
     (session: ActiveQuizSession | null) => {
       touchState((prev) => ({ ...prev, activeSession: session }));
@@ -402,6 +456,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     toggleCaseRead,
     setCaseNotes,
     recordAttempt,
+    toggleQuestionFlag,
+    setQuestionFlagNote,
     setActiveSession,
     updateActiveSession,
     updateSettings,

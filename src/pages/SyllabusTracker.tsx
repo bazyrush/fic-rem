@@ -23,6 +23,7 @@ interface SyllabusTrackerProps {
   onClearFocusTopic: () => void;
   onOpenCase: (caseId: string) => void;
   onStartTopicQuiz: (topicId: string) => void;
+  onCelebrateTick?: (topicTitle: string) => void;
 }
 
 const FRCA_BADGE: Record<FrcaOverlap, { label: string; cls: string }> = {
@@ -45,6 +46,7 @@ export const SyllabusTracker: React.FC<SyllabusTrackerProps> = ({
   onClearFocusTopic,
   onOpenCase,
   onStartTopicQuiz,
+  onCelebrateTick,
 }) => {
   const {
     syllabus,
@@ -177,9 +179,12 @@ export const SyllabusTracker: React.FC<SyllabusTrackerProps> = ({
       .filter((g) => g.topics.length > 0);
   }, [groupBy, syllabus.domains, syllabus.hillos, filteredTopics]);
 
-  const cycleTopicTick = (topicId: string, current: TopicStatus) => {
+  const cycleTopicTick = (topicId: string, topicTitle: string, current: TopicStatus) => {
     const next: TopicStatus = current === 'done' ? 'not_started' : 'done';
     setTopicStatus(topicId, next);
+    if (next === 'done') {
+      onCelebrateTick?.(topicTitle);
+    }
   };
 
   return (
@@ -381,7 +386,7 @@ export const SyllabusTracker: React.FC<SyllabusTrackerProps> = ({
                           >
                             <button
                               type="button"
-                              onClick={() => cycleTopicTick(topic.id, status)}
+                              onClick={() => cycleTopicTick(topic.id, topic.title, status)}
                               aria-label={`Mark ${topic.code} ${topic.title} as ${
                                 status === 'done' ? 'not done' : 'done'
                               }`}
@@ -397,71 +402,97 @@ export const SyllabusTracker: React.FC<SyllabusTrackerProps> = ({
                           </TooltipWrap>
 
                           <div className="min-w-0 flex-1">
-                            <div className="tooltip-group flex flex-wrap items-center gap-1.5">
-                              <span className="rounded bg-stone-100 px-1.5 py-0.5 font-mono text-xs font-bold dark:bg-slate-700">
-                                {topic.code}
-                              </span>
-                              <InfoBadge
-                                tip={topic.frcaRationale}
-                                className={`rounded-full px-2 py-0.5 text-[11px] font-semibold ${badge.cls}`}
-                              >
-                                {badge.label}
-                              </InfoBadge>
-                              {topic.examinerFlag && (
+                            {/* Top Metadata Row: Left = Code/FRCA/Examiner, Right = Linked Cases, Linked SBAs & Score */}
+                            <div className="flex flex-wrap items-center justify-between gap-2">
+                              <div className="tooltip-group flex flex-wrap items-center gap-1.5">
+                                <span className="rounded bg-stone-100 px-1.5 py-0.5 font-mono text-xs font-bold dark:bg-slate-700">
+                                  {topic.code}
+                                </span>
+                                <InfoBadge
+                                  tip={topic.frcaRationale}
+                                  className={`rounded-full px-2 py-0.5 text-[11px] font-semibold ${badge.cls}`}
+                                >
+                                  {badge.label}
+                                </InfoBadge>
+                                {topic.examinerFlag && (
+                                  <InfoBadge
+                                    tip={
+                                      topic.examinerNote ??
+                                      'Flagged as a recent FFICM Examiner Report weak area.'
+                                    }
+                                    className="inline-flex items-center gap-1 rounded-full bg-rose-100 px-2 py-0.5 text-[11px] font-semibold text-rose-900 dark:bg-rose-950/70 dark:text-rose-200"
+                                  >
+                                    <AlertTriangle className="h-3 w-3" aria-hidden="true" />
+                                    Examiner Flag
+                                  </InfoBadge>
+                                )}
+                              </div>
+
+                              <div className="tooltip-group flex flex-wrap items-center gap-1.5">
+                                {linkedCases.length > 0 && (
+                                  <InfoBadge
+                                    tip={`Click Details to view ${linkedCases.length} linked FICM Case(s) of the Month for this topic.`}
+                                    className="rounded-full bg-indigo-50 px-2 py-0.5 text-[11px] font-semibold text-indigo-800 dark:bg-indigo-950/60 dark:text-indigo-200"
+                                  >
+                                    {linkedCases.length} {linkedCases.length === 1 ? 'Case' : 'Cases'}
+                                  </InfoBadge>
+                                )}
                                 <InfoBadge
                                   tip={
-                                    topic.examinerNote ??
-                                    'Flagged as a recent FFICM Examiner Report weak area.'
+                                    (metric?.totalLinkedQuestions ?? 0) > 0
+                                      ? `${metric.totalLinkedQuestions} exam-fidelity SBA(s) linked to this topic (${metric.uniqueQuestionsAttempted} attempted so far).`
+                                      : 'No SBAs directly mapped to this subtopic yet.'
                                   }
-                                  className="inline-flex items-center gap-1 rounded-full bg-rose-100 px-2 py-0.5 text-[11px] font-semibold text-rose-900 dark:bg-rose-950/70 dark:text-rose-200"
-                                >
-                                  <AlertTriangle className="h-3 w-3" aria-hidden="true" />
-                                  Examiner Flag
-                                </InfoBadge>
-                              )}
-                              {linkedCases.length > 0 && (
-                                <InfoBadge
-                                  tip={`Click Details below to view ${linkedCases.length} linked FICM Case(s) of the Month for this topic.`}
-                                  className="rounded-full bg-indigo-50 px-2 py-0.5 text-[11px] font-semibold text-indigo-800 dark:bg-indigo-950/60 dark:text-indigo-200"
-                                >
-                                  {linkedCases.length} FICM {linkedCases.length === 1 ? 'Case' : 'Cases'}
-                                </InfoBadge>
-                              )}
-                              {metric?.accuracyPct !== null && metric?.accuracyPct !== undefined && (
-                                <InfoBadge
-                                  tip={`Weighted SBA score across latest attempts (${metric.marksEarned}/${metric.marksPossible} marks; Short=1 mk, Long=2 mks).`}
                                   className={`rounded-full px-2 py-0.5 text-[11px] font-semibold tabular-nums ${
-                                    metric.accuracyPct >= 75
-                                      ? 'bg-emerald-100 text-emerald-900 dark:bg-emerald-950/60 dark:text-emerald-200'
-                                      : metric.accuracyPct >= 55
-                                        ? 'bg-amber-100 text-amber-900 dark:bg-amber-950/60 dark:text-amber-200'
-                                        : 'bg-rose-100 text-rose-900 dark:bg-rose-950/60 dark:text-rose-200'
+                                    (metric?.totalLinkedQuestions ?? 0) > 0
+                                      ? 'bg-sky-100 text-sky-900 dark:bg-sky-950/60 dark:text-sky-200'
+                                      : 'bg-stone-100 text-stone-500 dark:bg-slate-700 dark:text-slate-400'
                                   }`}
                                 >
-                                  SBA: {metric.accuracyPct}% ({metric.marksEarned}/{metric.marksPossible})
+                                  {metric?.totalLinkedQuestions ?? 0}{' '}
+                                  {(metric?.totalLinkedQuestions ?? 0) === 1 ? 'SBA' : 'SBAs'}
                                 </InfoBadge>
-                              )}
+                                {metric?.accuracyPct !== null && metric?.accuracyPct !== undefined && (
+                                  <InfoBadge
+                                    tip={`Weighted SBA score across latest attempts (${metric.marksEarned}/${metric.marksPossible} marks; Short=1 mk, Long=2 mks).`}
+                                    className={`rounded-full px-2 py-0.5 text-[11px] font-semibold tabular-nums ${
+                                      metric.accuracyPct >= 75
+                                        ? 'bg-emerald-100 text-emerald-900 dark:bg-emerald-950/60 dark:text-emerald-200'
+                                        : metric.accuracyPct >= 55
+                                          ? 'bg-amber-100 text-amber-900 dark:bg-amber-950/60 dark:text-amber-200'
+                                          : 'bg-rose-100 text-rose-900 dark:bg-rose-950/60 dark:text-rose-200'
+                                    }`}
+                                  >
+                                    Score: {metric.accuracyPct}% ({metric.marksEarned}/{metric.marksPossible})
+                                  </InfoBadge>
+                                )}
+                              </div>
                             </div>
 
-                            <div className="mt-1 flex flex-wrap items-center justify-between gap-2">
+                            {/* Consistent Two-Column Body: Title left, Fixed Control Rail right */}
+                            <div className="mt-2 flex flex-col gap-2.5 md:flex-row md:items-center md:justify-between md:gap-4">
                               <button
                                 type="button"
                                 onClick={() =>
                                   setExpandedTopics((prev) => ({ ...prev, [topic.id]: !prev[topic.id] }))
                                 }
                                 aria-expanded={isOpen}
-                                className="text-left text-sm font-semibold leading-snug hover:text-teal-700 dark:hover:text-teal-300"
+                                className="min-w-0 flex-1 text-left text-sm font-semibold leading-snug hover:text-teal-700 dark:hover:text-teal-300"
                               >
                                 {topic.title}
                               </button>
 
-                              {/* Quick Status + Confidence Pills */}
-                              <div className="flex flex-wrap items-center gap-1.5">
+                              {/* Quick Status + Confidence Pills (fixed alignment across all rows) */}
+                              <div className="flex shrink-0 flex-wrap items-center gap-1.5 md:flex-nowrap">
                                 <select
                                   value={status}
                                   aria-label={`Status for ${topic.code}`}
-                                  onChange={(e) => setTopicStatus(topic.id, e.target.value as TopicStatus)}
-                                  className="rounded-lg border border-stone-200 bg-stone-50 px-2 py-1 text-xs font-medium dark:border-slate-600 dark:bg-slate-700"
+                                  onChange={(e) => {
+                                    const val = e.target.value as TopicStatus;
+                                    setTopicStatus(topic.id, val);
+                                    if (val === 'done') onCelebrateTick?.(topic.title);
+                                  }}
+                                  className="w-[112px] rounded-lg border border-stone-200 bg-stone-50 px-2 py-1 text-xs font-medium dark:border-slate-600 dark:bg-slate-700"
                                 >
                                   <option value="not_started">Not Started</option>
                                   <option value="in_progress">In Progress</option>
@@ -498,7 +529,7 @@ export const SyllabusTracker: React.FC<SyllabusTrackerProps> = ({
                                           setTopicConfidence(topic.id, confidence === lvl ? null : lvl)
                                         }
                                         aria-pressed={confidence === lvl}
-                                        className={`rounded-md px-2 py-0.5 text-[11px] font-semibold ${
+                                        className={`w-[36px] rounded-md py-0.5 text-center text-[11px] font-semibold ${
                                           confidence === lvl
                                             ? activeCls
                                             : 'text-stone-500 hover:text-stone-900 dark:text-slate-300'
@@ -516,7 +547,7 @@ export const SyllabusTracker: React.FC<SyllabusTrackerProps> = ({
                                     onClick={() =>
                                       setExpandedTopics((prev) => ({ ...prev, [topic.id]: !prev[topic.id] }))
                                     }
-                                    className="rounded-lg px-2 py-1 text-xs font-medium text-teal-800 hover:bg-teal-50 dark:text-teal-300 dark:hover:bg-teal-950/50"
+                                    className="w-[62px] rounded-lg px-2 py-1 text-center text-xs font-medium text-teal-800 hover:bg-teal-50 dark:text-teal-300 dark:hover:bg-teal-950/50"
                                   >
                                     {isOpen ? 'Hide' : 'Details'}
                                   </button>

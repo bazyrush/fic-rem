@@ -81,4 +81,26 @@ describe('mergeProgressStates', () => {
     expect(merged.questionAttempts).toHaveLength(2);
     expect(merged.questionAttempts.map((a) => a.id)).toEqual(['att-1', 'att-2']);
   });
+
+  it('merges questionFlags (learning/suspicious/note) using newest updatedAt', () => {
+    const local = createInitialProgressState();
+    local.questionFlags['sba-c1-01'] = {
+      learning: true,
+      suspicious: false,
+      note: 'old',
+      updatedAt: '2026-12-06T09:00:00.000Z',
+    };
+
+    const remote = createInitialProgressState();
+    remote.questionFlags['sba-c1-01'] = {
+      learning: true,
+      suspicious: true,
+      note: 'Check updated NICE dose',
+      updatedAt: '2026-12-06T12:00:00.000Z',
+    };
+
+    const merged = mergeProgressStates(local, remote);
+    expect(merged.questionFlags['sba-c1-01'].suspicious).toBe(true);
+    expect(merged.questionFlags['sba-c1-01'].note).toBe('Check updated NICE dose');
+  });
 });

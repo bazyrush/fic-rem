@@ -3,6 +3,7 @@ import {
   AppSettings,
   CaseProgress,
   QuestionAttempt,
+  QuestionFlagEntry,
   TopicProgress,
   UserProgressState,
 } from '../types';
@@ -25,6 +26,7 @@ export function createInitialProgressState(): UserProgressState {
     topicProgress: {},
     caseProgress: {},
     questionAttempts: [],
+    questionFlags: {},
     activeSession: null,
     settings: { ...DEFAULT_SETTINGS },
     lastModifiedAt: new Date().toISOString(),
@@ -77,6 +79,16 @@ export function mergeProgressStates(
     (a, b) => Date.parse(a.answeredAt) - Date.parse(b.answeredAt),
   );
 
+  const questionFlags: Record<string, QuestionFlagEntry> = { ...(local.questionFlags ?? {}) };
+  if (remote.questionFlags) {
+    for (const [id, rVal] of Object.entries(remote.questionFlags)) {
+      const lVal = questionFlags[id];
+      if (!lVal || isNewer(rVal.updatedAt, lVal.updatedAt)) {
+        questionFlags[id] = rVal;
+      }
+    }
+  }
+
   let activeSession: ActiveQuizSession | null = local.activeSession;
   if (remote.activeSession) {
     if (!activeSession || isNewer(remote.activeSession.updatedAt, activeSession.updatedAt)) {
@@ -98,6 +110,7 @@ export function mergeProgressStates(
     topicProgress,
     caseProgress,
     questionAttempts,
+    questionFlags,
     activeSession,
     settings,
     lastModifiedAt,

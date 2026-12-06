@@ -125,6 +125,22 @@ def main():
             else:
                 case_sba_counts[scid] += 1
 
+        prov = q.get("provenance")
+        if not isinstance(prov, dict):
+            errors.append(f"{qid}: missing provenance object")
+        else:
+            if prov.get("origin") not in ("ficm-case", "de-novo"):
+                errors.append(f"{qid}: invalid provenance.origin '{prov.get('origin')}'")
+            if not str(prov.get("derivationNote", "")).strip():
+                errors.append(f"{qid}: empty provenance.derivationNote")
+            refs = prov.get("references", [])
+            if not isinstance(refs, list) or len(refs) == 0:
+                errors.append(f"{qid}: provenance.references must have >= 1 reference")
+            else:
+                for ref in refs:
+                    if not str(ref.get("title", "")).strip() or not str(ref.get("url", "")).startswith("https://"):
+                        errors.append(f"{qid}: invalid reference {ref}")
+
     cases_without_sba = [cid for cid, cnt in case_sba_counts.items() if cnt < 2]
     if cases_without_sba:
         errors.append(f"Cases with <2 SBAs: {cases_without_sba}")
