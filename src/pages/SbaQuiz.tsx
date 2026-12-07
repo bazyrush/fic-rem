@@ -22,14 +22,23 @@ import { ActiveQuizSession, SbaOptionKey, SbaQuestion } from '../types';
 import { FocusTimer } from '../components/FocusTimer';
 import {
   BYRON_CHEER_QUIPS,
+  BYRON_MISS_QUIPS,
   ByronAvatar,
-  MISS_ENCOURAGEMENT_QUIPS,
   REMI_CHEER_QUIPS,
+  REMI_MISS_QUIPS,
   RemiAvatar,
 } from '../components/Mascots';
 import { InfoBadge, Toggletip, TooltipWrap } from '../components/Tooltip';
 
 const OPTION_KEYS: SbaOptionKey[] = ['A', 'B', 'C', 'D', 'E'];
+
+function hashQuestionId(id: string): number {
+  let h = 0;
+  for (let i = 0; i < id.length; i += 1) {
+    h = (h * 31 + id.charCodeAt(i)) >>> 0;
+  }
+  return h;
+}
 
 export interface LaunchRequest {
   nonce: number;
@@ -883,7 +892,10 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
               </div>
               {state.settings.doggoMode &&
                 (session.currentIndex % 2 === 0 ? (
-                  <RemiAvatar mood="happy" size={44} />
+                  <RemiAvatar
+                    mood={chosen === currentQuestion.correctOption ? 'happy' : 'sleepy'}
+                    size={44}
+                  />
                 ) : (
                   <ByronAvatar
                     mood={chosen === currentQuestion.correctOption ? 'mildly-impressed' : 'supervising'}
@@ -894,11 +906,18 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
 
             {state.settings.doggoMode && (
               <p className="rounded-xl bg-white/75 px-3 py-2 text-xs font-medium text-stone-700 dark:bg-slate-800/75 dark:text-slate-200">
-                {chosen === currentQuestion.correctOption
-                  ? session.currentIndex % 2 === 0
-                    ? REMI_CHEER_QUIPS[session.currentIndex % REMI_CHEER_QUIPS.length]
-                    : BYRON_CHEER_QUIPS[session.currentIndex % BYRON_CHEER_QUIPS.length]
-                  : MISS_ENCOURAGEMENT_QUIPS[session.currentIndex % MISS_ENCOURAGEMENT_QUIPS.length]}
+                {(() => {
+                  const qHash = hashQuestionId(currentQuestion.id);
+                  const showRemi = session.currentIndex % 2 === 0;
+                  if (chosen === currentQuestion.correctOption) {
+                    return showRemi
+                      ? REMI_CHEER_QUIPS[qHash % REMI_CHEER_QUIPS.length]
+                      : BYRON_CHEER_QUIPS[qHash % BYRON_CHEER_QUIPS.length];
+                  }
+                  return showRemi
+                    ? REMI_MISS_QUIPS[qHash % REMI_MISS_QUIPS.length]
+                    : BYRON_MISS_QUIPS[qHash % BYRON_MISS_QUIPS.length];
+                })()}
               </p>
             )}
 

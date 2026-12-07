@@ -43,7 +43,7 @@ const AppShell: React.FC = () => {
       const seed = Date.now();
       const who: 'remi' | 'byron' = seed % 2 === 0 ? 'remi' : 'byron';
       const pool = who === 'remi' ? REMI_CHEER_QUIPS : BYRON_CHEER_QUIPS;
-      const msg = pool[seed % pool.length];
+      const msg = pool[Math.floor(seed / 2) % pool.length];
       setCheer({
         id: seed,
         who,

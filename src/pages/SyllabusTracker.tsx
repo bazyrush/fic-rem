@@ -429,14 +429,20 @@ export const SyllabusTracker: React.FC<SyllabusTrackerProps> = ({
                               </div>
 
                               <div className="tooltip-group flex flex-wrap items-center gap-1.5">
-                                {linkedCases.length > 0 && (
-                                  <InfoBadge
-                                    tip={`Click Details to view ${linkedCases.length} linked FICM Case(s) of the Month for this topic.`}
-                                    className="rounded-full bg-indigo-50 px-2 py-0.5 text-[11px] font-semibold text-indigo-800 dark:bg-indigo-950/60 dark:text-indigo-200"
-                                  >
-                                    {linkedCases.length} {linkedCases.length === 1 ? 'Case' : 'Cases'}
-                                  </InfoBadge>
-                                )}
+                                <InfoBadge
+                                  tip={
+                                    linkedCases.length > 0
+                                      ? `Click Details to view ${linkedCases.length} linked FICM Case(s) of the Month for this topic.`
+                                      : 'No FICM Cases of the Month directly linked to this topic yet.'
+                                  }
+                                  className={`rounded-full px-2 py-0.5 text-[11px] font-semibold tabular-nums ${
+                                    linkedCases.length > 0
+                                      ? 'bg-indigo-50 text-indigo-800 dark:bg-indigo-950/60 dark:text-indigo-200'
+                                      : 'bg-stone-100 text-stone-500 dark:bg-slate-700 dark:text-slate-400'
+                                  }`}
+                                >
+                                  {linkedCases.length} {linkedCases.length === 1 ? 'Case' : 'Cases'}
+                                </InfoBadge>
                                 <InfoBadge
                                   tip={
                                     (metric?.totalLinkedQuestions ?? 0) > 0
