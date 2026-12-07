@@ -15,8 +15,10 @@ import {
 import { useAppStore } from '../store/useAppStore';
 import {
   BYRON_DASHBOARD_QUIPS,
+  BYRON_TITLES,
   ByronAvatar,
   REMI_DASHBOARD_QUIPS,
+  REMI_TITLES,
   RemiAvatar,
 } from '../components/Mascots';
 import { InfoBadge, Toggletip, TooltipWrap } from '../components/Tooltip';
@@ -73,6 +75,10 @@ export const Dashboard: React.FC<DashboardProps> = ({
     REMI_DASHBOARD_QUIPS[(state.questionAttempts.length + quipOffset) % REMI_DASHBOARD_QUIPS.length];
   const byronQuip =
     BYRON_DASHBOARD_QUIPS[(casesReadCount + quipOffset) % BYRON_DASHBOARD_QUIPS.length];
+  const remiTitle =
+    REMI_TITLES[(state.questionAttempts.length + quipOffset) % REMI_TITLES.length];
+  const byronTitle =
+    BYRON_TITLES[(casesReadCount + quipOffset) % BYRON_TITLES.length];
 
   const hasResumableSession = Boolean(state.activeSession && !state.activeSession.completedAt);
 
@@ -141,7 +147,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 <div className="min-w-0 text-xs">
                   <p className="flex items-center gap-1 font-bold text-amber-900 dark:text-amber-200">
                     <Sparkles className="h-3.5 w-3.5 text-amber-600" aria-hidden="true" />
-                    Remi (Princess · Blankies &amp; Nuggets)
+                    Remi ({remiTitle})
                   </p>
                   <p className="mt-0.5 leading-snug text-amber-950/90 dark:text-amber-100/90">
                     {remiQuip}
@@ -153,7 +159,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 <ByronAvatar mood="supervising" size={48} className="shrink-0" />
                 <div className="min-w-0 text-xs">
                   <p className="font-bold text-stone-800 dark:text-slate-100">
-                    Byron (Weatherproof Border Weirdo)
+                    Byron ({byronTitle})
                   </p>
                   <p className="mt-0.5 leading-snug text-stone-600 dark:text-slate-300">
                     {byronQuip}
