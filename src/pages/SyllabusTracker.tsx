@@ -218,12 +218,15 @@ export const SyllabusTracker: React.FC<SyllabusTrackerProps> = ({
                 type="button"
                 onClick={() => setSelectedFrca(ALL_FRCA_OVERLAPS)}
                 aria-pressed={selectedFrca.length === ALL_FRCA_OVERLAPS.length}
-                className={`touch-target rounded-full px-3 py-1 text-xs font-semibold transition ${
+                className={`touch-target inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold transition ${
                   selectedFrca.length === ALL_FRCA_OVERLAPS.length
-                    ? 'bg-teal-800 text-white dark:bg-teal-400 dark:text-slate-950'
-                    : 'bg-stone-100 text-stone-700 hover:bg-stone-200 dark:bg-slate-700 dark:text-slate-200'
+                    ? 'border-teal-800 bg-teal-800 text-white shadow-xs dark:border-teal-400 dark:bg-teal-400 dark:text-slate-950'
+                    : 'border-stone-300 bg-white text-stone-700 hover:bg-stone-50 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700'
                 }`}
               >
+                {selectedFrca.length === ALL_FRCA_OVERLAPS.length && (
+                  <Check className="h-3 w-3 stroke-[3]" aria-hidden="true" />
+                )}
                 All ({frcaCounts.total})
               </button>
             </TooltipWrap>
@@ -234,14 +237,25 @@ export const SyllabusTracker: React.FC<SyllabusTrackerProps> = ({
                 <TooltipWrap key={tier} tip={`${meta.shortMeaning} (${meta.weightLabel})`} rich>
                   <button
                     type="button"
+                    role="checkbox"
+                    aria-checked={active}
                     onClick={() => toggleFrca(tier)}
-                    aria-pressed={active}
-                    className={`touch-target rounded-full px-3 py-1 text-xs font-semibold transition ${
+                    className={`touch-target inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold transition ${
                       active
-                        ? meta.activeFilterCls
-                        : 'bg-stone-100 text-stone-700 hover:bg-stone-200 dark:bg-slate-700 dark:text-slate-200'
+                        ? `border-transparent shadow-xs ${meta.activeFilterCls}`
+                        : 'border-stone-300 bg-white text-stone-600 hover:border-stone-400 hover:bg-stone-50 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700'
                     }`}
                   >
+                    <span
+                      aria-hidden="true"
+                      className={`inline-flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded-[3px] border ${
+                        active
+                          ? 'border-current/40 bg-white/90 text-stone-900'
+                          : 'border-stone-400 bg-white dark:border-slate-500 dark:bg-slate-900'
+                      }`}
+                    >
+                      {active && <Check className="h-2.5 w-2.5 stroke-[3.5]" />}
+                    </span>
                     {meta.label} ({frcaCounts.byTier[tier]})
                   </button>
                 </TooltipWrap>
@@ -253,15 +267,29 @@ export const SyllabusTracker: React.FC<SyllabusTrackerProps> = ({
             <TooltipWrap tip={`${EXAMINER_FLAG_META.shortMeaning} (${EXAMINER_FLAG_META.weightLabel})`} rich>
               <button
                 type="button"
+                role="checkbox"
+                aria-checked={onlyExaminerFlags}
                 onClick={() => setOnlyExaminerFlags((v) => !v)}
-                aria-pressed={onlyExaminerFlags}
-                className={`touch-target inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-semibold transition ${
+                className={`touch-target inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold transition ${
                   onlyExaminerFlags
-                    ? EXAMINER_FLAG_META.activeFilterCls
-                    : 'bg-rose-50 text-rose-900 hover:bg-rose-100 dark:bg-rose-950/50 dark:text-rose-200'
+                    ? `border-transparent shadow-xs ${EXAMINER_FLAG_META.activeFilterCls}`
+                    : 'border-stone-300 bg-white text-stone-600 hover:border-stone-400 hover:bg-stone-50 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700'
                 }`}
               >
-                <AlertTriangle className="h-3 w-3" aria-hidden="true" />
+                <span
+                  aria-hidden="true"
+                  className={`inline-flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded-[3px] border ${
+                    onlyExaminerFlags
+                      ? 'border-current/40 bg-white/90 text-stone-900'
+                      : 'border-stone-400 bg-white dark:border-slate-500 dark:bg-slate-900'
+                  }`}
+                >
+                  {onlyExaminerFlags && <Check className="h-2.5 w-2.5 stroke-[3.5]" />}
+                </span>
+                <AlertTriangle
+                  className={`h-3 w-3 ${onlyExaminerFlags ? 'text-current' : 'text-rose-600 dark:text-rose-400'}`}
+                  aria-hidden="true"
+                />
                 Examiner Flag Only ({frcaCounts.flags})
               </button>
             </TooltipWrap>

@@ -5,6 +5,7 @@ import {
   ArrowRight,
   BarChart3,
   Bookmark,
+  Check,
   CheckCircle2,
   ClipboardCopy,
   ExternalLink,
@@ -1495,12 +1496,15 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
               type="button"
               aria-pressed={selectedDifficulties.length === ALL_DIFFICULTIES.length}
               onClick={() => setSelectedDifficulties(ALL_DIFFICULTIES)}
-              className={`rounded-full px-3 py-1 text-xs font-semibold transition ${
+              className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold transition ${
                 selectedDifficulties.length === ALL_DIFFICULTIES.length
-                  ? 'bg-teal-700 text-white dark:bg-teal-500 dark:text-slate-950'
-                  : 'bg-stone-100 text-stone-700 hover:bg-stone-200 dark:bg-slate-700 dark:text-slate-200'
+                  ? 'border-teal-700 bg-teal-700 text-white shadow-xs dark:border-teal-500 dark:bg-teal-500 dark:text-slate-950'
+                  : 'border-stone-300 bg-white text-stone-700 hover:bg-stone-50 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700'
               }`}
             >
+              {selectedDifficulties.length === ALL_DIFFICULTIES.length && (
+                <Check className="h-3 w-3 stroke-[3]" aria-hidden="true" />
+              )}
               All ({questions.length})
             </button>
           </TooltipWrap>
@@ -1512,14 +1516,25 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
               <TooltipWrap key={tier} tip={meta.tip}>
                 <button
                   type="button"
-                  aria-pressed={active}
+                  role="checkbox"
+                  aria-checked={active}
                   onClick={() => toggleDifficultyFilter(tier)}
-                  className={`rounded-full px-3 py-1 text-xs font-semibold transition ${
+                  className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold transition ${
                     active
-                      ? meta.activeFilterCls
-                      : 'bg-stone-100 text-stone-600 hover:bg-stone-200 dark:bg-slate-700 dark:text-slate-300'
+                      ? `border-transparent shadow-xs ${meta.activeFilterCls}`
+                      : 'border-stone-300 bg-white text-stone-600 hover:border-stone-400 hover:bg-stone-50 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700'
                   }`}
                 >
+                  <span
+                    aria-hidden="true"
+                    className={`inline-flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded-[3px] border ${
+                      active
+                        ? 'border-current/40 bg-white/90 text-stone-900'
+                        : 'border-stone-400 bg-white dark:border-slate-500 dark:bg-slate-900'
+                    }`}
+                  >
+                    {active && <Check className="h-2.5 w-2.5 stroke-[3.5]" />}
+                  </span>
                   {meta.label} ({tierCount})
                 </button>
               </TooltipWrap>
