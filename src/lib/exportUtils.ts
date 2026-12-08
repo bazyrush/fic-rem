@@ -1,4 +1,13 @@
-import { CaseItem, SyllabusData, TopicMetrics, UserProgressState } from '../types';
+import {
+  CaseItem,
+  QuestionAttempt,
+  QuestionDifficulty,
+  SbaQuestion,
+  SyllabusData,
+  TopicMetrics,
+  UserDifficultyRating,
+  UserProgressState,
+} from '../types';
 
 export function buildProgressExportPayload(state: UserProgressState): string {
   return JSON.stringify(state, null, 2);
@@ -88,6 +97,103 @@ export function buildTrackerCsv(
 
   // UTF-8 BOM for clean Excel opening on Windows
   return '\uFEFF' + rows.join('\r\n');
+}
+
+export interface TierCalibrationSummary {
+  totalQuestions: number;
+  attemptedUnique: number;
+  marksEarned: number;
+  marksPossible: number;
+  accuracyPct: number | null;
+  userRatings: Record<UserDifficultyRating, number>;
+}
+
+export interface DifficultyCalibrationReport {
+  generatedAt: string;
+  summaryByTier: Record<QuestionDifficulty, TierCalibrationSummary>;
+  ratedOrAttemptedQuestions: Array<{
+    id: string;
+    difficulty: QuestionDifficulty;
+    type: 'short' | 'long';
+    marks: 1 | 2;
+    origin: 'ficm-case' | 'de-novo';
+    attempts: number;
+    latestCorrect: boolean | null;
+    userRating: UserDifficultyRating | null;
+    ratedAt: string | null;
+  }>;
+}
+
+export function buildDifficultyCalibrationReport(
+  questions: SbaQuestion[],
+  state: UserProgressState,
+): DifficultyCalibrationReport {
+  const attemptCounts = new Map<string, number>();
+  const latestByQ = new Map<string, QuestionAttempt>();
+  for (const a of state.questionAttempts) {
+    attemptCounts.set(a.questionId, (attemptCounts.get(a.questionId) ?? 0) + 1);
+    latestByQ.set(a.questionId, a);
+  }
+
+  const makeEmptyTier = (): TierCalibrationSummary => ({
+    totalQuestions: 0,
+    attemptedUnique: 0,
+    marksEarned: 0,
+    marksPossible: 0,
+    accuracyPct: null,
+    userRatings: { 'too-easy': 0, fair: 0, hard: 0 },
+  });
+
+  const summaryByTier: Record<QuestionDifficulty, TierCalibrationSummary> = {
+    core: makeEmptyTier(),
+    standard: makeEmptyTier(),
+    challenging: makeEmptyTier(),
+  };
+
+  const ratedOrAttemptedQuestions: DifficultyCalibrationReport['ratedOrAttemptedQuestions'] = [];
+
+  for (const q of questions) {
+    const tier = summaryByTier[q.difficulty];
+    tier.totalQuestions += 1;
+
+    const latest = latestByQ.get(q.id);
+    if (latest) {
+      tier.attemptedUnique += 1;
+      tier.marksEarned += latest.marksEarned;
+      tier.marksPossible += latest.marksPossible;
+    }
+
+    const ratingEntry = state.questionRatings?.[q.id];
+    if (ratingEntry) {
+      tier.userRatings[ratingEntry.rating] += 1;
+    }
+
+    if (latest || ratingEntry) {
+      ratedOrAttemptedQuestions.push({
+        id: q.id,
+        difficulty: q.difficulty,
+        type: q.type,
+        marks: q.marks,
+        origin: q.provenance?.origin ?? (q.sourceCaseId ? 'ficm-case' : 'de-novo'),
+        attempts: attemptCounts.get(q.id) ?? 0,
+        latestCorrect: latest ? latest.isCorrect : null,
+        userRating: ratingEntry?.rating ?? null,
+        ratedAt: ratingEntry?.updatedAt ?? null,
+      });
+    }
+  }
+
+  for (const diff of ['core', 'standard', 'challenging'] as const) {
+    const tier = summaryByTier[diff];
+    tier.accuracyPct =
+      tier.marksPossible > 0 ? Math.round((tier.marksEarned / tier.marksPossible) * 100) : null;
+  }
+
+  return {
+    generatedAt: new Date().toISOString(),
+    summaryByTier,
+    ratedOrAttemptedQuestions,
+  };
 }
 
 export function triggerDownload(filename: string, content: string, mimeType: string): void {

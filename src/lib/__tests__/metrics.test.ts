@@ -54,6 +54,7 @@ const mockQuestions: SbaQuestion[] = [
     topicIds: ['3.1-haem'],
     sourceCaseId: null,
     examinerFlag: true,
+    difficulty: 'standard',
   },
   {
     id: 'q2',
@@ -69,6 +70,7 @@ const mockQuestions: SbaQuestion[] = [
     topicIds: ['3.1-haem'],
     sourceCaseId: null,
     examinerFlag: true,
+    difficulty: 'challenging',
   },
 ];
 

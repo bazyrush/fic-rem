@@ -15,6 +15,7 @@ import {
   SyncStatus,
   TopicMetrics,
   TopicStatus,
+  UserDifficultyRating,
   UserProgressState,
 } from '../types';
 import {
@@ -67,6 +68,7 @@ interface AppContextValue {
   recordAttempt: (attempt: Omit<QuestionAttempt, 'id' | 'answeredAt'>) => void;
   toggleQuestionFlag: (questionId: string, flagType: 'learning' | 'suspicious') => void;
   setQuestionFlagNote: (questionId: string, note: string) => void;
+  setQuestionRating: (questionId: string, rating: UserDifficultyRating | null) => void;
   setActiveSession: (session: ActiveQuizSession | null) => void;
   updateActiveSession: (updater: (prev: ActiveQuizSession | null) => ActiveQuizSession | null) => void;
   updateSettings: (patch: Partial<AppSettings>) => void;
@@ -385,6 +387,25 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     [touchState],
   );
 
+  const setQuestionRating = useCallback(
+    (questionId: string, rating: UserDifficultyRating | null) => {
+      const now = new Date().toISOString();
+      touchState((prev) => {
+        const next = { ...(prev.questionRatings ?? {}) };
+        if (rating === null) {
+          delete next[questionId];
+        } else {
+          next[questionId] = { rating, updatedAt: now };
+        }
+        return {
+          ...prev,
+          questionRatings: next,
+        };
+      });
+    },
+    [touchState],
+  );
+
   const setActiveSession = useCallback(
     (session: ActiveQuizSession | null) => {
       touchState((prev) => ({ ...prev, activeSession: session }));
@@ -458,6 +479,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     recordAttempt,
     toggleQuestionFlag,
     setQuestionFlagNote,
+    setQuestionRating,
     setActiveSession,
     updateActiveSession,
     updateSettings,

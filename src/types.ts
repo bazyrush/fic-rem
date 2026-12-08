@@ -59,6 +59,15 @@ export interface CaseItem {
 
 export type SbaOptionKey = 'A' | 'B' | 'C' | 'D' | 'E';
 
+export type QuestionDifficulty = 'core' | 'standard' | 'challenging';
+
+export type UserDifficultyRating = 'too-easy' | 'fair' | 'hard';
+
+export interface QuestionRatingEntry {
+  rating: UserDifficultyRating;
+  updatedAt: string;
+}
+
 export interface ClinicalDataRow {
   label: string;
   value: string;
@@ -92,6 +101,8 @@ export interface SbaQuestion {
   sourceCaseId: string | null;
   examinerFlag: boolean;
   provenance?: QuestionProvenance;
+  difficulty: QuestionDifficulty;
+  difficultyRationale?: string;
 }
 
 export interface TopicProgress {
@@ -162,6 +173,7 @@ export interface UserProgressState {
   caseProgress: Record<string, CaseProgress>;
   questionAttempts: QuestionAttempt[];
   questionFlags: Record<string, QuestionFlagEntry>;
+  questionRatings: Record<string, QuestionRatingEntry>;
   activeSession: ActiveQuizSession | null;
   settings: AppSettings;
   lastModifiedAt: string;

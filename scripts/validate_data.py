@@ -2,8 +2,11 @@
 Strict validation suite for src/data/syllabus.json, src/data/cases.json, and src/data/questions.json.
 Exits 0 only if all integrity checks pass.
 """
+import collections
 import json
 import os
+import re
+import statistics
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -11,6 +14,11 @@ DATA_DIR = os.path.join(ROOT, "src", "data")
 
 VALID_OPTS = {"A", "B", "C", "D", "E"}
 VALID_FRCA = {"ficm-unique", "partial", "high-frca"}
+VALID_DIFFICULTIES = {"core", "standard", "challenging"}
+ABS_GIVEAWAY_RE = re.compile(
+    r"\b(always|never|absolutely|exclusively|solely|routinely cures|completely eliminates|strictly contraindicated)\b",
+    re.I,
+)
 
 
 def main():
@@ -61,12 +69,14 @@ def main():
                 errors.append(f"Case {c['id']} references invalid topicId '{tid}'")
 
     # 3. SBA Question checks
-    if len(questions) < 190:
-        errors.append(f"Expected >= 190 SBAs, found {len(questions)}")
+    if len(questions) != 269:
+        errors.append(f"Expected 269 SBAs, found {len(questions)}")
     q_ids = set()
     case_sba_counts = {cid: 0 for cid in case_ids}
     covered_by_sba = set()
     opt_dist = {k: 0 for k in VALID_OPTS}
+    diff_dist = collections.Counter()
+    hd_diff_dist = collections.Counter()
 
     for q in questions:
         qid = q.get("id", "<missing>")
@@ -125,6 +135,24 @@ def main():
             else:
                 case_sba_counts[scid] += 1
 
+        diff = q.get("difficulty")
+        if diff not in VALID_DIFFICULTIES:
+            errors.append(f"{qid}: invalid difficulty '{diff}'")
+        else:
+            diff_dist[diff] += 1
+            if qid.startswith("sba-hd-"):
+                hd_diff_dist[diff] += 1
+
+        if qid.startswith("sba-hd-") and set(opts.keys()) == VALID_OPTS and corr in VALID_OPTS:
+            corr_words = len(str(opts[corr]).split())
+            dist_mean = statistics.mean(len(str(v).split()) for k, v in opts.items() if k != corr)
+            ratio = corr_words / max(1, dist_mean)
+            if ratio > 1.35:
+                errors.append(f"{qid}: option-length giveaway ratio {ratio:.2f} > 1.35")
+            for k, v in opts.items():
+                if ABS_GIVEAWAY_RE.search(str(v)):
+                    errors.append(f"{qid}: option {k} contains banned absolute giveaway phrasing")
+
         prov = q.get("provenance")
         if not isinstance(prov, dict):
             errors.append(f"{qid}: missing provenance object")
@@ -157,6 +185,8 @@ def main():
     print(f"Cases:    {len(cases)} mapped cases (all have >=2 SBAs: {not cases_without_sba})")
     print(f"SBAs:     {len(questions)} total ({shorts} short 1-mk, {longs} long 2-mk)")
     print(f"Option distribution: {opt_dist}")
+    print(f"Difficulty distribution (all 269): {dict(sorted(diff_dist.items()))}")
+    print(f"Difficulty distribution (61 new HD): {dict(sorted(hd_diff_dist.items()))}")
     print(f"Syllabus topics covered by SBAs: {len(covered_by_sba)}/{len(topics)}")
 
     if errors:

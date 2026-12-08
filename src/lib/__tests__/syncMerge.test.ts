@@ -103,4 +103,30 @@ describe('mergeProgressStates', () => {
     expect(merged.questionFlags['sba-c1-01'].suspicious).toBe(true);
     expect(merged.questionFlags['sba-c1-01'].note).toBe('Check updated NICE dose');
   });
+
+  it('merges questionRatings using newest updatedAt and tolerates missing field', () => {
+    const local = createInitialProgressState();
+    local.questionRatings['sba-hd-01'] = {
+      rating: 'hard',
+      updatedAt: '2026-12-08T08:00:00.000Z',
+    };
+    local.questionRatings['sba-c1-01'] = {
+      rating: 'fair',
+      updatedAt: '2026-12-08T10:00:00.000Z',
+    };
+
+    const remote = createInitialProgressState();
+    remote.questionRatings['sba-hd-01'] = {
+      rating: 'fair',
+      updatedAt: '2026-12-08T11:00:00.000Z',
+    };
+    remote.questionRatings['sba-c1-01'] = {
+      rating: 'too-easy',
+      updatedAt: '2026-12-08T09:00:00.000Z',
+    };
+
+    const merged = mergeProgressStates(local, remote);
+    expect(merged.questionRatings['sba-hd-01'].rating).toBe('fair');
+    expect(merged.questionRatings['sba-c1-01'].rating).toBe('fair');
+  });
 });

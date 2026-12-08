@@ -3,6 +3,7 @@ import {
   AlertTriangle,
   ArrowLeft,
   ArrowRight,
+  BarChart3,
   Bookmark,
   CheckCircle2,
   ClipboardCopy,
@@ -11,6 +12,7 @@ import {
   EyeOff,
   FileSearch,
   Flag,
+  Flame,
   Play,
   RotateCcw,
   Sparkles,
@@ -18,7 +20,14 @@ import {
   XCircle,
 } from 'lucide-react';
 import { useAppStore } from '../store/useAppStore';
-import { ActiveQuizSession, SbaOptionKey, SbaQuestion } from '../types';
+import {
+  ActiveQuizSession,
+  QuestionDifficulty,
+  SbaOptionKey,
+  SbaQuestion,
+  UserDifficultyRating,
+} from '../types';
+import { buildDifficultyCalibrationReport } from '../lib/exportUtils';
 import { FocusTimer } from '../components/FocusTimer';
 import {
   BYRON_CHEER_QUIPS,
@@ -31,6 +40,38 @@ import {
 import { InfoBadge, Toggletip, TooltipWrap } from '../components/Tooltip';
 
 const OPTION_KEYS: SbaOptionKey[] = ['A', 'B', 'C', 'D', 'E'];
+
+const ALL_DIFFICULTIES: QuestionDifficulty[] = ['core', 'standard', 'challenging'];
+
+const DIFFICULTY_META: Record<
+  QuestionDifficulty,
+  { label: string; tip: string; badgeCls: string; activeFilterCls: string }
+> = {
+  core: {
+    label: 'Core',
+    tip: 'Single-step recall, classic guideline lookup, or foundational knowledge check.',
+    badgeCls: 'bg-stone-200 text-stone-800 dark:bg-slate-700 dark:text-slate-200',
+    activeFilterCls: 'bg-stone-800 text-white dark:bg-slate-200 dark:text-slate-900',
+  },
+  standard: {
+    label: 'Standard',
+    tip: 'Typical FFICM Final MCQ pass standard: 2-step judgement and UK SI data interpretation.',
+    badgeCls: 'bg-sky-100 text-sky-900 dark:bg-sky-950/70 dark:text-sky-200',
+    activeFilterCls: 'bg-sky-700 text-white dark:bg-sky-500 dark:text-slate-950',
+  },
+  challenging: {
+    label: 'Challenging',
+    tip: 'Consultant-level nuance: competing physiological priorities, calculations, legal/DNC traps & close distractors.',
+    badgeCls: 'bg-violet-100 text-violet-900 dark:bg-violet-950/70 dark:text-violet-200',
+    activeFilterCls: 'bg-violet-700 text-white dark:bg-violet-500 dark:text-slate-950',
+  },
+};
+
+const RATING_OPTIONS: Array<{ value: UserDifficultyRating; label: string }> = [
+  { value: 'too-easy', label: 'Too Easy' },
+  { value: 'fair', label: 'Spot On' },
+  { value: 'hard', label: 'Hard' },
+];
 
 function hashQuestionId(id: string): number {
   let h = 0;
@@ -82,6 +123,7 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
     recordAttempt,
     toggleQuestionFlag,
     setQuestionFlagNote,
+    setQuestionRating,
     setActiveSession,
     updateActiveSession,
   } = useAppStore();
@@ -89,12 +131,15 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
   const [domainFilter, setDomainFilter] = useState('all');
   const [qTypeFilter, setQTypeFilter] = useState<'all' | 'short' | 'long'>('all');
   const [sourceFilter, setSourceFilter] = useState<'all' | 'case' | 'de-novo'>('all');
+  const [selectedDifficulties, setSelectedDifficulties] =
+    useState<QuestionDifficulty[]>(ALL_DIFFICULTIES);
   const [onlyFicmUnique, setOnlyFicmUnique] = useState(false);
   const [onlyUnseenOrWrong, setOnlyUnseenOrWrong] = useState(false);
   const [customCount, setCustomCount] = useState(10);
   const [showSummary, setShowSummary] = useState(false);
   const [showDerivation, setShowDerivation] = useState(false);
   const [copiedReport, setCopiedReport] = useState(false);
+  const [copiedCalibration, setCopiedCalibration] = useState(false);
 
   const topicMap = useMemo(() => new Map(syllabus.topics.map((t) => [t.id, t])), [syllabus.topics]);
   const caseMap = useMemo(() => new Map(cases.map((c) => [c.id, c])), [cases]);
@@ -235,6 +280,7 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
 
   const customPool = useMemo(() => {
     return questions.filter((q) => {
+      if (!selectedDifficulties.includes(q.difficulty)) return false;
       if (qTypeFilter !== 'all' && q.type !== qTypeFilter) return false;
       if (sourceFilter === 'case' && !q.sourceCaseId) return false;
       if (sourceFilter === 'de-novo' && q.sourceCaseId !== null) return false;
@@ -258,6 +304,7 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
     });
   }, [
     questions,
+    selectedDifficulties,
     qTypeFilter,
     sourceFilter,
     domainFilter,
@@ -266,6 +313,11 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
     topicMap,
     latestAttemptByQ,
   ]);
+
+  const calibrationReport = useMemo(
+    () => buildDifficultyCalibrationReport(questions, state),
+    [questions, state],
+  );
 
   const currentQuestion = session ? questionMap.get(session.questionIds[session.currentIndex]) : undefined;
 
@@ -882,13 +934,23 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
                 ) : (
                   <XCircle className="h-6 w-6 text-rose-600 dark:text-rose-400" />
                 )}
-                <h2 className="text-base font-bold">
-                  {chosen === currentQuestion.correctOption
-                    ? `Correct! Option ${currentQuestion.correctOption} (+${currentQuestion.marks} ${
-                        currentQuestion.marks === 1 ? 'mark' : 'marks'
-                      })`
-                    : `Incorrect — Best Answer is Option ${currentQuestion.correctOption}`}
-                </h2>
+                <div className="flex flex-wrap items-center gap-2">
+                  <h2 className="text-base font-bold">
+                    {chosen === currentQuestion.correctOption
+                      ? `Correct! Option ${currentQuestion.correctOption} (+${currentQuestion.marks} ${
+                          currentQuestion.marks === 1 ? 'mark' : 'marks'
+                        })`
+                      : `Incorrect — Best Answer is Option ${currentQuestion.correctOption}`}
+                  </h2>
+                  <InfoBadge
+                    tip={DIFFICULTY_META[currentQuestion.difficulty].tip}
+                    className={`rounded-full px-2.5 py-0.5 text-[11px] font-bold ${
+                      DIFFICULTY_META[currentQuestion.difficulty].badgeCls
+                    }`}
+                  >
+                    {DIFFICULTY_META[currentQuestion.difficulty].label}
+                  </InfoBadge>
+                </div>
               </div>
               {state.settings.doggoMode &&
                 (session.currentIndex % 2 === 0 ? (
@@ -920,6 +982,36 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
                 })()}
               </p>
             )}
+
+            {/* Optional Post-Answer Perceived Difficulty Rating */}
+            <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white/80 px-3.5 py-2.5 text-xs dark:bg-slate-800/80">
+              <span className="font-semibold text-stone-700 dark:text-slate-200">
+                How did this question feel? <span className="font-normal text-stone-500 dark:text-slate-400">(optional)</span>
+              </span>
+              <div className="flex flex-wrap items-center gap-1.5" role="group" aria-label="Rate perceived question difficulty">
+                {RATING_OPTIONS.map((opt) => {
+                  const activeRating = state.questionRatings?.[currentQuestion.id]?.rating;
+                  const isActive = activeRating === opt.value;
+                  return (
+                    <button
+                      key={opt.value}
+                      type="button"
+                      aria-pressed={isActive}
+                      onClick={() =>
+                        setQuestionRating(currentQuestion.id, isActive ? null : opt.value)
+                      }
+                      className={`rounded-lg border px-2.5 py-1 text-xs font-semibold transition ${
+                        isActive
+                          ? 'border-teal-700 bg-teal-700 text-white dark:border-teal-400 dark:bg-teal-500 dark:text-slate-950'
+                          : 'border-stone-200 bg-stone-50 text-stone-700 hover:bg-stone-100 dark:border-slate-600 dark:bg-slate-700 dark:text-slate-200'
+                      }`}
+                    >
+                      {opt.label}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
 
             <div className="rounded-xl bg-white/90 p-3.5 text-sm dark:bg-slate-800/90">
               <p className="font-bold text-teal-900 dark:text-teal-200">
@@ -969,6 +1061,12 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
                     <p className="leading-relaxed text-stone-700 dark:text-slate-200">
                       {currentQuestion.provenance.derivationNote}
                     </p>
+                    {currentQuestion.difficultyRationale && (
+                      <p className="rounded-lg bg-stone-50 px-2.5 py-1.5 text-stone-600 dark:bg-slate-900/60 dark:text-slate-300">
+                        <strong>Difficulty ({DIFFICULTY_META[currentQuestion.difficulty].label}):</strong>{' '}
+                        {currentQuestion.difficultyRationale}
+                      </p>
+                    )}
                     <div>
                       <p className="font-semibold text-stone-700 dark:text-slate-300">
                         Guidance &amp; Source References:
@@ -1027,12 +1125,22 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
   // 3) LAUNCHER VIEW
   const shortCount = questions.filter((q) => q.type === 'short').length;
   const longCount = questions.filter((q) => q.type === 'long').length;
+  const coreCount = calibrationReport.summaryByTier.core.totalQuestions;
+  const standardCount = calibrationReport.summaryByTier.standard.totalQuestions;
+  const challengingCount = calibrationReport.summaryByTier.challenging.totalQuestions;
+  const challengingQuestions = questions.filter((q) => q.difficulty === 'challenging');
   const learningFlaggedQuestions = questions.filter(
     (q) => state.questionFlags[q.id]?.learning,
   );
   const suspiciousFlaggedQuestions = questions.filter(
     (q) => state.questionFlags[q.id]?.suspicious,
   );
+
+  const toggleDifficultyFilter = (diff: QuestionDifficulty) => {
+    setSelectedDifficulties((prev) =>
+      prev.includes(diff) ? prev.filter((d) => d !== diff) : [...prev, diff],
+    );
+  };
 
   const copySuspiciousReport = async () => {
     const report = suspiciousFlaggedQuestions.map((q) => ({
@@ -1051,6 +1159,16 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
     }
   };
 
+  const copyCalibrationFeedback = async () => {
+    try {
+      await navigator.clipboard.writeText(JSON.stringify(calibrationReport, null, 2));
+      setCopiedCalibration(true);
+      window.setTimeout(() => setCopiedCalibration(false), 2500);
+    } catch {
+      // ignore clipboard restrictions
+    }
+  };
+
   return (
     <div className="space-y-6">
       <header className="rounded-2xl border border-stone-200 bg-white p-5 dark:border-slate-700 dark:bg-slate-800">
@@ -1064,7 +1182,8 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
               />
             </h1>
             <p className="mt-1 text-sm text-stone-600 dark:text-slate-300">
-              {questions.length} exam-fidelity SBAs ({shortCount} Short · 1 mark, {longCount} Long · 2 marks) aligned to UK guidelines and official March 2022 FICM style.
+              {questions.length} exam-fidelity SBAs ({shortCount} Short · 1 mark, {longCount} Long · 2 marks ·{' '}
+              {coreCount} Core, {standardCount} Standard, {challengingCount} Challenging) aligned to UK guidelines and official March 2022 FICM style.
             </p>
           </div>
           {state.settings.doggoMode && <RemiAvatar mood="focused" size={56} />}
@@ -1157,9 +1276,29 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
         </TooltipWrap>
       </section>
 
-      {/* Flagged Questions Bar (Learning vs Suspicious) */}
+      {/* Quick Drills & Flagged Questions Bar */}
       <section className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-stone-200 bg-white p-4 dark:border-slate-700 dark:bg-slate-800">
         <div className="tooltip-group flex flex-wrap items-center gap-2">
+          <TooltipWrap tip="Launch 10 consultant-level Challenging SBAs prioritising unseen or previously missed hard questions." rich>
+            <button
+              type="button"
+              disabled={challengingQuestions.length === 0}
+              onClick={() =>
+                startSession(
+                  'Challenging Drill (10 Qs)',
+                  'sprint',
+                  challengingQuestions,
+                  10,
+                  null,
+                )
+              }
+              className="touch-target inline-flex items-center gap-1.5 rounded-xl border border-violet-300 bg-violet-50 px-3 py-2 text-xs font-semibold text-violet-950 hover:bg-violet-100 disabled:opacity-45 dark:border-violet-800 dark:bg-violet-950/50 dark:text-violet-200"
+            >
+              <Flame className="h-3.5 w-3.5" />
+              Challenging Drill (10 Qs)
+            </button>
+          </TooltipWrap>
+
           <TooltipWrap tip="Review every SBA you bookmarked for your own learning & revision (shortcut F).">
             <button
               type="button"
@@ -1213,6 +1352,60 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
             </button>
           </TooltipWrap>
         )}
+      </section>
+
+      {/* Difficulty & Calibration Summary */}
+      <section className="rounded-2xl border border-stone-200 bg-white p-4 dark:border-slate-700 dark:bg-slate-800">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2">
+            <BarChart3 className="h-4 w-4 text-teal-700 dark:text-teal-400" />
+            <h2 className="text-sm font-bold">Difficulty &amp; Calibration Summary</h2>
+            <Toggletip
+              label="How Difficulty Calibration works"
+              tip="Compares your actual weighted SBA score in each difficulty tier against your optional post-answer ratings (Too Easy / Spot On / Hard) so you can tune your revision."
+            />
+          </div>
+          <TooltipWrap tip="Copy a JSON summary of your accuracy and Too Easy / Spot On / Hard ratings across all 3 tiers.">
+            <button
+              type="button"
+              onClick={() => void copyCalibrationFeedback()}
+              className="touch-target inline-flex items-center gap-1.5 rounded-xl border border-stone-300 px-3 py-1.5 text-xs font-semibold hover:bg-stone-100 dark:border-slate-600 dark:hover:bg-slate-700"
+            >
+              <ClipboardCopy className="h-3.5 w-3.5" />
+              {copiedCalibration ? 'Copied Feedback!' : 'Copy Difficulty Feedback'}
+            </button>
+          </TooltipWrap>
+        </div>
+
+        <div className="mt-3 grid gap-2.5 sm:grid-cols-3">
+          {ALL_DIFFICULTIES.map((tier) => {
+            const s = calibrationReport.summaryByTier[tier];
+            const meta = DIFFICULTY_META[tier];
+            return (
+              <div
+                key={tier}
+                className="rounded-xl border border-stone-200 bg-stone-50/70 p-3 text-xs dark:border-slate-700 dark:bg-slate-900/50"
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span className={`rounded-full px-2 py-0.5 text-[11px] font-bold ${meta.badgeCls}`}>
+                    {meta.label} ({s.totalQuestions})
+                  </span>
+                  <span className="font-bold tabular-nums text-stone-800 dark:text-slate-100">
+                    {s.accuracyPct !== null ? `${s.accuracyPct}%` : '—'}
+                  </span>
+                </div>
+                <p className="mt-1.5 text-[11px] text-stone-600 dark:text-slate-300">
+                  Attempted: <strong>{s.attemptedUnique}</strong>/{s.totalQuestions}
+                  {s.marksPossible > 0 && ` · ${s.marksEarned}/${s.marksPossible} mks`}
+                </p>
+                <p className="mt-1 text-[11px] text-stone-500 dark:text-slate-400">
+                  Rated: Easy {s.userRatings['too-easy']} · Spot On {s.userRatings.fair} · Hard{' '}
+                  {s.userRatings.hard}
+                </p>
+              </div>
+            );
+          })}
+        </div>
       </section>
 
       {/* Custom Session Builder */}
@@ -1287,6 +1480,47 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
               ))}
             </select>
           </div>
+        </div>
+
+        <div className="tooltip-group mt-4 flex flex-wrap items-center gap-2">
+          <span className="text-xs font-semibold text-stone-600 dark:text-slate-300">
+            Difficulty Tiers:
+          </span>
+          <TooltipWrap tip="Select all three difficulty tiers (Core, Standard, and Challenging).">
+            <button
+              type="button"
+              aria-pressed={selectedDifficulties.length === ALL_DIFFICULTIES.length}
+              onClick={() => setSelectedDifficulties(ALL_DIFFICULTIES)}
+              className={`rounded-full px-3 py-1 text-xs font-semibold transition ${
+                selectedDifficulties.length === ALL_DIFFICULTIES.length
+                  ? 'bg-teal-700 text-white dark:bg-teal-500 dark:text-slate-950'
+                  : 'bg-stone-100 text-stone-700 hover:bg-stone-200 dark:bg-slate-700 dark:text-slate-200'
+              }`}
+            >
+              All ({questions.length})
+            </button>
+          </TooltipWrap>
+          {ALL_DIFFICULTIES.map((tier) => {
+            const active = selectedDifficulties.includes(tier);
+            const meta = DIFFICULTY_META[tier];
+            const tierCount = calibrationReport.summaryByTier[tier].totalQuestions;
+            return (
+              <TooltipWrap key={tier} tip={meta.tip}>
+                <button
+                  type="button"
+                  aria-pressed={active}
+                  onClick={() => toggleDifficultyFilter(tier)}
+                  className={`rounded-full px-3 py-1 text-xs font-semibold transition ${
+                    active
+                      ? meta.activeFilterCls
+                      : 'bg-stone-100 text-stone-600 hover:bg-stone-200 dark:bg-slate-700 dark:text-slate-300'
+                  }`}
+                >
+                  {meta.label} ({tierCount})
+                </button>
+              </TooltipWrap>
+            );
+          })}
         </div>
 
         <div className="mt-3 flex flex-wrap gap-4 text-xs">
