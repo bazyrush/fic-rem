@@ -12,9 +12,9 @@ import {
 } from 'lucide-react';
 import { useAppStore } from '../store/useAppStore';
 import { ConfidenceLevel, FrcaOverlap, TopicStatus } from '../types';
+import { ALL_FRCA_OVERLAPS, EXAMINER_FLAG_META, FRCA_TAG_META } from '../lib/tagMeta';
 import { InfoBadge, Toggletip, TooltipWrap } from '../components/Tooltip';
 
-type FrcaFilter = 'hide-high-frca' | 'ficm-unique' | 'all' | 'examiner-flags';
 type StatusFilter = 'all' | 'incomplete' | 'done' | 'weak-sba' | 'has-cases';
 type GroupByMode = 'domain' | 'hillo';
 
@@ -25,21 +25,6 @@ interface SyllabusTrackerProps {
   onStartTopicQuiz: (topicId: string) => void;
   onCelebrateTick?: (topicTitle: string) => void;
 }
-
-const FRCA_BADGE: Record<FrcaOverlap, { label: string; cls: string }> = {
-  'ficm-unique': {
-    label: 'FICM-Unique',
-    cls: 'bg-teal-100 text-teal-900 dark:bg-teal-900/60 dark:text-teal-200',
-  },
-  partial: {
-    label: 'ICU Depth (Partial FRCA)',
-    cls: 'bg-amber-100 text-amber-900 dark:bg-amber-900/50 dark:text-amber-200',
-  },
-  'high-frca': {
-    label: 'High FRCA Overlap',
-    cls: 'bg-stone-200 text-stone-700 dark:bg-slate-700 dark:text-slate-300',
-  },
-};
 
 export const SyllabusTracker: React.FC<SyllabusTrackerProps> = ({
   focusTopicId,
@@ -60,9 +45,10 @@ export const SyllabusTracker: React.FC<SyllabusTrackerProps> = ({
   } = useAppStore();
 
   const [groupBy, setGroupBy] = useState<GroupByMode>('domain');
-  const [frcaFilter, setFrcaFilter] = useState<FrcaFilter>(
-    state.settings.hideHighFrcaByDefault ? 'hide-high-frca' : 'all',
+  const [selectedFrca, setSelectedFrca] = useState<FrcaOverlap[]>(
+    state.settings.hideHighFrcaByDefault ? ['ficm-unique', 'partial'] : ALL_FRCA_OVERLAPS,
   );
+  const [onlyExaminerFlags, setOnlyExaminerFlags] = useState(false);
   const [statusFilter, setStatusFilter] = useState<StatusFilter>('all');
   const [search, setSearch] = useState('');
   const [expandedTopics, setExpandedTopics] = useState<Record<string, boolean>>({});
@@ -71,7 +57,8 @@ export const SyllabusTracker: React.FC<SyllabusTrackerProps> = ({
   // Jump/expand specific topic if navigated from Dashboard or Case Explorer
   useEffect(() => {
     if (!focusTopicId) return;
-    setFrcaFilter('all');
+    setSelectedFrca(ALL_FRCA_OVERLAPS);
+    setOnlyExaminerFlags(false);
     setStatusFilter('all');
     setSearch('');
     setExpandedTopics((prev) => ({ ...prev, [focusTopicId]: true }));
@@ -97,9 +84,8 @@ export const SyllabusTracker: React.FC<SyllabusTrackerProps> = ({
   const filteredTopics = useMemo(() => {
     const q = search.trim().toLowerCase();
     return syllabus.topics.filter((t) => {
-      if (frcaFilter === 'hide-high-frca' && t.frcaOverlap === 'high-frca') return false;
-      if (frcaFilter === 'ficm-unique' && t.frcaOverlap !== 'ficm-unique') return false;
-      if (frcaFilter === 'examiner-flags' && !t.examinerFlag) return false;
+      if (!selectedFrca.includes(t.frcaOverlap)) return false;
+      if (onlyExaminerFlags && !t.examinerFlag) return false;
 
       const prog = state.topicProgress[t.id];
       const st: TopicStatus = prog?.status ?? 'not_started';
@@ -116,7 +102,16 @@ export const SyllabusTracker: React.FC<SyllabusTrackerProps> = ({
       }
       return true;
     });
-  }, [syllabus.topics, frcaFilter, statusFilter, search, state.topicProgress, topicMetrics, casesByTopic]);
+  }, [
+    syllabus.topics,
+    selectedFrca,
+    onlyExaminerFlags,
+    statusFilter,
+    search,
+    state.topicProgress,
+    topicMetrics,
+    casesByTopic,
+  ]);
 
   const frcaCounts = useMemo(() => {
     let ficm = 0;
@@ -129,33 +124,17 @@ export const SyllabusTracker: React.FC<SyllabusTrackerProps> = ({
       else high += 1;
       if (t.examinerFlag) flags += 1;
     }
-    return { ficm, partial, high, flags, total: syllabus.topics.length };
+    return {
+      byTier: { 'ficm-unique': ficm, partial, 'high-frca': high } as Record<FrcaOverlap, number>,
+      flags,
+      total: syllabus.topics.length,
+    };
   }, [syllabus.topics]);
 
-  const FRCA_FILTER_META: Record<
-    FrcaFilter,
-    { label: string; tip: string; summary: string }
-  > = {
-    'hide-high-frca': {
-      label: `Hide High-FRCA (${frcaCounts.ficm + frcaCounts.partial})`,
-      tip: `Hides the ${frcaCounts.high} topics heavily covered in Primary/Final FRCA (e.g. RSI, anaesthetic drugs, basic physics/stats) so you focus on FICM-unique & ICU-depth areas.`,
-      summary: `Showing ${frcaCounts.ficm + frcaCounts.partial} topics (${frcaCounts.ficm} FICM-Unique + ${frcaCounts.partial} ICU-Depth) — hiding ${frcaCounts.high} High-FRCA topics you already covered.`,
-    },
-    'ficm-unique': {
-      label: `FICM-Unique Only (${frcaCounts.ficm})`,
-      tip: `Shows only the ${frcaCounts.ficm} topics unique to Intensive Care Medicine (gen-med ICU, CRRT, toxicology, ECMO, brainstem death, PICM, GPICS/ICNARC).`,
-      summary: `Showing only the ${frcaCounts.ficm} FICM-Unique topics (highest priority 1.45× weight in your Readiness Queue).`,
-    },
-    'examiner-flags': {
-      label: `Examiner Red Flags (${frcaCounts.flags})`,
-      tip: `Shows only the ${frcaCounts.flags} topics specifically flagged in the March 2024, Oct 2024 & March 2025 FICM Examiner Reports as poorly answered.`,
-      summary: `Showing ${frcaCounts.flags} Examiner Red-Flag topics where recent FFICM cohorts scored below expectation.`,
-    },
-    all: {
-      label: `Show All (${frcaCounts.total})`,
-      tip: `Displays all ${frcaCounts.total} official topics in the FFICM Syllabus v1.0, including High-FRCA overlap topics.`,
-      summary: `Showing all ${frcaCounts.total} official FFICM syllabus topics across all FRCA overlap tiers.`,
-    },
+  const toggleFrca = (tier: FrcaOverlap) => {
+    setSelectedFrca((prev) =>
+      prev.includes(tier) ? prev.filter((x) => x !== tier) : [...prev, tier],
+    );
   };
 
   const groups = useMemo(() => {
@@ -227,60 +206,146 @@ export const SyllabusTracker: React.FC<SyllabusTrackerProps> = ({
           </div>
         </div>
 
-        {/* FRCA Focus & Filter Controls */}
+        {/* FRCA Overlap & Examiner Flag Filter Controls */}
         <div className="mt-4 space-y-2.5">
           <div className="tooltip-group flex flex-wrap items-center gap-1.5">
             <span className="mr-0.5 inline-flex items-center gap-1 text-xs font-semibold text-stone-500 dark:text-slate-400">
               <Filter className="h-3.5 w-3.5" aria-hidden="true" />
-              FRCA Focus
+              FRCA Overlap:
             </span>
-            <Toggletip
-              label="What do the FRCA Focus filters do?"
-              tip={
-                <div className="space-y-1">
-                  <p className="font-bold">Why FRCA Focus exists:</p>
-                  <p>
-                    Since you recently passed the FRCA, every topic is tagged by overlap:
-                  </p>
-                  <p>• <strong>FICM-Unique:</strong> ICM-specific (med ICU, CRRT, ECMO, DNC, PICM, GPICS).</p>
-                  <p>• <strong>ICU Depth:</strong> FRCA roots, deeper ICU application.</p>
-                  <p>• <strong>High FRCA:</strong> Already well covered in FRCA (hidden by default).</p>
-                </div>
-              }
-            />
-            {(
-              ['hide-high-frca', 'ficm-unique', 'examiner-flags', 'all'] as const
-            ).map((val) => {
-              const meta = FRCA_FILTER_META[val];
+            <TooltipWrap tip="Select all three FRCA overlap tiers.">
+              <button
+                type="button"
+                onClick={() => setSelectedFrca(ALL_FRCA_OVERLAPS)}
+                aria-pressed={selectedFrca.length === ALL_FRCA_OVERLAPS.length}
+                className={`touch-target rounded-full px-3 py-1 text-xs font-semibold transition ${
+                  selectedFrca.length === ALL_FRCA_OVERLAPS.length
+                    ? 'bg-teal-800 text-white dark:bg-teal-400 dark:text-slate-950'
+                    : 'bg-stone-100 text-stone-700 hover:bg-stone-200 dark:bg-slate-700 dark:text-slate-200'
+                }`}
+              >
+                All ({frcaCounts.total})
+              </button>
+            </TooltipWrap>
+            {ALL_FRCA_OVERLAPS.map((tier) => {
+              const meta = FRCA_TAG_META[tier];
+              const active = selectedFrca.includes(tier);
               return (
-                <TooltipWrap key={val} tip={meta.tip} rich>
+                <TooltipWrap key={tier} tip={`${meta.shortMeaning} (${meta.weightLabel})`} rich>
                   <button
                     type="button"
-                    onClick={() => setFrcaFilter(val)}
-                    aria-pressed={frcaFilter === val}
+                    onClick={() => toggleFrca(tier)}
+                    aria-pressed={active}
                     className={`touch-target rounded-full px-3 py-1 text-xs font-semibold transition ${
-                      frcaFilter === val
-                        ? 'bg-teal-700 text-white dark:bg-teal-600'
+                      active
+                        ? meta.activeFilterCls
                         : 'bg-stone-100 text-stone-700 hover:bg-stone-200 dark:bg-slate-700 dark:text-slate-200'
                     }`}
                   >
-                    {meta.label}
+                    {meta.label} ({frcaCounts.byTier[tier]})
                   </button>
                 </TooltipWrap>
               );
             })}
+
+            <span className="mx-1 hidden h-4 w-px bg-stone-200 sm:inline-block dark:bg-slate-600" aria-hidden="true" />
+
+            <TooltipWrap tip={`${EXAMINER_FLAG_META.shortMeaning} (${EXAMINER_FLAG_META.weightLabel})`} rich>
+              <button
+                type="button"
+                onClick={() => setOnlyExaminerFlags((v) => !v)}
+                aria-pressed={onlyExaminerFlags}
+                className={`touch-target inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-semibold transition ${
+                  onlyExaminerFlags
+                    ? EXAMINER_FLAG_META.activeFilterCls
+                    : 'bg-rose-50 text-rose-900 hover:bg-rose-100 dark:bg-rose-950/50 dark:text-rose-200'
+                }`}
+              >
+                <AlertTriangle className="h-3 w-3" aria-hidden="true" />
+                Examiner Flag Only ({frcaCounts.flags})
+              </button>
+            </TooltipWrap>
           </div>
 
-          <p className="flex flex-wrap items-center gap-2 rounded-lg bg-stone-50 px-3 py-1.5 text-xs text-stone-600 dark:bg-slate-900/50 dark:text-slate-300">
-            <span>{FRCA_FILTER_META[frcaFilter].summary}</span>
-            <span className="inline-flex items-center gap-1 text-stone-500 dark:text-slate-400">
-              · Confidence pills (<strong>Red / Amb / Grn</strong>) tune your Priority Queue
-              <Toggletip
-                label="Explain status, tick-off, and Red/Amb/Grn confidence controls"
-                tip="Tick the checkbox on the left when you finish revising a topic. Use Red (low confidence), Amb (medium), or Grn (high) to adjust how aggressively the Dashboard schedules it in Focus Next."
-              />
-            </span>
-          </p>
+          <div className="rounded-lg bg-stone-50 px-3 py-2 text-xs text-stone-600 dark:bg-slate-900/50 dark:text-slate-300">
+            <p className="flex flex-wrap items-center gap-2">
+              <span>
+                Showing <strong>{filteredTopics.length}</strong> of {syllabus.topics.length} topics
+                {onlyExaminerFlags ? ' · Examiner Flag Only' : ''}
+              </span>
+              <span className="inline-flex items-center gap-1 text-stone-500 dark:text-slate-400">
+                · Confidence pills (<strong>Red / Amb / Grn</strong>) tune your Priority Queue
+                <Toggletip
+                  label="Explain status, tick-off, and Red/Amb/Grn confidence controls"
+                  tip="Tick the checkbox on the left when you finish revising a topic. Use Red (low confidence), Amb (medium), or Grn (high) to adjust how aggressively the Dashboard schedules it in Focus Next."
+                />
+              </span>
+            </p>
+
+            <details className="mt-1.5">
+              <summary className="cursor-pointer font-semibold text-teal-800 hover:underline dark:text-teal-300">
+                Tag &amp; Filter Guide (what each badge means)
+              </summary>
+              <div className="clinical-table-wrapper mt-2 bg-white dark:bg-slate-800">
+                <table>
+                  <caption className="visually-hidden">
+                    Syllabus tag meanings and Priority Queue weights
+                  </caption>
+                  <thead>
+                    <tr className="bg-stone-100 text-left text-[11px] uppercase tracking-wider text-stone-600 dark:bg-slate-700 dark:text-slate-300">
+                      <th scope="col" className="px-3 py-1.5">
+                        Tag
+                      </th>
+                      <th scope="col" className="px-3 py-1.5">
+                        What It Means
+                      </th>
+                      <th scope="col" className="px-3 py-1.5">
+                        Priority Queue Weight
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-stone-200 dark:divide-slate-700">
+                    {ALL_FRCA_OVERLAPS.map((tier) => {
+                      const m = FRCA_TAG_META[tier];
+                      return (
+                        <tr key={tier}>
+                          <td className="px-3 py-1.5 whitespace-nowrap">
+                            <span
+                              className={`inline-block rounded-full px-2 py-0.5 text-[11px] font-semibold ${m.badgeCls}`}
+                            >
+                              {m.label}
+                            </span>
+                          </td>
+                          <td className="px-3 py-1.5 text-stone-700 dark:text-slate-200">
+                            {m.shortMeaning}
+                          </td>
+                          <td className="px-3 py-1.5 font-mono text-[11px] whitespace-nowrap text-stone-600 dark:text-slate-300">
+                            {m.weightLabel}
+                          </td>
+                        </tr>
+                      );
+                    })}
+                    <tr>
+                      <td className="px-3 py-1.5 whitespace-nowrap">
+                        <span
+                          className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold ${EXAMINER_FLAG_META.badgeCls}`}
+                        >
+                          <AlertTriangle className="h-3 w-3" aria-hidden="true" />
+                          {EXAMINER_FLAG_META.label}
+                        </span>
+                      </td>
+                      <td className="px-3 py-1.5 text-stone-700 dark:text-slate-200">
+                        {EXAMINER_FLAG_META.shortMeaning}
+                      </td>
+                      <td className="px-3 py-1.5 font-mono text-[11px] whitespace-nowrap text-stone-600 dark:text-slate-300">
+                        {EXAMINER_FLAG_META.weightLabel}
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </details>
+          </div>
 
           <div className="flex flex-col gap-2 sm:flex-row sm:items-center">
             <div className="relative flex-1">
@@ -315,7 +380,7 @@ export const SyllabusTracker: React.FC<SyllabusTrackerProps> = ({
       <div className="space-y-4">
         {groups.length === 0 && (
           <div className="rounded-2xl border border-stone-200 bg-white p-8 text-center text-sm text-stone-500 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-400">
-            No topics match your current filter. Try switching FRCA Focus to &ldquo;Show All&rdquo; or clearing search.
+            No topics match your current filter. Try clicking &ldquo;All&rdquo; under FRCA Overlap or clearing your filters.
           </div>
         )}
 
@@ -365,7 +430,13 @@ export const SyllabusTracker: React.FC<SyllabusTrackerProps> = ({
                     const metric = topicMetrics[topic.id];
                     const linkedCases = casesByTopic.get(topic.id) ?? [];
                     const isOpen = Boolean(expandedTopics[topic.id]);
-                    const badge = FRCA_BADGE[topic.frcaOverlap];
+                    const badge = FRCA_TAG_META[topic.frcaOverlap];
+                    const zeroSbaTip =
+                      topic.frcaOverlap === 'high-frca'
+                        ? '0 SBAs — High FRCA overlap topic, intentionally deprioritised in the FFICM SBA bank so your time stays focused on FICM-unique areas.'
+                        : topic.domainId === 'D11' || topic.domainId === 'D12'
+                          ? '0 SBAs — Workplace/professional competency primarily assessed via WPBAs, portfolio, or SOE rather than SBAs.'
+                          : '0 SBAs — Partial FRCA topic with no directly linked SBA yet. Use the syllabus checklist, notes, and any linked Cases to cover it.';
 
                     return (
                       <li
@@ -410,7 +481,7 @@ export const SyllabusTracker: React.FC<SyllabusTrackerProps> = ({
                                 </span>
                                 <InfoBadge
                                   tip={topic.frcaRationale}
-                                  className={`rounded-full px-2 py-0.5 text-[11px] font-semibold ${badge.cls}`}
+                                  className={`rounded-full px-2 py-0.5 text-[11px] font-semibold ${badge.badgeCls}`}
                                 >
                                   {badge.label}
                                 </InfoBadge>
@@ -447,7 +518,7 @@ export const SyllabusTracker: React.FC<SyllabusTrackerProps> = ({
                                   tip={
                                     (metric?.totalLinkedQuestions ?? 0) > 0
                                       ? `${metric.totalLinkedQuestions} exam-fidelity SBA(s) linked to this topic (${metric.uniqueQuestionsAttempted} attempted so far).`
-                                      : 'No SBAs directly mapped to this subtopic yet.'
+                                      : zeroSbaTip
                                   }
                                   className={`rounded-full px-2 py-0.5 text-[11px] font-semibold tabular-nums ${
                                     (metric?.totalLinkedQuestions ?? 0) > 0

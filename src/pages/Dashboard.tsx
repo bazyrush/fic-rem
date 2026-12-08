@@ -13,6 +13,7 @@ import {
   Zap,
 } from 'lucide-react';
 import { useAppStore } from '../store/useAppStore';
+import { FRCA_TAG_META } from '../lib/tagMeta';
 import {
   BYRON_DASHBOARD_QUIPS,
   BYRON_TITLES,
@@ -329,14 +330,12 @@ export const Dashboard: React.FC<DashboardProps> = ({
                       <span className="rounded bg-stone-100 px-1.5 py-0.5 font-mono text-xs font-semibold dark:bg-slate-700">
                         {topic.code}
                       </span>
-                      {topic.frcaOverlap === 'ficm-unique' && (
-                        <InfoBadge
-                          tip={topic.frcaRationale}
-                          className="rounded-full bg-teal-100 px-2 py-0.5 text-[11px] font-semibold text-teal-900 dark:bg-teal-900/60 dark:text-teal-200"
-                        >
-                          FICM-Unique
-                        </InfoBadge>
-                      )}
+                      <InfoBadge
+                        tip={topic.frcaRationale || FRCA_TAG_META[topic.frcaOverlap].shortMeaning}
+                        className={`rounded-full px-2 py-0.5 text-[11px] font-semibold ${FRCA_TAG_META[topic.frcaOverlap].badgeCls}`}
+                      >
+                        {FRCA_TAG_META[topic.frcaOverlap].label}
+                      </InfoBadge>
                       {topic.examinerFlag && (
                         <InfoBadge
                           tip={topic.examinerNote ?? 'Flagged in 2024–2025 FICM Examiner Reports.'}

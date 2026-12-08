@@ -28,6 +28,7 @@ import {
   UserDifficultyRating,
 } from '../types';
 import { buildDifficultyCalibrationReport } from '../lib/exportUtils';
+import { EXAMINER_FLAG_META } from '../lib/tagMeta';
 import { FocusTimer } from '../components/FocusTimer';
 import {
   BYRON_CHEER_QUIPS,
@@ -705,10 +706,13 @@ export const SbaQuiz: React.FC<SbaQuizProps> = ({
                 : 'De Novo · Syllabus'}
             </InfoBadge>
             {currentQuestion.examinerFlag && (
-              <span className="inline-flex items-center gap-1 rounded-full bg-rose-100 px-2.5 py-0.5 text-[11px] font-semibold text-rose-900 dark:bg-rose-950/70 dark:text-rose-200">
+              <InfoBadge
+                tip={EXAMINER_FLAG_META.shortMeaning}
+                className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-semibold ${EXAMINER_FLAG_META.badgeCls}`}
+              >
                 <AlertTriangle className="h-3 w-3" aria-hidden="true" />
-                Examiner Red-Flag Topic
-              </span>
+                {EXAMINER_FLAG_META.label}
+              </InfoBadge>
             )}
             {currentQuestion.topicIds.map((tid) => {
               const t = topicMap.get(tid);

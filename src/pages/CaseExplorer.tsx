@@ -9,6 +9,7 @@ import {
 } from 'lucide-react';
 import { useAppStore } from '../store/useAppStore';
 import { FrcaOverlap } from '../types';
+import { FRCA_TAG_META } from '../lib/tagMeta';
 import { InfoBadge, Toggletip, TooltipWrap } from '../components/Tooltip';
 
 interface CaseExplorerProps {
@@ -144,9 +145,9 @@ export const CaseExplorer: React.FC<CaseExplorerProps> = ({
             className="rounded-xl border border-stone-300 bg-white px-3 py-2 text-sm dark:border-slate-600 dark:bg-slate-900"
           >
             <option value="all">All FRCA Overlaps</option>
-            <option value="ficm-unique">FICM-Unique Only</option>
-            <option value="partial">Partial FRCA Overlap</option>
-            <option value="high-frca">High FRCA Overlap</option>
+            <option value="ficm-unique">FICM-Unique</option>
+            <option value="partial">Partial FRCA</option>
+            <option value="high-frca">High FRCA</option>
           </select>
 
           <select
@@ -184,14 +185,12 @@ export const CaseExplorer: React.FC<CaseExplorerProps> = ({
                     <span className="rounded-md bg-stone-100 px-2 py-0.5 font-mono text-xs font-bold dark:bg-slate-700">
                       Case #{c.caseNumber}
                     </span>
-                    {c.frcaOverlap === 'ficm-unique' && (
-                      <InfoBadge
-                        tip="This case's primary topic is unique to Intensive Care Medicine (low FRCA overlap)."
-                        className="rounded-full bg-teal-100 px-2 py-0.5 text-[11px] font-semibold text-teal-900 dark:bg-teal-900/60 dark:text-teal-200"
-                      >
-                        FICM-Unique
-                      </InfoBadge>
-                    )}
+                    <InfoBadge
+                      tip={FRCA_TAG_META[c.frcaOverlap].shortMeaning}
+                      className={`rounded-full px-2 py-0.5 text-[11px] font-semibold ${FRCA_TAG_META[c.frcaOverlap].badgeCls}`}
+                    >
+                      {FRCA_TAG_META[c.frcaOverlap].label}
+                    </InfoBadge>
                     {c.publishDate && (
                       <span className="text-xs text-stone-400">{c.publishDate}</span>
                     )}
